@@ -5,17 +5,78 @@ body {
   background-attachment: fixed;
   background-size: cover;
   margin: 0;
+  font-family: "Open Sans", sans-serif;
 }
 
 footer {
   display: flex;
-  padding: 10px;
-  background-color: black;
+  flex-direction: row;
+  align-items: center;
+  background-color: rgb(9, 105, 91, 65%);
   color: white;
+  position: absolute;
+  bottom: 0;
+  padding: 0px 10px;
+  width: calc(100% - 20px);
+  gap: 10px;
 }
 
 footer img {
   height: 30px;
   width: auto;
   margin: 7.5px;
+}
+
+.footer-info {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 5px;
+}
+
+.footer-info a {
+  text-decoration: none;
+  color: white;
+}
+
+.footer-info :hover {
+  height: 100px;
+}
+
+header {
+  display: flex;
+  height: clamp(160px, 25vh, 210px);
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+header img {
+  max-height: 100%;
+  max-width: auto;
+}
+
+.app-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 15px;
+  background-color: #ffcd7e;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: #bd6637 5px solid;
+  box-shadow: 2px 2px 2px #311b0e;
+}
+
+.app-title img {
+  height: 64px;
+  width: 64px;
+}
+
+.app-title h1 {
+  margin: 0;
+  color: #bd6637;
+  text-shadow: 1px 1px 1px #311b0e;
 }
