@@ -16,22 +16,22 @@ footer {
   color: white;
   position: absolute;
   bottom: 0;
-  padding: 0px 10px;
-  width: calc(100% - 20px);
-  gap: 10px;
+  padding: 0px 8px;
+  width: calc(100% - 16px);
+  gap: 8px;
 }
 
 footer img {
-  height: 30px;
+  height: 24px;
   width: auto;
-  margin: 7.5px;
+  margin: 6px;
 }
 
 .footer-info {
   display: flex;
   align-items: center;
   margin-left: auto;
-  gap: 5px;
+  gap: 4px;
 }
 
 .footer-info a {
@@ -40,18 +40,19 @@ footer img {
 }
 
 .footer-info :hover {
-  height: 100px;
+  height: 80px;
 }
 
 header {
   display: flex;
-  height: clamp(160px, 25vh, 210px);
-  font-size: clamp(1rem, 2vw, 1.75rem);
+  height: clamp(128px, 25vh, 168px);
+  font-size: clamp(0.8rem, 2vw, 1.4rem);
   align-items: center;
   justify-content: center;
-  gap: 100px;
-  padding-top: 10px;
-  padding-bottom: 20px;
+  gap: 80px;
+  padding-top: 8px;
+  padding-bottom: 16px;
+  margin-bottom: 2vh;
 }
 
 header img {
@@ -62,22 +63,60 @@ header img {
 .app-title {
   display: flex;
   align-items: center;
-  gap: 15px;
-  margin-top: 15px;
+  gap: 12px;
+  margin-top: 12px;
   background-color: #ffcd7e;
-  padding: 5px 10px;
-  border-radius: 4px;
-  border: #bd6637 5px solid;
-  box-shadow: 2px 2px 2px #311b0e;
+  padding: 4px 8px;
+  border-radius: 3.2px;
+  border: #bd6637 4px solid;
+  box-shadow: 1.6px 1.6px 1.6px #311b0e;
 }
 
 .app-title img {
-  height: 64px;
-  width: 64px;
+  height: 51.2px;
+  width: 51.2px;
 }
 
 .app-title h1 {
   margin: 0;
   color: #bd6637;
-  text-shadow: 1px 1px 1px #311b0e;
+  text-shadow: 0.8px 0.8px 0.8px #311b0e;
+}
+
+menu {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  background-color: rgb(9, 105, 91, 80%);
+  gap: 16px;
+  padding: 4px 12px;
+}
+
+menu button {
+  background-color: #09695b;
+  border: 1.6px solid #06493f;
+}
+
+menu button :hover {
+  cursor: pointer;
+}
+
+menu img {
+  height: 51.2px;
+  width: 51.2px;
+  margin: 6.4px 3.2px 0px 3.2px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: auto;
+}
+
+.search-box input {
+  width: 30vw;
+  font: inherit;
+  height: auto;
+  font-size: clamp(1.2rem, 3vh, 1.6rem);
 }
