@@ -11,6 +11,7 @@
 <body>
   <?php
   include "includes/header.html";
+  include "includes/footer.html";
   ?>
 </body>
 
