@@ -54,44 +54,44 @@
         <gift npc ="Alex" name="Dinosaur Egg" level="liked"/>
         <gift npc ="Alex" name="Parrot Egg" level="liked"/>
         <gift npc ="Alex" name="Field Snack" level="liked"/>
-        <gift npc ="Elliot" name="Crab Cakes" level="loved"/>
-        <gift npc ="Elliot" name="Duck Feather" level="loved"/>
-        <gift npc ="Elliot" name="Lobster" level="loved"/>
-        <gift npc ="Elliot" name="Pomegranate" level="loved"/>
-        <gift npc ="Elliot" name="Squid Ink" level="loved"/>
-        <gift npc ="Elliot" name="Tom Kha Soup" level="loved"/>
-        <gift npc ="Elliot" name="Books" level="liked"/>
-        <gift npc ="Elliot" name="Ancient Fruit" level="liked"/>
-        <gift npc ="Elliot" name="Apple" level="liked"/>
-        <gift npc ="Elliot" name="Apricot" level="liked"/>
-        <gift npc ="Elliot" name="Banana" level="liked"/>
-        <gift npc ="Elliot" name="Blackberry" level="liked"/>
-        <gift npc ="Elliot" name="Blueberry" level="liked"/>
-        <gift npc ="Elliot" name="Cactus Fruit" level="liked"/>
-        <gift npc ="Elliot" name="Cherry" level="liked"/>
-        <gift npc ="Elliot" name="Coconut" level="liked"/>
-        <gift npc ="Elliot" name="Cranberries" level="liked"/>
-        <gift npc ="Elliot" name="Crystal Fruit" level="liked"/>
-        <gift npc ="Elliot" name="Grape" level="liked"/>
-        <gift npc ="Elliot" name="Hot Pepper" level="liked"/>
-        <gift npc ="Elliot" name="Mango" level="liked"/>
-        <gift npc ="Elliot" name="Melon" level="liked"/>
-        <gift npc ="Elliot" name="Orange" level="liked"/>
-        <gift npc ="Elliot" name="Peach" level="liked"/>
-        <gift npc ="Elliot" name="Pineapple" level="liked"/>
-        <gift npc ="Elliot" name="Powdermelon" level="liked"/>
-        <gift npc ="Elliot" name="Qi Fruit" level="liked"/>
-        <gift npc ="Elliot" name="Rhubarb" level="liked"/>
-        <gift npc ="Elliot" name="Spice Berry" level="liked"/>
-        <gift npc ="Elliot" name="Starfruit" level="liked"/>
-        <gift npc ="Elliot" name="Strawberry" level="liked"/>
-        <gift npc ="Elliot" name="Wild Plum" level="liked"/>
-        <gift npc ="Elliot" name="Octopus" level="liked"/>
-        <gift npc ="Elliot" name="Squid" level="liked"/>
-        <gift npc ="Elliot" name="Rainbow Shell" level="neutral"/>
-        <gift npc ="Elliot" name="Pizza" level="disliked"/>
-        <gift npc ="Elliot" name="Amaranth" level="hated"/>
-        <gift npc ="Elliot" name="Salmonberry" level="hated"/>
+        <gift npc ="Elliott" name="Crab Cakes" level="loved"/>
+        <gift npc ="Elliott" name="Duck Feather" level="loved"/>
+        <gift npc ="Elliott" name="Lobster" level="loved"/>
+        <gift npc ="Elliott" name="Pomegranate" level="loved"/>
+        <gift npc ="Elliott" name="Squid Ink" level="loved"/>
+        <gift npc ="Elliott" name="Tom Kha Soup" level="loved"/>
+        <gift npc ="Elliott" name="Books" level="liked"/>
+        <gift npc ="Elliott" name="Ancient Fruit" level="liked"/>
+        <gift npc ="Elliott" name="Apple" level="liked"/>
+        <gift npc ="Elliott" name="Apricot" level="liked"/>
+        <gift npc ="Elliott" name="Banana" level="liked"/>
+        <gift npc ="Elliott" name="Blackberry" level="liked"/>
+        <gift npc ="Elliott" name="Blueberry" level="liked"/>
+        <gift npc ="Elliott" name="Cactus Fruit" level="liked"/>
+        <gift npc ="Elliott" name="Cherry" level="liked"/>
+        <gift npc ="Elliott" name="Coconut" level="liked"/>
+        <gift npc ="Elliott" name="Cranberries" level="liked"/>
+        <gift npc ="Elliott" name="Crystal Fruit" level="liked"/>
+        <gift npc ="Elliott" name="Grape" level="liked"/>
+        <gift npc ="Elliott" name="Hot Pepper" level="liked"/>
+        <gift npc ="Elliott" name="Mango" level="liked"/>
+        <gift npc ="Elliott" name="Melon" level="liked"/>
+        <gift npc ="Elliott" name="Orange" level="liked"/>
+        <gift npc ="Elliott" name="Peach" level="liked"/>
+        <gift npc ="Elliott" name="Pineapple" level="liked"/>
+        <gift npc ="Elliott" name="Powdermelon" level="liked"/>
+        <gift npc ="Elliott" name="Qi Fruit" level="liked"/>
+        <gift npc ="Elliott" name="Rhubarb" level="liked"/>
+        <gift npc ="Elliott" name="Spice Berry" level="liked"/>
+        <gift npc ="Elliott" name="Starfruit" level="liked"/>
+        <gift npc ="Elliott" name="Strawberry" level="liked"/>
+        <gift npc ="Elliott" name="Wild Plum" level="liked"/>
+        <gift npc ="Elliott" name="Octopus" level="liked"/>
+        <gift npc ="Elliott" name="Squid" level="liked"/>
+        <gift npc ="Elliott" name="Rainbow Shell" level="neutral"/>
+        <gift npc ="Elliott" name="Pizza" level="disliked"/>
+        <gift npc ="Elliott" name="Amaranth" level="hated"/>
+        <gift npc ="Elliott" name="Salmonberry" level="hated"/>
         <gift npc ="Harvey" name="Coffee" level="loved"/>
         <gift npc ="Harvey" name="Pickles" level="loved"/>
         <gift npc ="Harvey" name="Super Meal" level="loved"/>
