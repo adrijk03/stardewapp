@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gifts>
+    <npcs>
+        <npc name="Alex" img="Alex.png"/>
+        <npc name="Elliott" img="Elliott.png"/>
+        <npc name="Harvey" img="Harvey.png"/>
+        <npc name="Sam" img="Sam.png"/>
+        <npc name="Sebastian" img="Sebastian.png"/>
+        <npc name="Shane" img="Shane.png"/>
+        <npc name="Abigail" img="Abigail.png"/>
+        <npc name="Emily" img="Emily.png"/>
+        <npc name="Haley" img="Haley.png"/>
+        <npc name="Leah" img="Leah.png"/>
+        <npc name="Maru" img="Maru.png"/>
+        <npc name="Penny" img="Penny.png"/>
+        <npc name="Caroline" img="Caroline.png"/>
+        <npc name="Clint" img="Clint.png"/>
+        <npc name="Demetrius" img="Demetrius.png"/>
+        <npc name="Dwarf" img="Dwarf.png"/>
+        <npc name="Evelyn" img="Evelyn.png"/>
+        <npc name="George" img="George.png"/>
+        <npc name="Gus" img="Gus.png"/>
+        <npc name="Jas" img="Jas.png"/>
+        <npc name="Jodi" img="Jodi.png"/>
+        <npc name="Kent" img="Kent.png"/>
+        <npc name="Krobus" img="Krobus.png"/>
+        <npc name="Leo" img="Leo.png"/>
+        <npc name="Lewis" img="Lewis.png"/>
+        <npc name="Linus" img="Linus.png"/>
+        <npc name="Marnie" img="Marnie.png"/>
+        <npc name="Pam" img="Pam.png"/>
+        <npc name="Pierre" img="Pierre.png"/>
+        <npc name="Robin" img="Robin.png"/>
+        <npc name="Sandy" img="Sandy.png"/>
+        <npc name="Vincent" img="Vincent.png"/>
+        <npc name="Willy" img="Willy.png"/>
+        <npc name="Wizard" img="Wizard.png"/>
+    </npcs>
+
+    <items>
+    </items>
+
+    <gifts_list>
+        <gift npc ="Alex" name="Complete Breakfast" level="loved"/>
+        <gift npc ="Alex" name="Jack Be Nimble, Jack Be Thick" level="loved"/>
+        <gift npc ="Alex" name="Salmon Dinner" level="loved"/>
+        <gift npc ="Alex" name="Egg" level="liked"/>
+        <gift npc ="Alex" name="Large Egg" level="liked"/>
+        <gift npc ="Alex" name="Brown Egg" level="liked"/>
+        <gift npc ="Alex" name="Large Brown Egg" level="liked"/>
+        <gift npc ="Alex" name="Duck Egg" level="liked"/>
+        <gift npc ="Alex" name="Golden Egg" level="liked"/>
+        <gift npc ="Alex" name="Ostrich Egg" level="liked"/>
+        <gift npc ="Alex" name="Dinosaur Egg" level="liked"/>
+        <gift npc ="Alex" name="Parrot Egg" level="liked"/>
+        <gift npc ="Alex" name="Field Snack" level="liked"/>
+        <gift npc ="Elliot" name="Crab Cakes" level="loved"/>
+        <gift npc ="Elliot" name="Duck Feather" level="loved"/>
+        <gift npc ="Elliot" name="Lobster" level="loved"/>
+        <gift npc ="Elliot" name="Pomegranate" level="loved"/>
+        <gift npc ="Elliot" name="Squid Ink" level="loved"/>
+        <gift npc ="Elliot" name="Tom Kha Soup" level="loved"/>
+        <gift npc ="Elliot" name="Books" level="liked"/>
+        <gift npc ="Elliot" name="Ancient Fruit" level="liked"/>
+        <gift npc ="Elliot" name="Apple" level="liked"/>
+        <gift npc ="Elliot" name="Apricot" level="liked"/>
+        <gift npc ="Elliot" name="Banana" level="liked"/>
+        <gift npc ="Elliot" name="Blackberry" level="liked"/>
+        <gift npc ="Elliot" name="Blueberry" level="liked"/>
+        <gift npc ="Elliot" name="Cactus Fruit" level="liked"/>
+        <gift npc ="Elliot" name="Cherry" level="liked"/>
+        <gift npc ="Elliot" name="Coconut" level="liked"/>
+        <gift npc ="Elliot" name="Cranberries" level="liked"/>
+        <gift npc ="Elliot" name="Crystal Fruit" level="liked"/>
+        <gift npc ="Elliot" name="Grape" level="liked"/>
+        <gift npc ="Elliot" name="Hot Pepper" level="liked"/>
+        <gift npc ="Elliot" name="Mango" level="liked"/>
+        <gift npc ="Elliot" name="Melon" level="liked"/>
+        <gift npc ="Elliot" name="Orange" level="liked"/>
+        <gift npc ="Elliot" name="Peach" level="liked"/>
+        <gift npc ="Elliot" name="Pineapple" level="liked"/>
+        <gift npc ="Elliot" name="Powdermelon" level="liked"/>
+        <gift npc ="Elliot" name="Qi Fruit" level="liked"/>
+        <gift npc ="Elliot" name="Rhubarb" level="liked"/>
+        <gift npc ="Elliot" name="Spice Berry" level="liked"/>
+        <gift npc ="Elliot" name="Starfruit" level="liked"/>
+        <gift npc ="Elliot" name="Strawberry" level="liked"/>
+        <gift npc ="Elliot" name="Wild Plum" level="liked"/>
+        <gift npc ="Elliot" name="Octopus" level="liked"/>
+        <gift npc ="Elliot" name="Squid" level="liked"/>
+        <gift npc ="Elliot" name="Rainbow Shell" level="neutral"/>
+        <gift npc ="Elliot" name="Pizza" level="disliked"/>
+        <gift npc ="Elliot" name="Amaranth" level="hated"/>
+        <gift npc ="Elliot" name="Salmonberry" level="hated"/>
+        <gift npc ="Harvey" name="Coffee" level="loved"/>
+        <gift npc ="Harvey" name="Pickles" level="loved"/>
+        <gift npc ="Harvey" name="Super Meal" level="loved"/>
+        <gift npc ="Harvey" name="Truffle Oil" level="loved"/>
+        <gift npc ="Harvey" name="Wine" level="loved"/>
+        <gift npc ="Harvey" name="Ancient Fruit" level="liked"/>
+        <gift npc ="Harvey" name="Apple" level="liked"/>
+        <gift npc ="Harvey" name="Apricot" level="liked"/>
+        <gift npc ="Harvey" name="Banana" level="liked"/>
+        <gift npc ="Harvey" name="Blackberry" level="liked"/>
+        <gift npc ="Harvey" name="Blueberry" level="liked"/>
+        <gift npc ="Harvey" name="Cactus Fruit" level="liked"/>
+        <gift npc ="Harvey" name="Cherry" level="liked"/>
+        <gift npc ="Harvey" name="Coconut" level="liked"/>
+        <gift npc ="Harvey" name="Cranberries" level="liked"/>
+        <gift npc ="Harvey" name="Crystal Fruit" level="liked"/>
+        <gift npc ="Harvey" name="Grape" level="liked"/>
+        <gift npc ="Harvey" name="Hot Pepper" level="liked"/>
+        <gift npc ="Harvey" name="Mango" level="liked"/>
+        <gift npc ="Harvey" name="Melon" level="liked"/>
+        <gift npc ="Harvey" name="Orange" level="liked"/>
+        <gift npc ="Harvey" name="Peach" level="liked"/>
+        <gift npc ="Harvey" name="Pineapple" level="liked"/>
+        <gift npc ="Harvey" name="Pomegranate" level="liked"/>
+        <gift npc ="Harvey" name="Powdermelon" level="liked"/>
+        <gift npc ="Harvey" name="Qi Fruit" level="liked"/>
+        <gift npc ="Harvey" name="Rhubarb" level="liked"/>
+        <gift npc ="Harvey" name="Starfruit" level="liked"/>
+        <gift npc ="Harvey" name="Strawberry" level="liked"/>
+        <gift npc ="Harvey" name="Chanterelle" level="liked"/>
+        <gift npc ="Harvey" name="Common Mushroom" level="liked"/>
+        <gift npc ="Harvey" name="Daffodil" level="liked"/>
+        <gift npc ="Harvey" name="Dandelion" level="liked"/>
+        <gift npc ="Harvey" name="Duck Egg" level="liked"/>
+        <gift npc ="Harvey" name="Duck Feather" level="liked"/>
+        <gift npc ="Harvey" name="Ginger" level="liked"/>
+        <gift npc ="Harvey" name="Goat Milk" level="liked"/>
+        <gift npc ="Harvey" name="Hazelnut" level="liked"/>
+        <gift npc ="Harvey" name="Holly" level="liked"/>
+        <gift npc ="Harvey" name="Large Goat Milk" level="liked"/>
+        <gift npc ="Harvey" name="Leek" level="liked"/>
+        <gift npc ="Harvey" name="Magma Cap" level="liked"/>
+        <gift npc ="Harvey" name="Morel" level="liked"/>
+        <gift npc ="Harvey" name="Purple Mushroom" level="liked"/>
+        <gift npc ="Harvey" name="Quartz" level="liked"/>
+        <gift npc ="Harvey" name="Snow Yam" level="liked"/>
+        <gift npc ="Harvey" name="Spring Onion" level="liked"/>
+        <gift npc ="Harvey" name="Wild Horseradish" level="liked"/>
+        <gift npc ="Harvey" name="Winter Root" level="liked"/>
+        <gift npc ="Harvey" name="Blueberry Tart" level="disliked"/>
+        <gift npc ="Harvey" name="Cheese" level="disliked"/>
+        <gift npc ="Harvey" name="Chocolate Cake" level="disliked"/>
+        <gift npc ="Harvey" name="Cookie" level="disliked"/>
+        <gift npc ="Harvey" name="Cranberry Sauce" level="disliked"/>
+        <gift npc ="Harvey" name="Fried Mushroom" level="disliked"/>
+        <gift npc ="Harvey" name="Glazed Yams" level="disliked"/>
+        <gift npc ="Harvey" name="Goat Cheese" level="disliked"/>
+        <gift npc ="Harvey" name="Hashbrowns" level="disliked"/>
+        <gift npc ="Harvey" name="Ice Cream" level="disliked"/>
+        <gift npc ="Harvey" name="Pancakes" level="disliked"/>
+        <gift npc ="Harvey" name="Pink Cake" level="disliked"/>
+        <gift npc ="Harvey" name="Pizza" level="disliked"/>
+        <gift npc ="Harvey" name="Rhubarb Pie" level="disliked"/>
+        <gift npc ="Harvey" name="Rice Pudding" level="disliked"/>
+        <gift npc ="Harvey" name="Rainbow Shell" level="hated"/>
+        <gift npc ="Harvey" name="Salmonberry" level="hated"/>
+        <gift npc ="Harvey" name="Spice Berry" level="hated"/>
+    </gifts_list>
+
+    <universals>
+        <universal name="Golden Pumpkin" level="loved"/>
+        <universal name="Magic Rock Candy" level="loved"/>
+        <universal name="Pearl" level="loved"/>
+        <universal name="Prismatic Shard" level="loved"/>
+        <universal name="Rabbit's Foot" level="loved"/>
+        <universal name="Stardrop Tea" level="loved"/>
+        <universal name="Aged Roe" level="liked"/>
+        <universal name="Beer" level="liked"/>
+        <universal name="Caviar" level="liked"/>
+        <universal name="Cheese" level="liked"/>
+        <universal name="Cloth" level="liked"/>
+        <universal name="Coffee" level="liked"/>
+        <universal name="Dinosaur Mayonnaise" level="liked"/>
+        <universal name="Dried Fruit" level="liked"/>
+        <universal name="Dried Mushrooms" level="liked"/>
+        <universal name="Duck Mayonnaise" level="liked"/>
+        <universal name="Goat Cheese" level="liked"/>
+        <universal name="Green Tea" level="liked"/>
+        <universal name="Honey" level="liked"/>
+        <universal name="Jelly" level="liked"/>
+        <universal name="Juice" level="liked"/>
+        <universal name="Mayonnaise" level="liked"/>
+        <universal name="Mead" level="liked"/>
+        <universal name="Pale Ale" level="liked"/>
+        <universal name="Pickles" level="liked"/>
+        <universal name="Raisins" level="liked"/>
+        <universal name="Smoked Fish" level="liked"/>
+        <universal name="Truffle Oil" level="liked"/>
+        <universal name="Wine" level="liked"/>
+        <universal name="Algae Soup" level="liked"/>
+        <universal name="Artichoke Dip" level="liked"/>
+        <universal name="Autumn's Bounty" level="liked"/>
+        <universal name="Baked Fish" level="liked"/>
+        <universal name="Banana Pudding" level="liked"/>
+        <universal name="Bean Hotpot" level="liked"/>
+        <universal name="Blackberry Cobbler" level="liked"/>
+        <universal name="Blueberry Tart" level="liked"/>
+        <universal name="Bruschetta" level="liked"/>
+        <universal name="Carp Surprise" level="liked"/>
+        <universal name="Cheese Cauliflower" level="liked"/>
+        <universal name="Chocolate Cake" level="liked"/>
+        <universal name="Chowder" level="liked"/>
+        <universal name="Coleslaw" level="liked"/>
+        <universal name="Complete Breakfast" level="liked"/>
+        <universal name="Cookie" level="liked"/>
+        <universal name="Crab Cakes" level="liked"/>
+        <universal name="Cranberry Candy" level="liked"/>
+        <universal name="Cranberry Sauce" level="liked"/>
+        <universal name="Crispy Bass" level="liked"/>
+        <universal name="Dish O' The Sea" level="liked"/>
+        <universal name="Eggplant Parmesan" level="liked"/>
+        <universal name="Escargot" level="liked"/>
+        <universal name="Farmer's Lunch" level="liked"/>
+        <universal name="Fiddlehead Risotto" level="liked"/>
+        <universal name="Fish Stew" level="liked"/>
+        <universal name="Fish Taco" level="liked"/>
+        <universal name="Fried Calamari" level="liked"/>
+        <universal name="Fried Eel" level="liked"/>
+        <universal name="Fried Mushroom" level="liked"/>
+        <universal name="Fruit Salad" level="liked"/>
+        <universal name="Ginger Ale" level="liked"/>
+        <universal name="Glazed Yams" level="liked"/>
+        <universal name="Hashbrowns" level="liked"/>
+        <universal name="Ice Cream" level="liked"/>
+        <universal name="Lobster Bisque" level="liked"/>
+        <universal name="Lucky Lunch" level="liked"/>
+        <universal name="Maki Roll" level="liked"/>
+        <universal name="Mango Sticky Rice" level="liked"/>
+        <universal name="Maple Bar" level="liked"/>
+        <universal name="Miner's Treat" level="liked"/>
+        <universal name="Moss Soup" level="liked"/>
+        <universal name="Omelet" level="liked"/>
+        <universal name="Pale Broth" level="liked"/>
+        <universal name="Pancakes" level="liked"/>
+        <universal name="Parsnip Soup" level="liked"/>
+        <universal name="Pepper Poppers" level="liked"/>
+        <universal name="Pink Cake" level="liked"/>
+        <universal name="Pizza" level="liked"/>
+        <universal name="Plum Pudding" level="liked"/>
+        <universal name="Poi" level="liked"/>
+        <universal name="Poppyseed Muffin" level="liked"/>
+        <universal name="Pumpkin Pie" level="liked"/>
+        <universal name="Pumpkin Soup" level="liked"/>
+        <universal name="Radish Salad" level="liked"/>
+        <universal name="Red Plate" level="liked"/>
+        <universal name="Rhubarb Pie" level="liked"/>
+        <universal name="Rice Pudding" level="liked"/>
+        <universal name="Roasted Hazelnuts" level="liked"/>
+        <universal name="Roots Platter" level="liked"/>
+        <universal name="Salad" level="liked"/>
+        <universal name="Salmon Dinner" level="liked"/>
+        <universal name="Sashimi" level="liked"/>
+        <universal name="Shrimp Cocktail" level="liked"/>
+        <universal name="Spaghetti" level="liked"/>
+        <universal name="Spicy Eel" level="liked"/>
+        <universal name="Squid Ink Ravioli" level="liked"/>
+        <universal name="Stir Fry" level="liked"/>
+        <universal name="Stuffing" level="liked"/>
+        <universal name="Super Meal" level="liked"/>
+        <universal name="Survival Burger" level="liked"/>
+        <universal name="Tom Kha Soup" level="liked"/>
+        <universal name="Tortilla" level="liked"/>
+        <universal name="Triple Shot Espresso" level="liked"/>
+        <universal name="Tropical Curry" level="liked"/>
+        <universal name="Trout Soup" level="liked"/>
+        <universal name="Vegetable Medley" level="liked"/>
+        <universal name="Blue Jazz" level="liked"/>
+        <universal name="Crocus" level="liked"/>
+        <universal name="Fairy Rose" level="liked"/>
+        <universal name="Summer Spangle" level="liked"/>
+        <universal name="Sunflower" level="liked"/>
+        <universal name="Sweet Pea" level="liked"/>
+        <universal name="Tulip" level="liked"/>
+        <universal name="Earth Crystal" level="liked"/>
+        <universal name="Fire Quartz" level="liked"/>
+        <universal name="Frozen Tear" level="liked"/>
+        <universal name="Apple" level="liked"/>
+        <universal name="Apricot" level="liked"/>
+        <universal name="Cherry" level="liked"/>
+        <universal name="Orange" level="liked"/>
+        <universal name="Peach" level="liked"/>
+        <universal name="Pomegranate" level="liked"/>
+        <universal name="Amethyst" level="liked"/>
+        <universal name="Aquamarine" level="liked"/>
+        <universal name="Diamond" level="liked"/>
+        <universal name="Emerald" level="liked"/>
+        <universal name="Jade" level="liked"/>
+        <universal name="Ruby" level="liked"/>
+        <universal name="Topaz" level="liked"/>
+        <universal name="Amaranth" level="liked"/>
+        <universal name="Artichoke" level="liked"/>
+        <universal name="Beet" level="liked"/>
+        <universal name="Bok Choy" level="liked"/>
+        <universal name="Broccoli" level="liked"/>
+        <universal name="Carrot" level="liked"/>
+        <universal name="Cauliflower" level="liked"/>
+        <universal name="Corn" level="liked"/>
+        <universal name="Eggplant" level="liked"/>
+        <universal name="Fiddlehead Fern" level="liked"/>
+        <universal name="Garlic" level="liked"/>
+        <universal name="Green Bean" level="liked"/>
+        <universal name="Kale" level="liked"/>
+        <universal name="Parsnip" level="liked"/>
+        <universal name="Potato" level="liked"/>
+        <universal name="Pumpkin" level="liked"/>
+        <universal name="Radish" level="liked"/>
+        <universal name="Red Cabbage" level="liked"/>
+        <universal name="Summer Squash" level="liked"/>
+        <universal name="Taro Root" level="liked"/>
+        <universal name="Tomato" level="liked"/>
+        <universal name="Yam" level="liked"/>
+        <universal name="Life Elixir" level="liked"/>
+        <universal name="Maple Syrup" level="liked"/>
+        <universal name="Piña Colada" level="liked"/>
+        <universal name="Rainbow Shell" level="liked"/>
+        <universal name="Treasure Chest" level="liked"/>
+    </universals>    
+</gifts>

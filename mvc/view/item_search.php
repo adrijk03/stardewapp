@@ -27,6 +27,9 @@
         </div>
     </menu>
     <?php
+    for ($i = 0; $i < 100; $i++) {
+        echo "<h1>prueba</h1>";
+    }
     include "../../includes/footer.html";
     ?>
 </body>
