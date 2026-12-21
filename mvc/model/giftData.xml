@@ -4,7 +4,7 @@
         <npc name="Alex" img="Alex.png"/>
         <npc name="Elliott" img="Elliott.png"/>
         <npc name="Harvey" img="Harvey.png"/>
-        <npc name="Sam" img="Sam.png"/>
+        <!-- <npc name="Sam" img="Sam.png"/>
         <npc name="Sebastian" img="Sebastian.png"/>
         <npc name="Shane" img="Shane.png"/>
         <npc name="Abigail" img="Abigail.png"/>
@@ -34,7 +34,7 @@
         <npc name="Sandy" img="Sandy.png"/>
         <npc name="Vincent" img="Vincent.png"/>
         <npc name="Willy" img="Willy.png"/>
-        <npc name="Wizard" img="Wizard.png"/>
+        <npc name="Wizard" img="Wizard.png"/> -->
     </npcs>
 
     <items>
