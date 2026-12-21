@@ -137,6 +137,35 @@ menu img {
   font-size: clamp(0.9rem, 2.25vh, 1.2rem);
 }
 
+.check-box {
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.check {
+  appearance: none;
+  background-color: var(--light-brown);
+  height: 1rem;
+  width: 1rem;
+  border: var(--medium-brown) 2px solid;
+}
+
+.check:focus {
+  appearance: none;
+  background-color: var(--light-brown);
+  height: 1rem;
+  width: 1rem;
+  border: var(--dark-brown) 2px solid;
+}
+
+.check:checked {
+  background-color: var(--medium-brown);
+  background-image: url("img/check.svg");
+  background-size: contain;
+  border: var(--dark-brown) 2px solid;
+}
+
 /* Main section */
 .main-info {
   display: flex;

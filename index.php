@@ -18,6 +18,13 @@
     <menu>
         <button type="button" class="btt-items"><img src="img/Wine.png"></button>
         <button type="button" class="btt-villagers"><img src="img/Abigail_Icon.png"></button>
+        <div class="check-box">
+            <span>Toggle items:</span>
+            <input class="check" type="checkbox" name="loved" value="loved" checked>
+            <label for="loved">Loved</label>
+            <input class="check" type="checkbox" name="liked" value="liked" checked>
+            <label for="liked">Liked</label>
+        </div>
         <div class="search-box">
             <img src="img/Magnifying_Glass.png">
             <form action="">

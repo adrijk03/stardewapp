@@ -4,6 +4,8 @@ class Model {
     this.items = [];
     this.gifts = [];
     this.universals = [];
+    this.definedNpcs = [];
+    this.filteredNpcs = [];
   }
   async loadGiftData() {
     try {
@@ -99,5 +101,18 @@ class Model {
     const universals = this.universals.filter((u) => !names.has(u.name));
 
     return [...gifts, ...universals];
+  }
+
+  filterNpcs() {
+    const text = document
+      .getElementById("search-input")
+      .value.trim()
+      .toLowerCase();
+    this.filteredNpcs = text
+      ? this.definedNpcs.filter((n) =>
+          String(n.npcName).toLowerCase().startsWith(text),
+        )
+      : [...this.definedNpcs];
+    return this.filteredNpcs;
   }
 }
