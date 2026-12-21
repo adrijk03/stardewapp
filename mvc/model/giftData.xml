@@ -4,14 +4,14 @@
         <npc name="Alex" img="Alex.png"/>
         <npc name="Elliott" img="Elliott.png"/>
         <npc name="Harvey" img="Harvey.png"/>
-        <!-- <npc name="Sam" img="Sam.png"/>
+        <npc name="Sam" img="Sam.png"/>
         <npc name="Sebastian" img="Sebastian.png"/>
         <npc name="Shane" img="Shane.png"/>
         <npc name="Abigail" img="Abigail.png"/>
         <npc name="Emily" img="Emily.png"/>
         <npc name="Haley" img="Haley.png"/>
         <npc name="Leah" img="Leah.png"/>
-        <npc name="Maru" img="Maru.png"/>
+        <!-- <npc name="Maru" img="Maru.png"/>
         <npc name="Penny" img="Penny.png"/>
         <npc name="Caroline" img="Caroline.png"/>
         <npc name="Clint" img="Clint.png"/>
@@ -159,6 +159,281 @@
         <gift npc ="Harvey" name="Rainbow Shell" level="hated"/>
         <gift npc ="Harvey" name="Salmonberry" level="hated"/>
         <gift npc ="Harvey" name="Spice Berry" level="hated"/>
+        <gift npc ="Sam" name="Cactus Fruit" level="loved"/>
+        <gift npc ="Sam" name="Maple Bar" level="loved"/>
+        <gift npc ="Sam" name="Pizza" level="loved"/>
+        <gift npc ="Sam" name="Tigerseye" level="loved"/>
+        <gift npc ="Sam" name="Joja Cola" level="liked"/>
+        <gift npc ="Sam" name="Egg" level="liked"/>
+        <gift npc ="Sam" name="Large Egg" level="liked"/>
+        <gift npc ="Sam" name="Brown Egg" level="liked"/>
+        <gift npc ="Sam" name="Large Brown Egg" level="liked"/>
+        <gift npc ="Sam" name="Duck Egg" level="liked"/>
+        <gift npc ="Sam" name="Golden Egg" level="liked"/>
+        <gift npc ="Sam" name="Ostrich Egg" level="liked"/>
+        <gift npc ="Sam" name="Amaranth" level="disliked"/>
+        <gift npc ="Sam" name="Artichoke" level="disliked"/>
+        <gift npc ="Sam" name="Beet" level="disliked"/>
+        <gift npc ="Sam" name="Bok Choy" level="disliked"/>
+        <gift npc ="Sam" name="Broccoli" level="disliked"/>
+        <gift npc ="Sam" name="Carrot" level="disliked"/>
+        <gift npc ="Sam" name="Cauliflower" level="disliked"/>
+        <gift npc ="Sam" name="Corn" level="disliked"/>
+        <gift npc ="Sam" name="Eggplant" level="disliked"/>
+        <gift npc ="Sam" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc ="Sam" name="Garlic" level="disliked"/>
+        <gift npc ="Sam" name="Green Bean" level="disliked"/>
+        <gift npc ="Sam" name="Kale" level="disliked"/>
+        <gift npc ="Sam" name="Parsnip" level="disliked"/>
+        <gift npc ="Sam" name="Potato" level="disliked"/>
+        <gift npc ="Sam" name="Pumpkin" level="disliked"/>
+        <gift npc ="Sam" name="Radish" level="disliked"/>
+        <gift npc ="Sam" name="Red Cabbage" level="disliked"/>
+        <gift npc ="Sam" name="Summer Squash" level="disliked"/>
+        <gift npc ="Sam" name="Taro Root" level="disliked"/>
+        <gift npc ="Sam" name="Tomato" level="disliked"/>
+        <gift npc ="Sam" name="Yam" level="disliked"/>
+        <gift npc ="Sam" name="Duck Mayonnaise" level="hated"/>
+        <gift npc ="Sam" name="Mayonnaise" level="hated"/>
+        <gift npc ="Sam" name="Pickles" level="hated"/>
+        <gift npc ="Sebastian" name="Frog Egg" level="loved"/>
+        <gift npc ="Sebastian" name="Frozen Tear" level="loved"/>
+        <gift npc ="Sebastian" name="Obsidian" level="loved"/>
+        <gift npc ="Sebastian" name="Pumpkin Soup" level="loved"/>
+        <gift npc ="Sebastian" name="Sashimi" level="loved"/>
+        <gift npc ="Sebastian" name="Void Egg" level="loved"/>
+        <gift npc ="Sebastian" name="Flounder" level="liked"/>
+        <gift npc ="Sebastian" name="Quartz" level="liked"/>
+        <gift npc ="Sebastian" name="Combat Quarterly" level="liked"/>
+        <gift npc ="Sebastian" name="Monster Compendium" level="liked"/>
+        <gift npc ="Sebastian" name="Blue Jazz" level="disliked"/>
+        <gift npc ="Sebastian" name="Crocus" level="disliked"/>
+        <gift npc ="Sebastian" name="Fairy Rose" level="disliked"/>
+        <gift npc ="Sebastian" name="Summer Spangle" level="disliked"/>
+        <gift npc ="Sebastian" name="Sunflower" level="disliked"/>
+        <gift npc ="Sebastian" name="Sweet Pea" level="disliked"/>
+        <gift npc ="Sebastian" name="Tulip" level="disliked"/>
+        <gift npc ="Sebastian" name="Complete Breakfast" level="hated"/>
+        <gift npc ="Sebastian" name="Farmer's Lunch" level="hated"/>
+        <gift npc ="Sebastian" name="Omelet" level="hated"/>
+        <gift npc ="Sebastian" name="Piña Colada" level="hated"/>
+        <gift npc ="Sebastian" name="Aged Roe" level="hated"/>
+        <gift npc ="Sebastian" name="Beer" level="hated"/>
+        <gift npc ="Sebastian" name="Caviar" level="hated"/>
+        <gift npc ="Sebastian" name="Cheese" level="hated"/>
+        <gift npc ="Sebastian" name="Cloth" level="hated"/>
+        <gift npc ="Sebastian" name="Dinosaur Mayonnaise" level="hated"/>
+        <gift npc ="Sebastian" name="Dried Fruit" level="hated"/>
+        <gift npc ="Sebastian" name="Dried Mushrooms" level="hated"/>
+        <gift npc ="Sebastian" name="Duck Mayonnaise" level="hated"/>
+        <gift npc ="Sebastian" name="Goat Cheese" level="hated"/>
+        <gift npc ="Sebastian" name="Honey" level="hated"/>
+        <gift npc ="Sebastian" name="Jelly" level="hated"/>
+        <gift npc ="Sebastian" name="Juice" level="hated"/>
+        <gift npc ="Sebastian" name="Mayonnaise" level="hated"/>
+        <gift npc ="Sebastian" name="Mead" level="hated"/>
+        <gift npc ="Sebastian" name="Pale Ale" level="hated"/>
+        <gift npc ="Sebastian" name="Pickles" level="hated"/>
+        <gift npc ="Sebastian" name="Raisins" level="hated"/>
+        <gift npc ="Sebastian" name="Smoked Fish" level="hated"/>
+        <gift npc ="Sebastian" name="Truffle Oil" level="hated"/>
+        <gift npc ="Sebastian" name="Wine" level="hated"/>
+        <gift npc ="Shane" name="Beer" level="loved"/>
+        <gift npc ="Shane" name="Hot Pepper" level="loved"/>
+        <gift npc ="Shane" name="Pepper Poppers" level="loved"/>
+        <gift npc ="Shane" name="Pizza" level="loved"/>
+        <gift npc ="Shane" name="Egg" level="liked"/>
+        <gift npc ="Shane" name="Large Egg" level="liked"/>
+        <gift npc ="Shane" name="Brown Egg" level="liked"/>
+        <gift npc ="Shane" name="Large Brown Egg" level="liked"/>
+        <gift npc ="Shane" name="Duck Egg" level="liked"/>
+        <gift npc ="Shane" name="Golden Egg" level="liked"/>
+        <gift npc ="Shane" name="Ostrich Egg" level="liked"/>
+        <gift npc ="Shane" name="Ancient Fruit" level="liked"/>
+        <gift npc ="Shane" name="Apple" level="liked"/>
+        <gift npc ="Shane" name="Apricot" level="liked"/>
+        <gift npc ="Shane" name="Banana" level="liked"/>
+        <gift npc ="Shane" name="Blackberry" level="liked"/>
+        <gift npc ="Shane" name="Blueberry" level="liked"/>
+        <gift npc ="Shane" name="Cactus Fruit" level="liked"/>
+        <gift npc ="Shane" name="Cherry" level="liked"/>
+        <gift npc ="Shane" name="Coconut" level="liked"/>
+        <gift npc ="Shane" name="Cranberries" level="liked"/>
+        <gift npc ="Shane" name="Crystal Fruit" level="liked"/>
+        <gift npc ="Shane" name="Grape" level="liked"/>
+        <gift npc ="Shane" name="Mango" level="liked"/>
+        <gift npc ="Shane" name="Melon" level="liked"/>
+        <gift npc ="Shane" name="Orange" level="liked"/>
+        <gift npc ="Shane" name="Peach" level="liked"/>
+        <gift npc ="Shane" name="Pineapple" level="liked"/>
+        <gift npc ="Shane" name="Pomegranate" level="liked"/>
+        <gift npc ="Shane" name="Powdermelon" level="liked"/>
+        <gift npc ="Shane" name="Qi Fruit" level="liked"/>
+        <gift npc ="Shane" name="Rhubarb" level="liked"/>
+        <gift npc ="Shane" name="Salmonberry" level="liked"/>
+        <gift npc ="Shane" name="Spice Berry" level="liked"/>
+        <gift npc ="Shane" name="Starfruit" level="liked"/>
+        <gift npc ="Shane" name="Strawberry" level="liked"/>
+        <gift npc ="Shane" name="Wild Plum" level="liked"/>
+        <gift npc ="Shane" name="Pickles" level="hated"/>
+        <gift npc ="Abigail" name="Amethyst" level="loved"/>
+        <gift npc ="Abigail" name="Banana Pudding" level="loved"/>
+        <gift npc ="Abigail" name="Blackberry Cobbler" level="loved"/>
+        <gift npc ="Abigail" name="Chocolate Cake" level="loved"/>
+        <gift npc ="Abigail" name="Monster Compendium" level="loved"/>
+        <gift npc ="Abigail" name="Pufferfish" level="loved"/>
+        <gift npc ="Abigail" name="Pumpkin" level="loved"/>
+        <gift npc ="Abigail" name="Spicy Eel" level="loved"/>
+        <gift npc ="Abigail" name="Ancient Sword" level="liked"/>
+        <gift npc ="Abigail" name="Basilisk Paw" level="liked"/>
+        <gift npc ="Abigail" name="Bone Flute" level="liked"/>
+        <gift npc ="Abigail" name="Combat Quarterly" level="liked"/>
+        <gift npc ="Abigail" name="Amaranth" level="disliked"/>
+        <gift npc ="Abigail" name="Artichoke" level="disliked"/>
+        <gift npc ="Abigail" name="Beet" level="disliked"/>
+        <gift npc ="Abigail" name="Bok Choy" level="disliked"/>
+        <gift npc ="Abigail" name="Broccoli" level="disliked"/>
+        <gift npc ="Abigail" name="Carrot" level="disliked"/>
+        <gift npc ="Abigail" name="Cauliflower" level="disliked"/>
+        <gift npc ="Abigail" name="Corn" level="disliked"/>
+        <gift npc ="Abigail" name="Eggplant" level="disliked"/>
+        <gift npc ="Abigail" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc ="Abigail" name="Garlic" level="disliked"/>
+        <gift npc ="Abigail" name="Green Bean" level="disliked"/>
+        <gift npc ="Abigail" name="Kale" level="disliked"/>
+        <gift npc ="Abigail" name="Parsnip" level="disliked"/>
+        <gift npc ="Abigail" name="Potato" level="disliked"/>
+        <gift npc ="Abigail" name="Radish" level="disliked"/>
+        <gift npc ="Abigail" name="Red Cabbage" level="disliked"/>
+        <gift npc ="Abigail" name="Summer Squash" level="disliked"/>
+        <gift npc ="Abigail" name="Taro Root" level="disliked"/>
+        <gift npc ="Abigail" name="Tomato" level="disliked"/>
+        <gift npc ="Abigail" name="Yam" level="disliked"/>
+        <gift npc ="Emily" name="Amethyst" level="loved"/>
+        <gift npc ="Emily" name="Aquamarine" level="loved"/>
+        <gift npc ="Emily" name="Cloth" level="loved"/>
+        <gift npc ="Emily" name="Emerald" level="loved"/>
+        <gift npc ="Emily" name="Jade" level="loved"/>
+        <gift npc ="Emily" name="Parrot Egg" level="loved"/>
+        <gift npc ="Emily" name="Ruby" level="loved"/>
+        <gift npc ="Emily" name="Survival Burger" level="loved"/>
+        <gift npc ="Emily" name="Topaz" level="loved"/>
+        <gift npc ="Emily" name="Wool" level="loved"/>
+        <gift npc ="Emily" name="Fried Eel" level="disliked"/>
+        <gift npc ="Emily" name="Ice Cream" level="disliked"/>
+        <gift npc ="Emily" name="Rice Pudding" level="disliked"/>
+        <gift npc ="Emily" name="Spicy Eel" level="disliked"/>
+        <gift npc ="Emily" name="Fish Taco" level="hated"/>
+        <gift npc ="Emily" name="Maki Roll" level="hated"/>
+        <gift npc ="Emily" name="Salmon Dinner" level="hated"/>
+        <gift npc ="Emily" name="Sashimi" level="hated"/>
+        <gift npc ="Haley" name="Coconut" level="loved"/>
+        <gift npc ="Haley" name="Fruit Salad" level="loved"/>
+        <gift npc ="Haley" name="Pink Cake" level="loved"/>
+        <gift npc ="Haley" name="Sunflower" level="loved"/>
+        <gift npc ="Haley" name="Daffodil" level="liked"/>
+        <gift npc ="Haley" name="Amaranth" level="disliked"/>
+        <gift npc ="Haley" name="Artichoke" level="disliked"/>
+        <gift npc ="Haley" name="Beet" level="disliked"/>
+        <gift npc ="Haley" name="Bok Choy" level="disliked"/>
+        <gift npc ="Haley" name="Broccoli" level="disliked"/>
+        <gift npc ="Haley" name="Carrot" level="disliked"/>
+        <gift npc ="Haley" name="Cauliflower" level="disliked"/>
+        <gift npc ="Haley" name="Corn" level="disliked"/>
+        <gift npc ="Haley" name="Eggplant" level="disliked"/>
+        <gift npc ="Haley" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc ="Haley" name="Garlic" level="disliked"/>
+        <gift npc ="Haley" name="Green Bean" level="disliked"/>
+        <gift npc ="Haley" name="Kale" level="disliked"/>
+        <gift npc ="Haley" name="Parsnip" level="disliked"/>
+        <gift npc ="Haley" name="Potato" level="disliked"/>
+        <gift npc ="Haley" name="Pumpkin" level="disliked"/>
+        <gift npc ="Haley" name="Radish" level="disliked"/>
+        <gift npc ="Haley" name="Red Cabbage" level="disliked"/>
+        <gift npc ="Haley" name="Summer Squash" level="disliked"/>
+        <gift npc ="Haley" name="Taro Root" level="disliked"/>
+        <gift npc ="Haley" name="Tomato" level="disliked"/>
+        <gift npc ="Haley" name="Yam" level="disliked"/>
+        <gift npc ="Haley" name="Prismatic Shard" level="hated"/>
+        <gift npc ="Leah" name="Goat Cheese" level="loved"/>
+        <gift npc ="Leah" name="Poppyseed Muffin" level="loved"/>
+        <gift npc ="Leah" name="Salad" level="loved"/>
+        <gift npc ="Leah" name="Stir Fry" level="loved"/>
+        <gift npc ="Leah" name="Truffle" level="loved"/>
+        <gift npc ="Leah" name="Vegetable Medley" level="loved"/>
+        <gift npc ="Leah" name="Wine" level="loved"/>
+        <gift npc ="Leah" name="Egg" level="liked"/>
+        <gift npc ="Leah" name="Large Egg" level="liked"/>
+        <gift npc ="Leah" name="Brown Egg" level="liked"/>
+        <gift npc ="Leah" name="Large Brown Egg" level="liked"/>
+        <gift npc ="Leah" name="Duck Egg" level="liked"/>
+        <gift npc ="Leah" name="Golden Egg" level="liked"/>
+        <gift npc ="Leah" name="Ostrich Egg" level="liked"/>
+        <gift npc ="Leah" name="Ancient Fruit" level="liked"/>
+        <gift npc ="Leah" name="Apple" level="liked"/>
+        <gift npc ="Leah" name="Apricot" level="liked"/>
+        <gift npc ="Leah" name="Banana" level="liked"/>
+        <gift npc ="Leah" name="Blackberry" level="liked"/>
+        <gift npc ="Leah" name="Blueberry" level="liked"/>
+        <gift npc ="Leah" name="Cactus Fruit" level="liked"/>
+        <gift npc ="Leah" name="Cherry" level="liked"/>
+        <gift npc ="Leah" name="Coconut" level="liked"/>
+        <gift npc ="Leah" name="Cranberries" level="liked"/>
+        <gift npc ="Leah" name="Crystal Fruit" level="liked"/>
+        <gift npc ="Leah" name="Grape" level="liked"/>
+        <gift npc ="Leah" name="Hot Pepper" level="liked"/>
+        <gift npc ="Leah" name="Mango" level="liked"/>
+        <gift npc ="Leah" name="Melon" level="liked"/>
+        <gift npc ="Leah" name="Orange" level="liked"/>
+        <gift npc ="Leah" name="Peach" level="liked"/>
+        <gift npc ="Leah" name="Pineapple" level="liked"/>
+        <gift npc ="Leah" name="Pomegranate" level="liked"/>
+        <gift npc ="Leah" name="Powdermelon" level="liked"/>
+        <gift npc ="Leah" name="Qi Fruit" level="liked"/>
+        <gift npc ="Leah" name="Rhubarb" level="liked"/>
+        <gift npc ="Leah" name="Salmonberry" level="liked"/>
+        <gift npc ="Leah" name="Spice Berry" level="liked"/>
+        <gift npc ="Leah" name="Starfruit" level="liked"/>
+        <gift npc ="Leah" name="Strawberry" level="liked"/>
+        <gift npc ="Leah" name="Wild Plum" level="liked"/>
+        <gift npc ="Leah" name="Milk" level="liked"/>
+        <gift npc ="Leah" name="Large Milk" level="liked"/>
+        <gift npc ="Leah" name="Goat Milk" level="liked"/>
+        <gift npc ="Leah" name="Large Goat Milk" level="liked"/>
+        <gift npc ="Leah" name="Chanterelle" level="liked"/>
+        <gift npc ="Leah" name="Common Mushroom" level="liked"/>
+        <gift npc ="Leah" name="Daffodil" level="liked"/>
+        <gift npc ="Leah" name="Dandelion" level="liked"/>
+        <gift npc ="Leah" name="Driftwood" level="liked"/>
+        <gift npc ="Leah" name="Ginger" level="liked"/>
+        <gift npc ="Leah" name="Hazelnut" level="liked"/>
+        <gift npc ="Leah" name="Holly" level="liked"/>
+        <gift npc ="Leah" name="Leek" level="liked"/>
+        <gift npc ="Leah" name="Magma Cap" level="liked"/>
+        <gift npc ="Leah" name="Morel" level="liked"/>
+        <gift npc ="Leah" name="Purple Mushroom" level="liked"/>
+        <gift npc ="Leah" name="Snow Yam" level="liked"/>
+        <gift npc ="Leah" name="Spring Onion" level="liked"/>
+        <gift npc ="Leah" name="Wild Horseradish" level="liked"/>
+        <gift npc ="Leah" name="Winter Root" level="liked"/>
+        <gift npc ="Leah" name="Fire Quartz" level="disliked"/>
+        <gift npc ="Leah" name="Frozen Tear" level="disliked"/>
+        <gift npc ="Leah" name="Amethyst" level="disliked"/>
+        <gift npc ="Leah" name="Aquamarine" level="disliked"/>
+        <gift npc ="Leah" name="Emerald" level="disliked"/>
+        <gift npc ="Leah" name="Jade" level="disliked"/>
+        <gift npc ="Leah" name="Ruby" level="disliked"/>
+        <gift npc ="Leah" name="Topaz" level="disliked"/>
+        <gift npc ="Leah" name="Carp Surprise" level="disliked"/>
+        <gift npc ="Leah" name="Cookie" level="disliked"/>
+        <gift npc ="Leah" name="Ice Cream" level="disliked"/>
+        <gift npc ="Leah" name="Pink Cake" level="disliked"/>
+        <gift npc ="Leah" name="Rice Pudding" level="disliked"/>
+        <gift npc ="Leah" name="Survival Burger" level="disliked"/>
+        <gift npc ="Leah" name="Tortilla" level="disliked"/>
+        <gift npc ="Leah" name="Hashbrowns" level="hated"/>
+        <gift npc ="Leah" name="Pancakes" level="hated"/>
+        <gift npc ="Leah" name="Pizza" level="hated"/>
     </gifts_list>
 
     <universals>
