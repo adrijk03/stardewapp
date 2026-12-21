@@ -1,7 +1,14 @@
 class View {
-  changeSearchBox(button) {
+  changeSearchBox(option) {
     // Crear funcion
     const input = document.querySelector("#search-input");
+    if (option == 0) {
+      input.name = "villagers";
+      input.placeholder = "Insert villager name";
+    } else if (option == 1) {
+      input.name = "items";
+      input.placeholder = "Insert item name";
+    }
   }
 
   printNpcs(npcData) {

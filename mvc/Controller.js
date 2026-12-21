@@ -20,11 +20,11 @@ class Controller {
 
     document.querySelector(".btt-villagers").addEventListener("click", () => {
       this.view.printNpcs(npcData);
-      this.view.changeSearchBox("villagers");
+      this.view.changeSearchBox(0);
     });
 
     document.querySelector(".btt-items").addEventListener("click", () => {
-      this.view.changeSearchBox("items");
+      this.view.changeSearchBox(1);
     });
   }
 }
