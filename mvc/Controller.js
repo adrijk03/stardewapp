@@ -26,8 +26,8 @@ class Controller {
     this.model.definedItems = this.model.items.map((item) => ({
       name: item.name,
       img: item.img,
-      loved: this.model.itemNpcsLoved(item.name),
-      liked: this.model.itemNpcsLiked(item.name),
+      loved: this.model.itemReactions(item.name, "loved"),
+      liked: this.model.itemReactions(item.name, "liked"),
     }));
 
     document.querySelector(".btt-villagers").addEventListener("click", () => {
@@ -40,7 +40,7 @@ class Controller {
       this.view.displayColumn(likedCheckbox.checked, "liked");
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
       if (!lovedCheckbox.checked && !likedCheckbox.checked) {
-        this.view.displayNpcTables(false);
+        this.view.displayTables(false, "npc");
       }
       this.view.changeSearchBox(0);
     });
@@ -55,7 +55,7 @@ class Controller {
       this.view.displayColumn(likedCheckbox.checked, "liked");
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
       if (!lovedCheckbox.checked && !likedCheckbox.checked) {
-        this.view.displayItemTables(false);
+        this.view.displayTables(false, "item");
       } else if (!lovedCheckbox.checked) {
         this.view.displayEmptyTable("liked");
       } else if (!likedCheckbox.checked) {
@@ -66,10 +66,10 @@ class Controller {
 
     searchInput.addEventListener("input", () => {
       if (searchInput.name == "villagers") {
-        let filteredNpcs = this.model.filterNpcs();
+        let filteredNpcs = this.model.filterSearchBox("npc");
         this.view.printNpcs(filteredNpcs);
         if (!likedCheckbox.checked && !lovedCheckbox.checked) {
-          this.view.displayNpcTables(false);
+          this.view.displayTables(false, "npc");
         }
         if (!likedCheckbox.checked) {
           this.view.displayColumn(false, "liked");
@@ -79,10 +79,10 @@ class Controller {
         }
         this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
       } else if ((searchInput.name = "items")) {
-        let filteredItems = this.model.filterItems();
+        let filteredItems = this.model.filterSearchBox("item");
         this.view.printItems(filteredItems);
         if (!likedCheckbox.checked && !lovedCheckbox.checked) {
-          this.view.displayItemTables(false);
+          this.view.displayTables(false, "item");
         }
         if (!likedCheckbox.checked) {
           this.view.displayColumn(false, "liked");
@@ -98,38 +98,38 @@ class Controller {
 
     lovedCheckbox.addEventListener("change", () => {
       if (!likedCheckbox.checked) {
-        this.view.displayItemTables(false);
-        this.view.displayNpcTables(false);
+        this.view.displayTables(false, "item");
+        this.view.displayTables(false, "npc");
       } else if (likedCheckbox.checked) {
-        this.view.displayNpcTables(true);
-        this.view.displayItemTables(true);
+        this.view.displayTables(true, "npc");
+        this.view.displayTables(true, "item");
       }
       if (!lovedCheckbox.checked) {
         this.view.displayColumn(false, "loved");
         this.view.displayEmptyTable("liked");
       } else if (lovedCheckbox.checked) {
         this.view.displayColumn(true, "loved");
-        this.view.displayNpcTables(true);
-        this.view.displayItemTables(true);
+        this.view.displayTables(true, "npc");
+        this.view.displayTables(true, "item");
       }
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
     });
 
     likedCheckbox.addEventListener("change", () => {
       if (!lovedCheckbox.checked) {
-        this.view.displayItemTables(false);
-        this.view.displayNpcTables(false);
+        this.view.displayTables(false, "item");
+        this.view.displayTables(false, "npc");
       } else if (lovedCheckbox.checked) {
-        this.view.displayItemTables(true);
-        this.view.displayNpcTables(true);
+        this.view.displayTables(true, "item");
+        this.view.displayTables(true, "npc");
       }
       if (!likedCheckbox.checked) {
         this.view.displayColumn(false, "liked");
         this.view.displayEmptyTable("loved");
       } else if (likedCheckbox.checked) {
         this.view.displayColumn(true, "liked");
-        this.view.displayItemTables(true);
-        this.view.displayNpcTables(true);
+        this.view.displayTables(true, "item");
+        this.view.displayTables(true, "npc");
       }
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
     });

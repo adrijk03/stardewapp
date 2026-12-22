@@ -103,13 +103,6 @@ class View {
     });
   }
 
-  displayNpcTables(display) {
-    let npctables = document.querySelectorAll(".npc-table");
-    [...npctables].forEach((table) => {
-      table.style.display = display ? "" : "none";
-    });
-  }
-
   printItems(definedItems) {
     const article = document.querySelector("#item-info");
     article.innerHTML = "";
@@ -214,9 +207,10 @@ class View {
     });
   }
 
-  displayItemTables(display) {
-    let itemtables = document.querySelectorAll(".item-table");
-    [...itemtables].forEach((table) => {
+  displayTables(display, type) {
+    const className = `.${type}-table`;
+    const tables = document.querySelectorAll(className);
+    [...tables].forEach((table) => {
       table.style.display = display ? "" : "none";
     });
   }

@@ -113,41 +113,32 @@ class Model {
       .sort((a, b) => a.name.localeCompare(b.name));
   }
 
-  filterNpcs() {
+  itemReactions(item, level) {
+    return this.definedNpcs
+      .filter((n) =>
+        n.gifts.find(
+          (g) =>
+            g.name == item && g.level == (level == "loved" ? "loved" : "liked"),
+        ),
+      )
+      .map((n) => n.name);
+  }
+
+  filterSearchBox(type) {
     const text = document
       .getElementById("search-input")
       .value.trim()
       .toLowerCase();
-    this.filteredNpcs = text
-      ? this.definedNpcs.filter((n) =>
-          String(n.name).toLowerCase().startsWith(text),
-        )
-      : [...this.definedNpcs];
-    return this.filteredNpcs;
-  }
-
-  itemNpcsLiked(item) {
-    return this.definedNpcs
-      .filter((n) => n.gifts.find((g) => g.name == item && g.level == "liked"))
-      .map((n) => n.name);
-  }
-
-  itemNpcsLoved(item) {
-    return this.definedNpcs
-      .filter((n) => n.gifts.find((g) => g.name == item && g.level == "loved"))
-      .map((n) => n.name);
-  }
-
-  filterItems() {
-    const text = document
-      .getElementById("search-input")
-      .value.trim()
-      .toLowerCase();
-    this.filteredItems = text
-      ? this.definedItems.filter((i) =>
-          String(i.name).toLowerCase().startsWith(text),
-        )
-      : [...this.definedItems];
-    return this.filteredItems;
+    const defined = type == "npc" ? this.definedNpcs : this.definedItems;
+    const filtered = text
+      ? defined.filter((n) => String(n.name).toLowerCase().startsWith(text))
+      : [...defined];
+    if (type == "npc") {
+      this.filteredNpcs = filtered;
+      return this.filteredNpcs;
+    } else if (type == "item") {
+      this.filteredItems = filtered;
+      return this.filteredItems;
+    }
   }
 }
