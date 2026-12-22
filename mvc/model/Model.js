@@ -53,10 +53,12 @@ class Model {
     }
 
     const itemsXML = Array.from(xmlDoc.getElementsByTagName("item"));
-    const item = itemsXML.map((u) => ({
-      name: u.getAttribute("name"),
-      img: u.getAttribute("img"),
-    }));
+    const item = itemsXML
+      .map((u) => ({
+        name: u.getAttribute("name"),
+        img: u.getAttribute("img"),
+      }))
+      .sort((a, b) => a.name.localeCompare(b.name));
 
     this.items = item;
     return this.items;
@@ -122,5 +124,17 @@ class Model {
         )
       : [...this.definedNpcs];
     return this.filteredNpcs;
+  }
+
+  itemNpcsLiked(item) {
+    return this.definedNpcs
+      .filter((n) => n.gifts.find((g) => g.name == item && g.level == "liked"))
+      .map((n) => n.name);
+  }
+
+  itemNpcsLoved(item) {
+    return this.definedNpcs
+      .filter((n) => n.gifts.find((g) => g.name == item && g.level == "loved"))
+      .map((n) => n.name);
   }
 }

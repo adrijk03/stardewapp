@@ -23,8 +23,17 @@ class Controller {
     }));
 
     // ITEM array definition
+    this.model.definedItems = this.model.items.map((item) => ({
+      name: item.name,
+      img: item.img,
+      loved: this.model.itemNpcsLoved(item.name),
+      liked: this.model.itemNpcsLiked(item.name),
+    }));
 
     document.querySelector(".btt-villagers").addEventListener("click", () => {
+      document.querySelectorAll(".item-table").forEach((table) => {
+        document.querySelector("#item-info").removeChild(table);
+      });
       this.view.printNpcs(this.model.definedNpcs);
       this.view.displayColumn(lovedCheckbox.checked, "loved");
       this.view.displayColumn(likedCheckbox.checked, "liked");
@@ -39,16 +48,14 @@ class Controller {
       document.querySelectorAll(".npc-table").forEach((table) => {
         document.querySelector("#npc-info").removeChild(table);
       });
+      this.view.printItems(this.model.definedItems); // Incomplete function
+      this.view.displayColumn(lovedCheckbox.checked, "loved");
+      this.view.displayColumn(likedCheckbox.checked, "liked");
+      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
+      if (!lovedCheckbox.checked && !likedCheckbox.checked) {
+        this.view.displayItemTables(false); // Inexistent function
+      }
       this.view.changeSearchBox(1);
-      // Pruebas
-      const article = document.querySelector("#item-info");
-      const ul = document.createElement("ul");
-      article.appendChild(ul);
-      this.model.items.forEach((item) => {
-        const li = document.createElement("li");
-        ul.appendChild(li);
-        li.textContent = `Name: ${item.name} | Img: ${item.img}`;
-      });
     });
 
     searchInput.addEventListener("input", () => {
