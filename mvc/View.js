@@ -26,20 +26,24 @@ class View {
       return colgroup;
     };
 
-    // Tabla de cabecera
     const headerTable = document.createElement("table");
     headerTable.classList.add("npc-table", "npc-header");
     headerTable.appendChild(createColgroup());
     const headerTr = document.createElement("tr");
-    ["Villager", "Loved Items", "Liked Items"].forEach((text) => {
-      const th = document.createElement("th");
-      th.textContent = text;
-      headerTr.appendChild(th);
-    });
+    const th1 = document.createElement("th");
+    const th2 = document.createElement("th");
+    const th3 = document.createElement("th");
+    th1.textContent = "Villager";
+    th2.textContent = "Loved Items";
+    th3.textContent = "Liked Items";
+    headerTr.appendChild(th1);
+    headerTr.appendChild(th2);
+    headerTr.appendChild(th3);
+    th2.classList.add("th-loved");
+    th3.classList.add("th-liked");
     headerTable.appendChild(headerTr);
     article.appendChild(headerTable);
 
-    // Una tabla por NPC
     npcData.forEach((npc) => {
       const table = document.createElement("table");
       table.classList.add("npc-table");
@@ -49,7 +53,6 @@ class View {
       const tr = document.createElement("tr");
       table.appendChild(tr);
 
-      // Celda 1: imagen y nombre
       const tdNpc = document.createElement("td");
       const divNpcId = document.createElement("div");
       divNpcId.classList.add("npc-id");
@@ -64,11 +67,12 @@ class View {
       tdNpc.appendChild(divNpcId);
       tr.appendChild(tdNpc);
 
-      // Celdas 2 y 3: regalos
       const tdLoved = document.createElement("td");
       const tdLiked = document.createElement("td");
       const giftDivLoved = document.createElement("div");
       const giftDivLiked = document.createElement("div");
+      tdLoved.classList.add("td-loved");
+      tdLiked.classList.add("td-liked");
       giftDivLoved.classList.add("gift-td");
       giftDivLiked.classList.add("gift-td");
       tdLoved.appendChild(giftDivLoved);
@@ -96,6 +100,40 @@ class View {
           giftDivLiked.appendChild(divItem);
         }
       });
+    });
+  }
+
+  displayColumn(display, type) {
+    let tdLoved = document.querySelectorAll(".td-loved");
+    let thLoved = document.querySelectorAll(".th-loved");
+    let tdLiked = document.querySelectorAll(".td-liked");
+    let thLiked = document.querySelectorAll(".th-liked");
+    let arrayTd = type == "loved" ? [...tdLoved] : [...tdLiked];
+    let arrayTh = type == "loved" ? [...thLoved] : [...thLiked];
+    arrayTd.forEach((td) => {
+      td.style.display = display ? "" : "none";
+    });
+    arrayTh.forEach((th) => {
+      th.style.display = display ? "" : "none";
+    });
+  }
+
+  changeColWidth(checkLoved, checkLiked) {
+    const allChecked = checkLoved && checkLiked;
+    let colLiked = document.querySelectorAll(".col-liked");
+    [...colLiked].forEach((col) => {
+      col.style.width = allChecked ? "50%" : "0%";
+    });
+    let colLoved = document.querySelectorAll(".col-loved");
+    [...colLoved].forEach((col) => {
+      col.style.width = allChecked ? "50%" : "100%";
+    });
+  }
+
+  displayNpcTables(display) {
+    let npctables = document.querySelectorAll(".npc-table");
+    [...npctables].forEach((table) => {
+      table.style.display = display ? "" : "none";
     });
   }
 }

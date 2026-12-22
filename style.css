@@ -214,10 +214,8 @@ menu img {
   vertical-align: top;
 }
 
-.npc-table th:first-child,
-.npc-table td:first-child,
-.npc-table th:nth-child(2),
-.npc-table td:nth-child(2) {
+.npc-table th,
+.npc-table td {
   border: var(--medium-brown) 0px solid;
   border-width: 0px 1.5px 0px 0px;
 }

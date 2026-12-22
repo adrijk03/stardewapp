@@ -20,9 +20,9 @@
         <button type="button" class="btt-villagers"><img src="img/Abigail_Icon.png"></button>
         <div class="check-box">
             <span>Toggle items:</span>
-            <input class="check" type="checkbox" name="loved" value="loved" checked>
+            <input class="check" type="checkbox" name="loved" id="loved-checkbox" checked>
             <label for="loved">Loved</label>
-            <input class="check" type="checkbox" name="liked" value="liked" checked>
+            <input class="check" type="checkbox" name="liked" id="liked-checkbox" checked>
             <label for="liked">Liked</label>
         </div>
         <div class="search-box">

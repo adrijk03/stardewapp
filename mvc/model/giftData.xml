@@ -11,7 +11,7 @@
         <npc name="Emily" img="Emily.png"/>
         <npc name="Haley" img="Haley.png"/>
         <npc name="Leah" img="Leah.png"/>
-        <!-- <npc name="Maru" img="Maru.png"/>
+        <npc name="Maru" img="Maru.png"/>
         <npc name="Penny" img="Penny.png"/>
         <npc name="Caroline" img="Caroline.png"/>
         <npc name="Clint" img="Clint.png"/>
@@ -34,407 +34,1492 @@
         <npc name="Sandy" img="Sandy.png"/>
         <npc name="Vincent" img="Vincent.png"/>
         <npc name="Willy" img="Willy.png"/>
-        <npc name="Wizard" img="Wizard.png"/> -->
+        <npc name="Wizard" img="Wizard.png"/>
     </npcs>
 
     <items>
+        <item name="Complete Breakfast" img="Complete_Breakfast.png"/>
+        <item name="Jack Be Nimble, Jack Be Thick" img="Jack_Be_Nimble,_Jack_Be_Thick.png"/>
+        <item name="Salmon Dinner" img="Salmon_Dinner.png"/>
+        <item name="Egg" img="Egg.png"/>
+        <item name="Large Egg" img="Large_Egg.png"/>
+        <item name="Brown Egg" img="Brown_Egg.png"/>
+        <item name="Large Brown Egg" img="Large_Brown_Egg.png"/>
+        <item name="Duck Egg" img="Duck_Egg.png"/>
+        <item name="Golden Egg" img="Golden_Egg.png"/>
+        <item name="Ostrich Egg" img="Ostrich_Egg.png"/>
+        <item name="Dinosaur Egg" img="Dinosaur_Egg.png"/>
+        <item name="Parrot Egg" img="Parrot_Egg.png"/>
+        <item name="Field Snack" img="Field_Snack.png"/>
+        <item name="Crab Cakes" img="Crab_Cakes.png"/>
+        <item name="Duck Feather" img="Duck_Feather.png"/>
+        <item name="Lobster" img="Lobster.png"/>
+        <item name="Pomegranate" img="Pomegranate.png"/>
+        <item name="Squid Ink" img="Squid_Ink.png"/>
+        <item name="Tom Kha Soup" img="Tom_Kha_Soup.png"/>
+        <item name="All Books" img="All_Books.png"/>
+        <item name="Ancient Fruit" img="Ancient_Fruit.png"/>
+        <item name="Apple" img="Apple.png"/>
+        <item name="Apricot" img="Apricot.png"/>
+        <item name="Banana" img="Banana.png"/>
+        <item name="Blackberry" img="Blackberry.png"/>
+        <item name="Blueberry" img="Blueberry.png"/>
+        <item name="Cactus Fruit" img="Cactus_Fruit.png"/>
+        <item name="Cherry" img="Cherry.png"/>
+        <item name="Coconut" img="Coconut.png"/>
+        <item name="Cranberries" img="Cranberries.png"/>
+        <item name="Crystal Fruit" img="Crystal_Fruit.png"/>
+        <item name="Grape" img="Grape.png"/>
+        <item name="Hot Pepper" img="Hot_Pepper.png"/>
+        <item name="Mango" img="Mango.png"/>
+        <item name="Melon" img="Melon.png"/>
+        <item name="Orange" img="Orange.png"/>
+        <item name="Peach" img="Peach.png"/>
+        <item name="Pineapple" img="Pineapple.png"/>
+        <item name="Powdermelon" img="Powdermelon.png"/>
+        <item name="Qi Fruit" img="Qi_Fruit.png"/>
+        <item name="Rhubarb" img="Rhubarb.png"/>
+        <item name="Spice Berry" img="Spice_Berry.png"/>
+        <item name="Starfruit" img="Starfruit.png"/>
+        <item name="Strawberry" img="Strawberry.png"/>
+        <item name="Wild Plum" img="Wild_Plum.png"/>
+        <item name="Octopus" img="Octopus.png"/>
+        <item name="Squid" img="Squid.png"/>
+        <item name="Rainbow Shell" img="Rainbow_Shell.png"/>
+        <item name="Pizza" img="Pizza.png"/>
+        <item name="Amaranth" img="Amaranth.png"/>
+        <item name="Salmonberry" img="Salmonberry.png"/>
+        <item name="Coffee" img="Coffee.png"/>
+        <item name="Pickles" img="Pickles.png"/>
+        <item name="Super Meal" img="Super_Meal.png"/>
+        <item name="Truffle Oil" img="Truffle_Oil.png"/>
+        <item name="Wine" img="Wine.png"/>
+        <item name="Chanterelle" img="Chanterelle.png"/>
+        <item name="Common Mushroom" img="Common_Mushroom.png"/>
+        <item name="Daffodil" img="Daffodil.png"/>
+        <item name="Dandelion" img="Dandelion.png"/>
+        <item name="Ginger" img="Ginger.png"/>
+        <item name="Goat Milk" img="Goat_Milk.png"/>
+        <item name="Hazelnut" img="Hazelnut.png"/>
+        <item name="Holly" img="Holly.png"/>
+        <item name="Large Goat Milk" img="Large_Goat_Milk.png"/>
+        <item name="Leek" img="Leek.png"/>
+        <item name="Magma Cap" img="Magma_Cap.png"/>
+        <item name="Morel" img="Morel.png"/>
+        <item name="Purple Mushroom" img="Purple_Mushroom.png"/>
+        <item name="Quartz" img="Quartz.png"/>
+        <item name="Snow Yam" img="Snow_Yam.png"/>
+        <item name="Spring Onion" img="Spring_Onion.png"/>
+        <item name="Wild Horseradish" img="Wild_Horseradish.png"/>
+        <item name="Winter Root" img="Winter_Root.png"/>
+        <item name="Blueberry Tart" img="Blueberry_Tart.png"/>
+        <item name="Cheese" img="Cheese.png"/>
+        <item name="Chocolate Cake" img="Chocolate_Cake.png"/>
+        <item name="Cookie" img="Cookie.png"/>
+        <item name="Cranberry Sauce" img="Cranberry_Sauce.png"/>
+        <item name="Fried Mushroom" img="Fried_Mushroom.png"/>
+        <item name="Glazed Yams" img="Glazed_Yams.png"/>
+        <item name="Goat Cheese" img="Goat_Cheese.png"/>
+        <item name="Hashbrowns" img="Hashbrowns.png"/>
+        <item name="Ice Cream" img="Ice_Cream.png"/>
+        <item name="Pancakes" img="Pancakes.png"/>
+        <item name="Pink Cake" img="Pink_Cake.png"/>
+        <item name="Rhubarb Pie" img="Rhubarb_Pie.png"/>
+        <item name="Rice Pudding" img="Rice_Pudding.png"/>
+        <item name="Maple Bar" img="Maple_Bar.png"/>
+        <item name="Tigerseye" img="Tigerseye.png"/>
+        <item name="Joja Cola" img="Joja_Cola.png"/>
+        <item name="Artichoke" img="Artichoke.png"/>
+        <item name="Beet" img="Beet.png"/>
+        <item name="Bok Choy" img="Bok_Choy.png"/>
+        <item name="Broccoli" img="Broccoli.png"/>
+        <item name="Carrot" img="Carrot.png"/>
+        <item name="Cauliflower" img="Cauliflower.png"/>
+        <item name="Corn" img="Corn.png"/>
+        <item name="Eggplant" img="Eggplant.png"/>
+        <item name="Fiddlehead Fern" img="Fiddlehead_Fern.png"/>
+        <item name="Garlic" img="Garlic.png"/>
+        <item name="Green Bean" img="Green_Bean.png"/>
+        <item name="Kale" img="Kale.png"/>
+        <item name="Parsnip" img="Parsnip.png"/>
+        <item name="Potato" img="Potato.png"/>
+        <item name="Pumpkin" img="Pumpkin.png"/>
+        <item name="Radish" img="Radish.png"/>
+        <item name="Red Cabbage" img="Red_Cabbage.png"/>
+        <item name="Summer Squash" img="Summer_Squash.png"/>
+        <item name="Taro Root" img="Taro_Root.png"/>
+        <item name="Tomato" img="Tomato.png"/>
+        <item name="Yam" img="Yam.png"/>
+        <item name="Duck Mayonnaise" img="Duck_Mayonnaise.png"/>
+        <item name="Mayonnaise" img="Mayonnaise.png"/>
+        <item name="Frog Egg" img="Frog_Egg.png"/>
+        <item name="Frozen Tear" img="Frozen_Tear.png"/>
+        <item name="Obsidian" img="Obsidian.png"/>
+        <item name="Pumpkin Soup" img="Pumpkin_Soup.png"/>
+        <item name="Sashimi" img="Sashimi.png"/>
+        <item name="Void Egg" img="Void_Egg.png"/>
+        <item name="Flounder" img="Flounder.png"/>
+        <item name="Combat Quarterly" img="Combat_Quarterly.png"/>
+        <item name="Monster Compendium" img="Monster_Compendium.png"/>
+        <item name="Blue Jazz" img="Blue_Jazz.png"/>
+        <item name="Crocus" img="Crocus.png"/>
+        <item name="Fairy Rose" img="Fairy_Rose.png"/>
+        <item name="Summer Spangle" img="Summer_Spangle.png"/>
+        <item name="Sunflower" img="Sunflower.png"/>
+        <item name="Sweet Pea" img="Sweet_Pea.png"/>
+        <item name="Tulip" img="Tulip.png"/>
+        <item name="Farmer's Lunch" img="Farmer's_Lunch.png"/>
+        <item name="Omelet" img="Omelet.png"/>
+        <item name="Piña Colada" img="Piña_Colada.png"/>
+        <item name="Aged Roe" img="Aged_Roe.png"/>
+        <item name="Beer" img="Beer.png"/>
+        <item name="Caviar" img="Caviar.png"/>
+        <item name="Cloth" img="Cloth.png"/>
+        <item name="Dinosaur Mayonnaise" img="Dinosaur_Mayonnaise.png"/>
+        <item name="Dried Fruit" img="Dried_Fruit.png"/>
+        <item name="Dried Mushrooms" img="Dried_Mushrooms.png"/>
+        <item name="Honey" img="Honey.png"/>
+        <item name="Jelly" img="Jelly.png"/>
+        <item name="Juice" img="Juice.png"/>
+        <item name="Mead" img="Mead.png"/>
+        <item name="Pale Ale" img="Pale_Ale.png"/>
+        <item name="Raisins" img="Raisins.png"/>
+        <item name="Smoked Fish" img="Smoked_Fish.png"/>
+        <item name="Pepper Poppers" img="Pepper_Poppers.png"/>
+        <item name="Amethyst" img="Amethyst.png"/>
+        <item name="Banana Pudding" img="Banana_Pudding.png"/>
+        <item name="Blackberry Cobbler" img="Blackberry_Cobbler.png"/>
+        <item name="Pufferfish" img="Pufferfish.png"/>
+        <item name="Spicy Eel" img="Spicy_Eel.png"/>
+        <item name="Ancient Sword" img="Ancient_Sword.png"/>
+        <item name="Basilisk Paw" img="Basilisk_Paw.png"/>
+        <item name="Bone Flute" img="Bone_Flute.png"/>
+        <item name="Aquamarine" img="Aquamarine.png"/>
+        <item name="Emerald" img="Emerald.png"/>
+        <item name="Jade" img="Jade.png"/>
+        <item name="Ruby" img="Ruby.png"/>
+        <item name="Survival Burger" img="Survival_Burger.png"/>
+        <item name="Topaz" img="Topaz.png"/>
+        <item name="Wool" img="Wool.png"/>
+        <item name="Fried Eel" img="Fried_Eel.png"/>
+        <item name="Fish Taco" img="Fish_Taco.png"/>
+        <item name="Maki Roll" img="Maki_Roll.png"/>
+        <item name="Fruit Salad" img="Fruit_Salad.png"/>
+        <item name="Prismatic Shard" img="Prismatic_Shard.png"/>
+        <item name="Poppyseed Muffin" img="Poppyseed_Muffin.png"/>
+        <item name="Salad" img="Salad.png"/>
+        <item name="Stir Fry" img="Stir_Fry.png"/>
+        <item name="Truffle" img="Truffle.png"/>
+        <item name="Vegetable Medley" img="Vegetable_Medley.png"/>
+        <item name="Milk" img="Milk.png"/>
+        <item name="Large Milk" img="Large_Milk.png"/>
+        <item name="Driftwood" img="Driftwood.png"/>
+        <item name="Fire Quartz" img="Fire_Quartz.png"/>
+        <item name="Carp Surprise" img="Carp_Surprise.png"/>
+        <item name="Tortilla" img="Tortilla.png"/>
+        <item name="Battery Pack" img="Battery_Pack.png"/>
+        <item name="Cheese Cauliflower" img="Cheese_Cauliflower.png"/>
+        <item name="Diamond" img="Diamond.png"/>
+        <item name="Dwarf Gadget" img="Dwarf_Gadget.png"/>
+        <item name="Gold Bar" img="Gold_Bar.png"/>
+        <item name="Iridium Bar" img="Iridium_Bar.png"/>
+        <item name="Miner's Treat" img="Miner's_Treat.png"/>
+        <item name="Radioactive Bar" img="Radioactive_Bar.png"/>
+        <item name="Copper Bar" img="Copper_Bar.png"/>
+        <item name="Iron Bar" img="Iron_Bar.png"/>
+        <item name="Oak Resin" img="Oak_Resin.png"/>
+        <item name="Pine Tar" img="Pine_Tar.png"/>
+        <item name="Radioactive Ore" img="Radioactive_Ore.png"/>
+        <item name="Maple Syrup" img="Maple_Syrup.png"/>
+        <item name="Poppy" img="Poppy.png"/>
+        <item name="Red Plate" img="Red_Plate.png"/>
+        <item name="Roots Platter" img="Roots_Platter.png"/>
+        <item name="Sandfish" img="Sandfish.png"/>
+        <item name="All Artifacts" img="All_Artifacts.png"/>
+        <item name="All Milk" img="All_Milk.png"/>
+        <item name="Algae Soup" img="Algae_Soup.png"/>
+        <item name="Pale Broth" img="Pale_Broth.png"/>
+        <item name="Green Tea" img="Green_Tea.png"/>
+        <item name="Tropical Curry" img="Tropical_Curry.png"/>
+        <item name="Tea Leaves" img="Tea_Leaves.png"/>
+        <item name="Fiddlehead Risotto" img="Fiddlehead_Risotto.png"/>
+        <item name="Omni Geode" img="Omni_Geode.png"/>
+        <item name="Mining Monthly" img="Mining_Monthly.png"/>
+        <item name="Bean Hotpot" img="Bean_Hotpot.png"/>
+        <item name="Lava Eel" img="Lava_Eel.png"/>
+        <item name="Lemon Stone" img="Lemon_Stone.png"/>
+        <item name="Cave Carrot" img="Cave_Carrot.png"/>
+        <item name="Stuffing" img="Stuffing.png"/>
+        <item name="Broken Glasses" img="Broken_Glasses.png"/>
+        <item name="Clam" img="Clam.png"/>
+        <item name="Cockle" img="Cockle.png"/>
+        <item name="Coral" img="Coral.png"/>
+        <item name="Mussel" img="Mussel.png"/>
+        <item name="Nautilus Shell" img="Nautilus_Shell.png"/>
+        <item name="Oyster" img="Oyster.png"/>
+        <item name="Sea Urchin" img="Sea_Urchin.png"/>
+        <item name="Trout Soup" img="Trout_Soup.png"/>
+        <item name="Escargot" img="Escargot.png"/>
+        <item name="Coleslaw" img="Coleslaw.png"/>
+        <item name="Ancient Doll" img="Ancient_Doll.png"/>
+        <item name="Fairy Box" img="Fairy_Box.png"/>
+        <item name="Plum Pudding" img="Plum_Pudding.png"/>
+        <item name="Strange Doll (green)" img="Strange_Doll_(green).png"/>
+        <item name="Strange Doll (yellow)" img="Strange_Doll_(yellow).png"/>
+        <item name="Unmilled Rice" img="Unmilled_Rice.png"/>
+        <item name="Vinegar" img="Vinegar.png"/>
+        <item name="Void Mayonnaise" img="Void_Mayonnaise.png"/>
+        <item name="Crispy Bass" img="Crispy_Bass.png"/>
+        <item name="Eggplant Parmesan" img="Eggplant_Parmesan.png"/>
+        <item name="Roasted Hazelnuts" img="Roasted_Hazelnuts.png"/>
+        <item name="All Fruit" img="All_Fruit.png"/>
+        <item name="Dwarvish Safety Manual" img="Dwarvish_Safety_Manual.png"/>
+        <item name="Monster Musk" img="Monster_Musk.png"/>
+        <item name="Seafoam Pudding" img="Seafoam_Pudding.png"/>
+        <item name="Strange Bun" img="Strange_Bun.png"/>
+        <item name="Life Elixir" img="Life_Elixir.png"/>
+        <item name="Artichoke Dip" img="Artichoke_Dip.png"/>
+        <item name="Autumn's Bounty" img="Autumn's_Bounty.png"/>
+        <item name="Baked Fish" img="Baked_Fish.png"/>
+        <item name="Bruschetta" img="Bruschetta.png"/>
+        <item name="Chowder" img="Chowder.png"/>
+        <item name="Cranberry Candy" img="Cranberry_Candy.png"/>
+        <item name="Dish O' The Sea" img="Dish_O'_The_Sea.png"/>
+        <item name="Fish Stew" img="Fish_Stew.png"/>
+        <item name="Fried Calamari" img="Fried_Calamari.png"/>
+        <item name="Ginger Ale" img="Ginger_Ale.png"/>
+        <item name="Lobster Bisque" img="Lobster_Bisque.png"/>
+        <item name="Lucky Lunch" img="Lucky_Lunch.png"/>
+        <item name="Mango Sticky Rice" img="Mango_Sticky_Rice.png"/>
+        <item name="Moss Soup" img="Moss_Soup.png"/>
+        <item name="Parsnip Soup" img="Parsnip_Soup.png"/>
+        <item name="Poi" img="Poi.png"/>
+        <item name="Pumpkin Pie" img="Pumpkin_Pie.png"/>
+        <item name="Radish Salad" img="Radish_Salad.png"/>
+        <item name="Shrimp Cocktail" img="Shrimp_Cocktail.png"/>
+        <item name="Spaghetti" img="Spaghetti.png"/>
+        <item name="Squid Ink Ravioli" img="Squid_Ink_Ravioli.png"/>
+        <item name="Triple Shot Espresso" img="Triple_Shot_Espresso.png"/>
+        <item name="Dragon Tooth" img="Dragon_Tooth.png"/>
+        <item name="Golden Pumpkin" img="Golden_Pumpkin.png"/>
+        <item name="Magic Rock Candy" img="Magic_Rock_Candy.png"/>
+        <item name="Pearl" img="Pearl.png"/>
+        <item name="Rabbit's Foot" img="Rabbit's_Foot.png"/>
+        <item name="Stardrop Tea" img="Stardrop_Tea.png"/>
+        <item name="Earth Crystal" img="Earth_Crystal.png"/>
+        <item name="Treasure Chest" img="Treasure_Chest.png"/>
+        <item name="The Alleyway Buffet" img="The_Alleyway_Buffet.png"/>
+        <item name="Stardew Valley Almanac" img="Stardew_Valley_Almanac.png"/>
+        <item name="Price Catalogue" img="Price_Catalogue.png"/>
+        <item name="Woody's Secret" img="Woody's_Secret.png"/>
+        <item name="Hardwood" img="Hardwood.png"/>
+        <item name="Woodcutter's Weekly" img="Woodcutter's_Weekly.png"/>
+        <item name="Snail" img="Snail.png"/>
+        <item name="Catfish" img="Catfish.png"/>
+        <item name="Jewels Of The Sea" img="Jewels_Of_The_Sea.png"/>
+        <item name="Sea Cucumber" img="Sea_Cucumber.png"/>
+        <item name="Sturgeon" img="Sturgeon.png"/>
+        <item name="The Art O' Crabbing" img="The_Art_O'_Crabbing.png"/>
+        <item name="Bait And Bobber" img="Bait_And_Bobber.png"/>
+        <item name="Lingcod" img="Lingcod.png"/>
+        <item name="Tiger Trout" img="Tiger_Trout.png"/>
+        <item name="Book of Mysteries" img="Book_of_Mysteries.png"/>
+        <item name="Solar Essence" img="Solar_Essence.png"/>
+        <item name="Super Cucumber" img="Super_Cucumber.png"/>
+        <item name="Void Essence" img="Void_Essence.png"/>
     </items>
 
     <gifts_list>
-        <gift npc ="Alex" name="Complete Breakfast" level="loved"/>
-        <gift npc ="Alex" name="Jack Be Nimble, Jack Be Thick" level="loved"/>
-        <gift npc ="Alex" name="Salmon Dinner" level="loved"/>
-        <gift npc ="Alex" name="Egg" level="liked"/>
-        <gift npc ="Alex" name="Large Egg" level="liked"/>
-        <gift npc ="Alex" name="Brown Egg" level="liked"/>
-        <gift npc ="Alex" name="Large Brown Egg" level="liked"/>
-        <gift npc ="Alex" name="Duck Egg" level="liked"/>
-        <gift npc ="Alex" name="Golden Egg" level="liked"/>
-        <gift npc ="Alex" name="Ostrich Egg" level="liked"/>
-        <gift npc ="Alex" name="Dinosaur Egg" level="liked"/>
-        <gift npc ="Alex" name="Parrot Egg" level="liked"/>
-        <gift npc ="Alex" name="Field Snack" level="liked"/>
-        <gift npc ="Elliott" name="Crab Cakes" level="loved"/>
-        <gift npc ="Elliott" name="Duck Feather" level="loved"/>
-        <gift npc ="Elliott" name="Lobster" level="loved"/>
-        <gift npc ="Elliott" name="Pomegranate" level="loved"/>
-        <gift npc ="Elliott" name="Squid Ink" level="loved"/>
-        <gift npc ="Elliott" name="Tom Kha Soup" level="loved"/>
-        <gift npc ="Elliott" name="Books" level="liked"/>
-        <gift npc ="Elliott" name="Ancient Fruit" level="liked"/>
-        <gift npc ="Elliott" name="Apple" level="liked"/>
-        <gift npc ="Elliott" name="Apricot" level="liked"/>
-        <gift npc ="Elliott" name="Banana" level="liked"/>
-        <gift npc ="Elliott" name="Blackberry" level="liked"/>
-        <gift npc ="Elliott" name="Blueberry" level="liked"/>
-        <gift npc ="Elliott" name="Cactus Fruit" level="liked"/>
-        <gift npc ="Elliott" name="Cherry" level="liked"/>
-        <gift npc ="Elliott" name="Coconut" level="liked"/>
-        <gift npc ="Elliott" name="Cranberries" level="liked"/>
-        <gift npc ="Elliott" name="Crystal Fruit" level="liked"/>
-        <gift npc ="Elliott" name="Grape" level="liked"/>
-        <gift npc ="Elliott" name="Hot Pepper" level="liked"/>
-        <gift npc ="Elliott" name="Mango" level="liked"/>
-        <gift npc ="Elliott" name="Melon" level="liked"/>
-        <gift npc ="Elliott" name="Orange" level="liked"/>
-        <gift npc ="Elliott" name="Peach" level="liked"/>
-        <gift npc ="Elliott" name="Pineapple" level="liked"/>
-        <gift npc ="Elliott" name="Powdermelon" level="liked"/>
-        <gift npc ="Elliott" name="Qi Fruit" level="liked"/>
-        <gift npc ="Elliott" name="Rhubarb" level="liked"/>
-        <gift npc ="Elliott" name="Spice Berry" level="liked"/>
-        <gift npc ="Elliott" name="Starfruit" level="liked"/>
-        <gift npc ="Elliott" name="Strawberry" level="liked"/>
-        <gift npc ="Elliott" name="Wild Plum" level="liked"/>
-        <gift npc ="Elliott" name="Octopus" level="liked"/>
-        <gift npc ="Elliott" name="Squid" level="liked"/>
-        <gift npc ="Elliott" name="Rainbow Shell" level="neutral"/>
-        <gift npc ="Elliott" name="Pizza" level="disliked"/>
-        <gift npc ="Elliott" name="Amaranth" level="hated"/>
-        <gift npc ="Elliott" name="Salmonberry" level="hated"/>
-        <gift npc ="Harvey" name="Coffee" level="loved"/>
-        <gift npc ="Harvey" name="Pickles" level="loved"/>
-        <gift npc ="Harvey" name="Super Meal" level="loved"/>
-        <gift npc ="Harvey" name="Truffle Oil" level="loved"/>
-        <gift npc ="Harvey" name="Wine" level="loved"/>
-        <gift npc ="Harvey" name="Ancient Fruit" level="liked"/>
-        <gift npc ="Harvey" name="Apple" level="liked"/>
-        <gift npc ="Harvey" name="Apricot" level="liked"/>
-        <gift npc ="Harvey" name="Banana" level="liked"/>
-        <gift npc ="Harvey" name="Blackberry" level="liked"/>
-        <gift npc ="Harvey" name="Blueberry" level="liked"/>
-        <gift npc ="Harvey" name="Cactus Fruit" level="liked"/>
-        <gift npc ="Harvey" name="Cherry" level="liked"/>
-        <gift npc ="Harvey" name="Coconut" level="liked"/>
-        <gift npc ="Harvey" name="Cranberries" level="liked"/>
-        <gift npc ="Harvey" name="Crystal Fruit" level="liked"/>
-        <gift npc ="Harvey" name="Grape" level="liked"/>
-        <gift npc ="Harvey" name="Hot Pepper" level="liked"/>
-        <gift npc ="Harvey" name="Mango" level="liked"/>
-        <gift npc ="Harvey" name="Melon" level="liked"/>
-        <gift npc ="Harvey" name="Orange" level="liked"/>
-        <gift npc ="Harvey" name="Peach" level="liked"/>
-        <gift npc ="Harvey" name="Pineapple" level="liked"/>
-        <gift npc ="Harvey" name="Pomegranate" level="liked"/>
-        <gift npc ="Harvey" name="Powdermelon" level="liked"/>
-        <gift npc ="Harvey" name="Qi Fruit" level="liked"/>
-        <gift npc ="Harvey" name="Rhubarb" level="liked"/>
-        <gift npc ="Harvey" name="Starfruit" level="liked"/>
-        <gift npc ="Harvey" name="Strawberry" level="liked"/>
-        <gift npc ="Harvey" name="Chanterelle" level="liked"/>
-        <gift npc ="Harvey" name="Common Mushroom" level="liked"/>
-        <gift npc ="Harvey" name="Daffodil" level="liked"/>
-        <gift npc ="Harvey" name="Dandelion" level="liked"/>
-        <gift npc ="Harvey" name="Duck Egg" level="liked"/>
-        <gift npc ="Harvey" name="Duck Feather" level="liked"/>
-        <gift npc ="Harvey" name="Ginger" level="liked"/>
-        <gift npc ="Harvey" name="Goat Milk" level="liked"/>
-        <gift npc ="Harvey" name="Hazelnut" level="liked"/>
-        <gift npc ="Harvey" name="Holly" level="liked"/>
-        <gift npc ="Harvey" name="Large Goat Milk" level="liked"/>
-        <gift npc ="Harvey" name="Leek" level="liked"/>
-        <gift npc ="Harvey" name="Magma Cap" level="liked"/>
-        <gift npc ="Harvey" name="Morel" level="liked"/>
-        <gift npc ="Harvey" name="Purple Mushroom" level="liked"/>
-        <gift npc ="Harvey" name="Quartz" level="liked"/>
-        <gift npc ="Harvey" name="Snow Yam" level="liked"/>
-        <gift npc ="Harvey" name="Spring Onion" level="liked"/>
-        <gift npc ="Harvey" name="Wild Horseradish" level="liked"/>
-        <gift npc ="Harvey" name="Winter Root" level="liked"/>
-        <gift npc ="Harvey" name="Blueberry Tart" level="disliked"/>
-        <gift npc ="Harvey" name="Cheese" level="disliked"/>
-        <gift npc ="Harvey" name="Chocolate Cake" level="disliked"/>
-        <gift npc ="Harvey" name="Cookie" level="disliked"/>
-        <gift npc ="Harvey" name="Cranberry Sauce" level="disliked"/>
-        <gift npc ="Harvey" name="Fried Mushroom" level="disliked"/>
-        <gift npc ="Harvey" name="Glazed Yams" level="disliked"/>
-        <gift npc ="Harvey" name="Goat Cheese" level="disliked"/>
-        <gift npc ="Harvey" name="Hashbrowns" level="disliked"/>
-        <gift npc ="Harvey" name="Ice Cream" level="disliked"/>
-        <gift npc ="Harvey" name="Pancakes" level="disliked"/>
-        <gift npc ="Harvey" name="Pink Cake" level="disliked"/>
-        <gift npc ="Harvey" name="Pizza" level="disliked"/>
-        <gift npc ="Harvey" name="Rhubarb Pie" level="disliked"/>
-        <gift npc ="Harvey" name="Rice Pudding" level="disliked"/>
-        <gift npc ="Harvey" name="Rainbow Shell" level="hated"/>
-        <gift npc ="Harvey" name="Salmonberry" level="hated"/>
-        <gift npc ="Harvey" name="Spice Berry" level="hated"/>
-        <gift npc ="Sam" name="Cactus Fruit" level="loved"/>
-        <gift npc ="Sam" name="Maple Bar" level="loved"/>
-        <gift npc ="Sam" name="Pizza" level="loved"/>
-        <gift npc ="Sam" name="Tigerseye" level="loved"/>
-        <gift npc ="Sam" name="Joja Cola" level="liked"/>
-        <gift npc ="Sam" name="Egg" level="liked"/>
-        <gift npc ="Sam" name="Large Egg" level="liked"/>
-        <gift npc ="Sam" name="Brown Egg" level="liked"/>
-        <gift npc ="Sam" name="Large Brown Egg" level="liked"/>
-        <gift npc ="Sam" name="Duck Egg" level="liked"/>
-        <gift npc ="Sam" name="Golden Egg" level="liked"/>
-        <gift npc ="Sam" name="Ostrich Egg" level="liked"/>
-        <gift npc ="Sam" name="Amaranth" level="disliked"/>
-        <gift npc ="Sam" name="Artichoke" level="disliked"/>
-        <gift npc ="Sam" name="Beet" level="disliked"/>
-        <gift npc ="Sam" name="Bok Choy" level="disliked"/>
-        <gift npc ="Sam" name="Broccoli" level="disliked"/>
-        <gift npc ="Sam" name="Carrot" level="disliked"/>
-        <gift npc ="Sam" name="Cauliflower" level="disliked"/>
-        <gift npc ="Sam" name="Corn" level="disliked"/>
-        <gift npc ="Sam" name="Eggplant" level="disliked"/>
-        <gift npc ="Sam" name="Fiddlehead Fern" level="disliked"/>
-        <gift npc ="Sam" name="Garlic" level="disliked"/>
-        <gift npc ="Sam" name="Green Bean" level="disliked"/>
-        <gift npc ="Sam" name="Kale" level="disliked"/>
-        <gift npc ="Sam" name="Parsnip" level="disliked"/>
-        <gift npc ="Sam" name="Potato" level="disliked"/>
-        <gift npc ="Sam" name="Pumpkin" level="disliked"/>
-        <gift npc ="Sam" name="Radish" level="disliked"/>
-        <gift npc ="Sam" name="Red Cabbage" level="disliked"/>
-        <gift npc ="Sam" name="Summer Squash" level="disliked"/>
-        <gift npc ="Sam" name="Taro Root" level="disliked"/>
-        <gift npc ="Sam" name="Tomato" level="disliked"/>
-        <gift npc ="Sam" name="Yam" level="disliked"/>
-        <gift npc ="Sam" name="Duck Mayonnaise" level="hated"/>
-        <gift npc ="Sam" name="Mayonnaise" level="hated"/>
-        <gift npc ="Sam" name="Pickles" level="hated"/>
-        <gift npc ="Sebastian" name="Frog Egg" level="loved"/>
-        <gift npc ="Sebastian" name="Frozen Tear" level="loved"/>
-        <gift npc ="Sebastian" name="Obsidian" level="loved"/>
-        <gift npc ="Sebastian" name="Pumpkin Soup" level="loved"/>
-        <gift npc ="Sebastian" name="Sashimi" level="loved"/>
-        <gift npc ="Sebastian" name="Void Egg" level="loved"/>
-        <gift npc ="Sebastian" name="Flounder" level="liked"/>
-        <gift npc ="Sebastian" name="Quartz" level="liked"/>
-        <gift npc ="Sebastian" name="Combat Quarterly" level="liked"/>
-        <gift npc ="Sebastian" name="Monster Compendium" level="liked"/>
-        <gift npc ="Sebastian" name="Blue Jazz" level="disliked"/>
-        <gift npc ="Sebastian" name="Crocus" level="disliked"/>
-        <gift npc ="Sebastian" name="Fairy Rose" level="disliked"/>
-        <gift npc ="Sebastian" name="Summer Spangle" level="disliked"/>
-        <gift npc ="Sebastian" name="Sunflower" level="disliked"/>
-        <gift npc ="Sebastian" name="Sweet Pea" level="disliked"/>
-        <gift npc ="Sebastian" name="Tulip" level="disliked"/>
-        <gift npc ="Sebastian" name="Complete Breakfast" level="hated"/>
-        <gift npc ="Sebastian" name="Farmer's Lunch" level="hated"/>
-        <gift npc ="Sebastian" name="Omelet" level="hated"/>
-        <gift npc ="Sebastian" name="Piña Colada" level="hated"/>
-        <gift npc ="Sebastian" name="Aged Roe" level="hated"/>
-        <gift npc ="Sebastian" name="Beer" level="hated"/>
-        <gift npc ="Sebastian" name="Caviar" level="hated"/>
-        <gift npc ="Sebastian" name="Cheese" level="hated"/>
-        <gift npc ="Sebastian" name="Cloth" level="hated"/>
-        <gift npc ="Sebastian" name="Dinosaur Mayonnaise" level="hated"/>
-        <gift npc ="Sebastian" name="Dried Fruit" level="hated"/>
-        <gift npc ="Sebastian" name="Dried Mushrooms" level="hated"/>
-        <gift npc ="Sebastian" name="Duck Mayonnaise" level="hated"/>
-        <gift npc ="Sebastian" name="Goat Cheese" level="hated"/>
-        <gift npc ="Sebastian" name="Honey" level="hated"/>
-        <gift npc ="Sebastian" name="Jelly" level="hated"/>
-        <gift npc ="Sebastian" name="Juice" level="hated"/>
-        <gift npc ="Sebastian" name="Mayonnaise" level="hated"/>
-        <gift npc ="Sebastian" name="Mead" level="hated"/>
-        <gift npc ="Sebastian" name="Pale Ale" level="hated"/>
-        <gift npc ="Sebastian" name="Pickles" level="hated"/>
-        <gift npc ="Sebastian" name="Raisins" level="hated"/>
-        <gift npc ="Sebastian" name="Smoked Fish" level="hated"/>
-        <gift npc ="Sebastian" name="Truffle Oil" level="hated"/>
-        <gift npc ="Sebastian" name="Wine" level="hated"/>
-        <gift npc ="Shane" name="Beer" level="loved"/>
-        <gift npc ="Shane" name="Hot Pepper" level="loved"/>
-        <gift npc ="Shane" name="Pepper Poppers" level="loved"/>
-        <gift npc ="Shane" name="Pizza" level="loved"/>
-        <gift npc ="Shane" name="Egg" level="liked"/>
-        <gift npc ="Shane" name="Large Egg" level="liked"/>
-        <gift npc ="Shane" name="Brown Egg" level="liked"/>
-        <gift npc ="Shane" name="Large Brown Egg" level="liked"/>
-        <gift npc ="Shane" name="Duck Egg" level="liked"/>
-        <gift npc ="Shane" name="Golden Egg" level="liked"/>
-        <gift npc ="Shane" name="Ostrich Egg" level="liked"/>
-        <gift npc ="Shane" name="Ancient Fruit" level="liked"/>
-        <gift npc ="Shane" name="Apple" level="liked"/>
-        <gift npc ="Shane" name="Apricot" level="liked"/>
-        <gift npc ="Shane" name="Banana" level="liked"/>
-        <gift npc ="Shane" name="Blackberry" level="liked"/>
-        <gift npc ="Shane" name="Blueberry" level="liked"/>
-        <gift npc ="Shane" name="Cactus Fruit" level="liked"/>
-        <gift npc ="Shane" name="Cherry" level="liked"/>
-        <gift npc ="Shane" name="Coconut" level="liked"/>
-        <gift npc ="Shane" name="Cranberries" level="liked"/>
-        <gift npc ="Shane" name="Crystal Fruit" level="liked"/>
-        <gift npc ="Shane" name="Grape" level="liked"/>
-        <gift npc ="Shane" name="Mango" level="liked"/>
-        <gift npc ="Shane" name="Melon" level="liked"/>
-        <gift npc ="Shane" name="Orange" level="liked"/>
-        <gift npc ="Shane" name="Peach" level="liked"/>
-        <gift npc ="Shane" name="Pineapple" level="liked"/>
-        <gift npc ="Shane" name="Pomegranate" level="liked"/>
-        <gift npc ="Shane" name="Powdermelon" level="liked"/>
-        <gift npc ="Shane" name="Qi Fruit" level="liked"/>
-        <gift npc ="Shane" name="Rhubarb" level="liked"/>
-        <gift npc ="Shane" name="Salmonberry" level="liked"/>
-        <gift npc ="Shane" name="Spice Berry" level="liked"/>
-        <gift npc ="Shane" name="Starfruit" level="liked"/>
-        <gift npc ="Shane" name="Strawberry" level="liked"/>
-        <gift npc ="Shane" name="Wild Plum" level="liked"/>
-        <gift npc ="Shane" name="Pickles" level="hated"/>
-        <gift npc ="Abigail" name="Amethyst" level="loved"/>
-        <gift npc ="Abigail" name="Banana Pudding" level="loved"/>
-        <gift npc ="Abigail" name="Blackberry Cobbler" level="loved"/>
-        <gift npc ="Abigail" name="Chocolate Cake" level="loved"/>
-        <gift npc ="Abigail" name="Monster Compendium" level="loved"/>
-        <gift npc ="Abigail" name="Pufferfish" level="loved"/>
-        <gift npc ="Abigail" name="Pumpkin" level="loved"/>
-        <gift npc ="Abigail" name="Spicy Eel" level="loved"/>
-        <gift npc ="Abigail" name="Ancient Sword" level="liked"/>
-        <gift npc ="Abigail" name="Basilisk Paw" level="liked"/>
-        <gift npc ="Abigail" name="Bone Flute" level="liked"/>
-        <gift npc ="Abigail" name="Combat Quarterly" level="liked"/>
-        <gift npc ="Abigail" name="Amaranth" level="disliked"/>
-        <gift npc ="Abigail" name="Artichoke" level="disliked"/>
-        <gift npc ="Abigail" name="Beet" level="disliked"/>
-        <gift npc ="Abigail" name="Bok Choy" level="disliked"/>
-        <gift npc ="Abigail" name="Broccoli" level="disliked"/>
-        <gift npc ="Abigail" name="Carrot" level="disliked"/>
-        <gift npc ="Abigail" name="Cauliflower" level="disliked"/>
-        <gift npc ="Abigail" name="Corn" level="disliked"/>
-        <gift npc ="Abigail" name="Eggplant" level="disliked"/>
-        <gift npc ="Abigail" name="Fiddlehead Fern" level="disliked"/>
-        <gift npc ="Abigail" name="Garlic" level="disliked"/>
-        <gift npc ="Abigail" name="Green Bean" level="disliked"/>
-        <gift npc ="Abigail" name="Kale" level="disliked"/>
-        <gift npc ="Abigail" name="Parsnip" level="disliked"/>
-        <gift npc ="Abigail" name="Potato" level="disliked"/>
-        <gift npc ="Abigail" name="Radish" level="disliked"/>
-        <gift npc ="Abigail" name="Red Cabbage" level="disliked"/>
-        <gift npc ="Abigail" name="Summer Squash" level="disliked"/>
-        <gift npc ="Abigail" name="Taro Root" level="disliked"/>
-        <gift npc ="Abigail" name="Tomato" level="disliked"/>
-        <gift npc ="Abigail" name="Yam" level="disliked"/>
-        <gift npc ="Emily" name="Amethyst" level="loved"/>
-        <gift npc ="Emily" name="Aquamarine" level="loved"/>
-        <gift npc ="Emily" name="Cloth" level="loved"/>
-        <gift npc ="Emily" name="Emerald" level="loved"/>
-        <gift npc ="Emily" name="Jade" level="loved"/>
-        <gift npc ="Emily" name="Parrot Egg" level="loved"/>
-        <gift npc ="Emily" name="Ruby" level="loved"/>
-        <gift npc ="Emily" name="Survival Burger" level="loved"/>
-        <gift npc ="Emily" name="Topaz" level="loved"/>
-        <gift npc ="Emily" name="Wool" level="loved"/>
-        <gift npc ="Emily" name="Fried Eel" level="disliked"/>
-        <gift npc ="Emily" name="Ice Cream" level="disliked"/>
-        <gift npc ="Emily" name="Rice Pudding" level="disliked"/>
-        <gift npc ="Emily" name="Spicy Eel" level="disliked"/>
-        <gift npc ="Emily" name="Fish Taco" level="hated"/>
-        <gift npc ="Emily" name="Maki Roll" level="hated"/>
-        <gift npc ="Emily" name="Salmon Dinner" level="hated"/>
-        <gift npc ="Emily" name="Sashimi" level="hated"/>
-        <gift npc ="Haley" name="Coconut" level="loved"/>
-        <gift npc ="Haley" name="Fruit Salad" level="loved"/>
-        <gift npc ="Haley" name="Pink Cake" level="loved"/>
-        <gift npc ="Haley" name="Sunflower" level="loved"/>
-        <gift npc ="Haley" name="Daffodil" level="liked"/>
-        <gift npc ="Haley" name="Amaranth" level="disliked"/>
-        <gift npc ="Haley" name="Artichoke" level="disliked"/>
-        <gift npc ="Haley" name="Beet" level="disliked"/>
-        <gift npc ="Haley" name="Bok Choy" level="disliked"/>
-        <gift npc ="Haley" name="Broccoli" level="disliked"/>
-        <gift npc ="Haley" name="Carrot" level="disliked"/>
-        <gift npc ="Haley" name="Cauliflower" level="disliked"/>
-        <gift npc ="Haley" name="Corn" level="disliked"/>
-        <gift npc ="Haley" name="Eggplant" level="disliked"/>
-        <gift npc ="Haley" name="Fiddlehead Fern" level="disliked"/>
-        <gift npc ="Haley" name="Garlic" level="disliked"/>
-        <gift npc ="Haley" name="Green Bean" level="disliked"/>
-        <gift npc ="Haley" name="Kale" level="disliked"/>
-        <gift npc ="Haley" name="Parsnip" level="disliked"/>
-        <gift npc ="Haley" name="Potato" level="disliked"/>
-        <gift npc ="Haley" name="Pumpkin" level="disliked"/>
-        <gift npc ="Haley" name="Radish" level="disliked"/>
-        <gift npc ="Haley" name="Red Cabbage" level="disliked"/>
-        <gift npc ="Haley" name="Summer Squash" level="disliked"/>
-        <gift npc ="Haley" name="Taro Root" level="disliked"/>
-        <gift npc ="Haley" name="Tomato" level="disliked"/>
-        <gift npc ="Haley" name="Yam" level="disliked"/>
-        <gift npc ="Haley" name="Prismatic Shard" level="hated"/>
-        <gift npc ="Leah" name="Goat Cheese" level="loved"/>
-        <gift npc ="Leah" name="Poppyseed Muffin" level="loved"/>
-        <gift npc ="Leah" name="Salad" level="loved"/>
-        <gift npc ="Leah" name="Stir Fry" level="loved"/>
-        <gift npc ="Leah" name="Truffle" level="loved"/>
-        <gift npc ="Leah" name="Vegetable Medley" level="loved"/>
-        <gift npc ="Leah" name="Wine" level="loved"/>
-        <gift npc ="Leah" name="Egg" level="liked"/>
-        <gift npc ="Leah" name="Large Egg" level="liked"/>
-        <gift npc ="Leah" name="Brown Egg" level="liked"/>
-        <gift npc ="Leah" name="Large Brown Egg" level="liked"/>
-        <gift npc ="Leah" name="Duck Egg" level="liked"/>
-        <gift npc ="Leah" name="Golden Egg" level="liked"/>
-        <gift npc ="Leah" name="Ostrich Egg" level="liked"/>
-        <gift npc ="Leah" name="Ancient Fruit" level="liked"/>
-        <gift npc ="Leah" name="Apple" level="liked"/>
-        <gift npc ="Leah" name="Apricot" level="liked"/>
-        <gift npc ="Leah" name="Banana" level="liked"/>
-        <gift npc ="Leah" name="Blackberry" level="liked"/>
-        <gift npc ="Leah" name="Blueberry" level="liked"/>
-        <gift npc ="Leah" name="Cactus Fruit" level="liked"/>
-        <gift npc ="Leah" name="Cherry" level="liked"/>
-        <gift npc ="Leah" name="Coconut" level="liked"/>
-        <gift npc ="Leah" name="Cranberries" level="liked"/>
-        <gift npc ="Leah" name="Crystal Fruit" level="liked"/>
-        <gift npc ="Leah" name="Grape" level="liked"/>
-        <gift npc ="Leah" name="Hot Pepper" level="liked"/>
-        <gift npc ="Leah" name="Mango" level="liked"/>
-        <gift npc ="Leah" name="Melon" level="liked"/>
-        <gift npc ="Leah" name="Orange" level="liked"/>
-        <gift npc ="Leah" name="Peach" level="liked"/>
-        <gift npc ="Leah" name="Pineapple" level="liked"/>
-        <gift npc ="Leah" name="Pomegranate" level="liked"/>
-        <gift npc ="Leah" name="Powdermelon" level="liked"/>
-        <gift npc ="Leah" name="Qi Fruit" level="liked"/>
-        <gift npc ="Leah" name="Rhubarb" level="liked"/>
-        <gift npc ="Leah" name="Salmonberry" level="liked"/>
-        <gift npc ="Leah" name="Spice Berry" level="liked"/>
-        <gift npc ="Leah" name="Starfruit" level="liked"/>
-        <gift npc ="Leah" name="Strawberry" level="liked"/>
-        <gift npc ="Leah" name="Wild Plum" level="liked"/>
-        <gift npc ="Leah" name="Milk" level="liked"/>
-        <gift npc ="Leah" name="Large Milk" level="liked"/>
-        <gift npc ="Leah" name="Goat Milk" level="liked"/>
-        <gift npc ="Leah" name="Large Goat Milk" level="liked"/>
-        <gift npc ="Leah" name="Chanterelle" level="liked"/>
-        <gift npc ="Leah" name="Common Mushroom" level="liked"/>
-        <gift npc ="Leah" name="Daffodil" level="liked"/>
-        <gift npc ="Leah" name="Dandelion" level="liked"/>
-        <gift npc ="Leah" name="Driftwood" level="liked"/>
-        <gift npc ="Leah" name="Ginger" level="liked"/>
-        <gift npc ="Leah" name="Hazelnut" level="liked"/>
-        <gift npc ="Leah" name="Holly" level="liked"/>
-        <gift npc ="Leah" name="Leek" level="liked"/>
-        <gift npc ="Leah" name="Magma Cap" level="liked"/>
-        <gift npc ="Leah" name="Morel" level="liked"/>
-        <gift npc ="Leah" name="Purple Mushroom" level="liked"/>
-        <gift npc ="Leah" name="Snow Yam" level="liked"/>
-        <gift npc ="Leah" name="Spring Onion" level="liked"/>
-        <gift npc ="Leah" name="Wild Horseradish" level="liked"/>
-        <gift npc ="Leah" name="Winter Root" level="liked"/>
-        <gift npc ="Leah" name="Fire Quartz" level="disliked"/>
-        <gift npc ="Leah" name="Frozen Tear" level="disliked"/>
-        <gift npc ="Leah" name="Amethyst" level="disliked"/>
-        <gift npc ="Leah" name="Aquamarine" level="disliked"/>
-        <gift npc ="Leah" name="Emerald" level="disliked"/>
-        <gift npc ="Leah" name="Jade" level="disliked"/>
-        <gift npc ="Leah" name="Ruby" level="disliked"/>
-        <gift npc ="Leah" name="Topaz" level="disliked"/>
-        <gift npc ="Leah" name="Carp Surprise" level="disliked"/>
-        <gift npc ="Leah" name="Cookie" level="disliked"/>
-        <gift npc ="Leah" name="Ice Cream" level="disliked"/>
-        <gift npc ="Leah" name="Pink Cake" level="disliked"/>
-        <gift npc ="Leah" name="Rice Pudding" level="disliked"/>
-        <gift npc ="Leah" name="Survival Burger" level="disliked"/>
-        <gift npc ="Leah" name="Tortilla" level="disliked"/>
-        <gift npc ="Leah" name="Hashbrowns" level="hated"/>
-        <gift npc ="Leah" name="Pancakes" level="hated"/>
-        <gift npc ="Leah" name="Pizza" level="hated"/>
-    </gifts_list>
+        <gift npc="Alex" name="Complete Breakfast" level="loved"/>
+        <gift npc="Alex" name="Jack Be Nimble, Jack Be Thick" level="loved"/>
+        <gift npc="Alex" name="Salmon Dinner" level="loved"/>
+        <gift npc="Alex" name="Egg" level="liked"/>
+        <gift npc="Alex" name="Large Egg" level="liked"/>
+        <gift npc="Alex" name="Brown Egg" level="liked"/>
+        <gift npc="Alex" name="Large Brown Egg" level="liked"/>
+        <gift npc="Alex" name="Duck Egg" level="liked"/>
+        <gift npc="Alex" name="Golden Egg" level="liked"/>
+        <gift npc="Alex" name="Ostrich Egg" level="liked"/>
+        <gift npc="Alex" name="Dinosaur Egg" level="liked"/>
+        <gift npc="Alex" name="Parrot Egg" level="liked"/>
+        <gift npc="Alex" name="Field Snack" level="liked"/>
+        <gift npc="Elliott" name="Crab Cakes" level="loved"/>
+        <gift npc="Elliott" name="Duck Feather" level="loved"/>
+        <gift npc="Elliott" name="Lobster" level="loved"/>
+        <gift npc="Elliott" name="Pomegranate" level="loved"/>
+        <gift npc="Elliott" name="Squid Ink" level="loved"/>
+        <gift npc="Elliott" name="Tom Kha Soup" level="loved"/>
+        <gift npc="Elliott" name="All Books" level="liked"/>
+        <gift npc="Elliott" name="Ancient Fruit" level="liked"/>
+        <gift npc="Elliott" name="Apple" level="liked"/>
+        <gift npc="Elliott" name="Apricot" level="liked"/>
+        <gift npc="Elliott" name="Banana" level="liked"/>
+        <gift npc="Elliott" name="Blackberry" level="liked"/>
+        <gift npc="Elliott" name="Blueberry" level="liked"/>
+        <gift npc="Elliott" name="Cactus Fruit" level="liked"/>
+        <gift npc="Elliott" name="Cherry" level="liked"/>
+        <gift npc="Elliott" name="Coconut" level="liked"/>
+        <gift npc="Elliott" name="Cranberries" level="liked"/>
+        <gift npc="Elliott" name="Crystal Fruit" level="liked"/>
+        <gift npc="Elliott" name="Grape" level="liked"/>
+        <gift npc="Elliott" name="Hot Pepper" level="liked"/>
+        <gift npc="Elliott" name="Mango" level="liked"/>
+        <gift npc="Elliott" name="Melon" level="liked"/>
+        <gift npc="Elliott" name="Orange" level="liked"/>
+        <gift npc="Elliott" name="Peach" level="liked"/>
+        <gift npc="Elliott" name="Pineapple" level="liked"/>
+        <gift npc="Elliott" name="Powdermelon" level="liked"/>
+        <gift npc="Elliott" name="Qi Fruit" level="liked"/>
+        <gift npc="Elliott" name="Rhubarb" level="liked"/>
+        <gift npc="Elliott" name="Spice Berry" level="liked"/>
+        <gift npc="Elliott" name="Starfruit" level="liked"/>
+        <gift npc="Elliott" name="Strawberry" level="liked"/>
+        <gift npc="Elliott" name="Wild Plum" level="liked"/>
+        <gift npc="Elliott" name="Octopus" level="liked"/>
+        <gift npc="Elliott" name="Squid" level="liked"/>
+        <gift npc="Elliott" name="Rainbow Shell" level="neutral"/>
+        <gift npc="Elliott" name="Pizza" level="disliked"/>
+        <gift npc="Elliott" name="Amaranth" level="hated"/>
+        <gift npc="Elliott" name="Salmonberry" level="hated"/>
+        <gift npc="Harvey" name="Coffee" level="loved"/>
+        <gift npc="Harvey" name="Pickles" level="loved"/>
+        <gift npc="Harvey" name="Super Meal" level="loved"/>
+        <gift npc="Harvey" name="Truffle Oil" level="loved"/>
+        <gift npc="Harvey" name="Wine" level="loved"/>
+        <gift npc="Harvey" name="Ancient Fruit" level="liked"/>
+        <gift npc="Harvey" name="Apple" level="liked"/>
+        <gift npc="Harvey" name="Apricot" level="liked"/>
+        <gift npc="Harvey" name="Banana" level="liked"/>
+        <gift npc="Harvey" name="Blackberry" level="liked"/>
+        <gift npc="Harvey" name="Blueberry" level="liked"/>
+        <gift npc="Harvey" name="Cactus Fruit" level="liked"/>
+        <gift npc="Harvey" name="Cherry" level="liked"/>
+        <gift npc="Harvey" name="Coconut" level="liked"/>
+        <gift npc="Harvey" name="Cranberries" level="liked"/>
+        <gift npc="Harvey" name="Crystal Fruit" level="liked"/>
+        <gift npc="Harvey" name="Grape" level="liked"/>
+        <gift npc="Harvey" name="Hot Pepper" level="liked"/>
+        <gift npc="Harvey" name="Mango" level="liked"/>
+        <gift npc="Harvey" name="Melon" level="liked"/>
+        <gift npc="Harvey" name="Orange" level="liked"/>
+        <gift npc="Harvey" name="Peach" level="liked"/>
+        <gift npc="Harvey" name="Pineapple" level="liked"/>
+        <gift npc="Harvey" name="Pomegranate" level="liked"/>
+        <gift npc="Harvey" name="Powdermelon" level="liked"/>
+        <gift npc="Harvey" name="Qi Fruit" level="liked"/>
+        <gift npc="Harvey" name="Rhubarb" level="liked"/>
+        <gift npc="Harvey" name="Starfruit" level="liked"/>
+        <gift npc="Harvey" name="Strawberry" level="liked"/>
+        <gift npc="Harvey" name="Chanterelle" level="liked"/>
+        <gift npc="Harvey" name="Common Mushroom" level="liked"/>
+        <gift npc="Harvey" name="Daffodil" level="liked"/>
+        <gift npc="Harvey" name="Dandelion" level="liked"/>
+        <gift npc="Harvey" name="Duck Egg" level="liked"/>
+        <gift npc="Harvey" name="Duck Feather" level="liked"/>
+        <gift npc="Harvey" name="Ginger" level="liked"/>
+        <gift npc="Harvey" name="Goat Milk" level="liked"/>
+        <gift npc="Harvey" name="Hazelnut" level="liked"/>
+        <gift npc="Harvey" name="Holly" level="liked"/>
+        <gift npc="Harvey" name="Large Goat Milk" level="liked"/>
+        <gift npc="Harvey" name="Leek" level="liked"/>
+        <gift npc="Harvey" name="Magma Cap" level="liked"/>
+        <gift npc="Harvey" name="Morel" level="liked"/>
+        <gift npc="Harvey" name="Purple Mushroom" level="liked"/>
+        <gift npc="Harvey" name="Quartz" level="liked"/>
+        <gift npc="Harvey" name="Snow Yam" level="liked"/>
+        <gift npc="Harvey" name="Spring Onion" level="liked"/>
+        <gift npc="Harvey" name="Wild Horseradish" level="liked"/>
+        <gift npc="Harvey" name="Winter Root" level="liked"/>
+        <gift npc="Harvey" name="Blueberry Tart" level="disliked"/>
+        <gift npc="Harvey" name="Cheese" level="disliked"/>
+        <gift npc="Harvey" name="Chocolate Cake" level="disliked"/>
+        <gift npc="Harvey" name="Cookie" level="disliked"/>
+        <gift npc="Harvey" name="Cranberry Sauce" level="disliked"/>
+        <gift npc="Harvey" name="Fried Mushroom" level="disliked"/>
+        <gift npc="Harvey" name="Glazed Yams" level="disliked"/>
+        <gift npc="Harvey" name="Goat Cheese" level="disliked"/>
+        <gift npc="Harvey" name="Hashbrowns" level="disliked"/>
+        <gift npc="Harvey" name="Ice Cream" level="disliked"/>
+        <gift npc="Harvey" name="Pancakes" level="disliked"/>
+        <gift npc="Harvey" name="Pink Cake" level="disliked"/>
+        <gift npc="Harvey" name="Pizza" level="disliked"/>
+        <gift npc="Harvey" name="Rhubarb Pie" level="disliked"/>
+        <gift npc="Harvey" name="Rice Pudding" level="disliked"/>
+        <gift npc="Harvey" name="Rainbow Shell" level="hated"/>
+        <gift npc="Harvey" name="Salmonberry" level="hated"/>
+        <gift npc="Harvey" name="Spice Berry" level="hated"/>
+        <gift npc="Sam" name="Cactus Fruit" level="loved"/>
+        <gift npc="Sam" name="Maple Bar" level="loved"/>
+        <gift npc="Sam" name="Pizza" level="loved"/>
+        <gift npc="Sam" name="Tigerseye" level="loved"/>
+        <gift npc="Sam" name="Joja Cola" level="liked"/>
+        <gift npc="Sam" name="Egg" level="liked"/>
+        <gift npc="Sam" name="Large Egg" level="liked"/>
+        <gift npc="Sam" name="Brown Egg" level="liked"/>
+        <gift npc="Sam" name="Large Brown Egg" level="liked"/>
+        <gift npc="Sam" name="Duck Egg" level="liked"/>
+        <gift npc="Sam" name="Golden Egg" level="liked"/>
+        <gift npc="Sam" name="Ostrich Egg" level="liked"/>
+        <gift npc="Sam" name="Amaranth" level="disliked"/>
+        <gift npc="Sam" name="Artichoke" level="disliked"/>
+        <gift npc="Sam" name="Beet" level="disliked"/>
+        <gift npc="Sam" name="Bok Choy" level="disliked"/>
+        <gift npc="Sam" name="Broccoli" level="disliked"/>
+        <gift npc="Sam" name="Carrot" level="disliked"/>
+        <gift npc="Sam" name="Cauliflower" level="disliked"/>
+        <gift npc="Sam" name="Corn" level="disliked"/>
+        <gift npc="Sam" name="Eggplant" level="disliked"/>
+        <gift npc="Sam" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc="Sam" name="Garlic" level="disliked"/>
+        <gift npc="Sam" name="Green Bean" level="disliked"/>
+        <gift npc="Sam" name="Kale" level="disliked"/>
+        <gift npc="Sam" name="Parsnip" level="disliked"/>
+        <gift npc="Sam" name="Potato" level="disliked"/>
+        <gift npc="Sam" name="Pumpkin" level="disliked"/>
+        <gift npc="Sam" name="Radish" level="disliked"/>
+        <gift npc="Sam" name="Red Cabbage" level="disliked"/>
+        <gift npc="Sam" name="Summer Squash" level="disliked"/>
+        <gift npc="Sam" name="Taro Root" level="disliked"/>
+        <gift npc="Sam" name="Tomato" level="disliked"/>
+        <gift npc="Sam" name="Yam" level="disliked"/>
+        <gift npc="Sam" name="Duck Mayonnaise" level="hated"/>
+        <gift npc="Sam" name="Mayonnaise" level="hated"/>
+        <gift npc="Sam" name="Pickles" level="hated"/>
+        <gift npc="Sebastian" name="Frog Egg" level="loved"/>
+        <gift npc="Sebastian" name="Frozen Tear" level="loved"/>
+        <gift npc="Sebastian" name="Obsidian" level="loved"/>
+        <gift npc="Sebastian" name="Pumpkin Soup" level="loved"/>
+        <gift npc="Sebastian" name="Sashimi" level="loved"/>
+        <gift npc="Sebastian" name="Void Egg" level="loved"/>
+        <gift npc="Sebastian" name="Flounder" level="liked"/>
+        <gift npc="Sebastian" name="Quartz" level="liked"/>
+        <gift npc="Sebastian" name="Combat Quarterly" level="liked"/>
+        <gift npc="Sebastian" name="Monster Compendium" level="liked"/>
+        <gift npc="Sebastian" name="Blue Jazz" level="disliked"/>
+        <gift npc="Sebastian" name="Crocus" level="disliked"/>
+        <gift npc="Sebastian" name="Fairy Rose" level="disliked"/>
+        <gift npc="Sebastian" name="Summer Spangle" level="disliked"/>
+        <gift npc="Sebastian" name="Sunflower" level="disliked"/>
+        <gift npc="Sebastian" name="Sweet Pea" level="disliked"/>
+        <gift npc="Sebastian" name="Tulip" level="disliked"/>
+        <gift npc="Sebastian" name="Complete Breakfast" level="hated"/>
+        <gift npc="Sebastian" name="Farmer's Lunch" level="hated"/>
+        <gift npc="Sebastian" name="Omelet" level="hated"/>
+        <gift npc="Sebastian" name="Piña Colada" level="hated"/>
+        <gift npc="Sebastian" name="Aged Roe" level="hated"/>
+        <gift npc="Sebastian" name="Beer" level="hated"/>
+        <gift npc="Sebastian" name="Caviar" level="hated"/>
+        <gift npc="Sebastian" name="Cheese" level="hated"/>
+        <gift npc="Sebastian" name="Cloth" level="hated"/>
+        <gift npc="Sebastian" name="Dinosaur Mayonnaise" level="hated"/>
+        <gift npc="Sebastian" name="Dried Fruit" level="hated"/>
+        <gift npc="Sebastian" name="Dried Mushrooms" level="hated"/>
+        <gift npc="Sebastian" name="Duck Mayonnaise" level="hated"/>
+        <gift npc="Sebastian" name="Goat Cheese" level="hated"/>
+        <gift npc="Sebastian" name="Honey" level="hated"/>
+        <gift npc="Sebastian" name="Jelly" level="hated"/>
+        <gift npc="Sebastian" name="Juice" level="hated"/>
+        <gift npc="Sebastian" name="Mayonnaise" level="hated"/>
+        <gift npc="Sebastian" name="Mead" level="hated"/>
+        <gift npc="Sebastian" name="Pale Ale" level="hated"/>
+        <gift npc="Sebastian" name="Pickles" level="hated"/>
+        <gift npc="Sebastian" name="Raisins" level="hated"/>
+        <gift npc="Sebastian" name="Smoked Fish" level="hated"/>
+        <gift npc="Sebastian" name="Truffle Oil" level="hated"/>
+        <gift npc="Sebastian" name="Wine" level="hated"/>
+        <gift npc="Shane" name="Beer" level="loved"/>
+        <gift npc="Shane" name="Hot Pepper" level="loved"/>
+        <gift npc="Shane" name="Pepper Poppers" level="loved"/>
+        <gift npc="Shane" name="Pizza" level="loved"/>
+        <gift npc="Shane" name="Egg" level="liked"/>
+        <gift npc="Shane" name="Large Egg" level="liked"/>
+        <gift npc="Shane" name="Brown Egg" level="liked"/>
+        <gift npc="Shane" name="Large Brown Egg" level="liked"/>
+        <gift npc="Shane" name="Duck Egg" level="liked"/>
+        <gift npc="Shane" name="Golden Egg" level="liked"/>
+        <gift npc="Shane" name="Ostrich Egg" level="liked"/>
+        <gift npc="Shane" name="Ancient Fruit" level="liked"/>
+        <gift npc="Shane" name="Apple" level="liked"/>
+        <gift npc="Shane" name="Apricot" level="liked"/>
+        <gift npc="Shane" name="Banana" level="liked"/>
+        <gift npc="Shane" name="Blackberry" level="liked"/>
+        <gift npc="Shane" name="Blueberry" level="liked"/>
+        <gift npc="Shane" name="Cactus Fruit" level="liked"/>
+        <gift npc="Shane" name="Cherry" level="liked"/>
+        <gift npc="Shane" name="Coconut" level="liked"/>
+        <gift npc="Shane" name="Cranberries" level="liked"/>
+        <gift npc="Shane" name="Crystal Fruit" level="liked"/>
+        <gift npc="Shane" name="Grape" level="liked"/>
+        <gift npc="Shane" name="Mango" level="liked"/>
+        <gift npc="Shane" name="Melon" level="liked"/>
+        <gift npc="Shane" name="Orange" level="liked"/>
+        <gift npc="Shane" name="Peach" level="liked"/>
+        <gift npc="Shane" name="Pineapple" level="liked"/>
+        <gift npc="Shane" name="Pomegranate" level="liked"/>
+        <gift npc="Shane" name="Powdermelon" level="liked"/>
+        <gift npc="Shane" name="Qi Fruit" level="liked"/>
+        <gift npc="Shane" name="Rhubarb" level="liked"/>
+        <gift npc="Shane" name="Salmonberry" level="liked"/>
+        <gift npc="Shane" name="Spice Berry" level="liked"/>
+        <gift npc="Shane" name="Starfruit" level="liked"/>
+        <gift npc="Shane" name="Strawberry" level="liked"/>
+        <gift npc="Shane" name="Wild Plum" level="liked"/>
+        <gift npc="Shane" name="Pickles" level="hated"/>
+        <gift npc="Abigail" name="Amethyst" level="loved"/>
+        <gift npc="Abigail" name="Banana Pudding" level="loved"/>
+        <gift npc="Abigail" name="Blackberry Cobbler" level="loved"/>
+        <gift npc="Abigail" name="Chocolate Cake" level="loved"/>
+        <gift npc="Abigail" name="Monster Compendium" level="loved"/>
+        <gift npc="Abigail" name="Pufferfish" level="loved"/>
+        <gift npc="Abigail" name="Pumpkin" level="loved"/>
+        <gift npc="Abigail" name="Spicy Eel" level="loved"/>
+        <gift npc="Abigail" name="Ancient Sword" level="liked"/>
+        <gift npc="Abigail" name="Basilisk Paw" level="liked"/>
+        <gift npc="Abigail" name="Bone Flute" level="liked"/>
+        <gift npc="Abigail" name="Combat Quarterly" level="liked"/>
+        <gift npc="Abigail" name="Amaranth" level="disliked"/>
+        <gift npc="Abigail" name="Artichoke" level="disliked"/>
+        <gift npc="Abigail" name="Beet" level="disliked"/>
+        <gift npc="Abigail" name="Bok Choy" level="disliked"/>
+        <gift npc="Abigail" name="Broccoli" level="disliked"/>
+        <gift npc="Abigail" name="Carrot" level="disliked"/>
+        <gift npc="Abigail" name="Cauliflower" level="disliked"/>
+        <gift npc="Abigail" name="Corn" level="disliked"/>
+        <gift npc="Abigail" name="Eggplant" level="disliked"/>
+        <gift npc="Abigail" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc="Abigail" name="Garlic" level="disliked"/>
+        <gift npc="Abigail" name="Green Bean" level="disliked"/>
+        <gift npc="Abigail" name="Kale" level="disliked"/>
+        <gift npc="Abigail" name="Parsnip" level="disliked"/>
+        <gift npc="Abigail" name="Potato" level="disliked"/>
+        <gift npc="Abigail" name="Radish" level="disliked"/>
+        <gift npc="Abigail" name="Red Cabbage" level="disliked"/>
+        <gift npc="Abigail" name="Summer Squash" level="disliked"/>
+        <gift npc="Abigail" name="Taro Root" level="disliked"/>
+        <gift npc="Abigail" name="Tomato" level="disliked"/>
+        <gift npc="Abigail" name="Yam" level="disliked"/>
+        <gift npc="Emily" name="Amethyst" level="loved"/>
+        <gift npc="Emily" name="Aquamarine" level="loved"/>
+        <gift npc="Emily" name="Cloth" level="loved"/>
+        <gift npc="Emily" name="Emerald" level="loved"/>
+        <gift npc="Emily" name="Jade" level="loved"/>
+        <gift npc="Emily" name="Parrot Egg" level="loved"/>
+        <gift npc="Emily" name="Ruby" level="loved"/>
+        <gift npc="Emily" name="Survival Burger" level="loved"/>
+        <gift npc="Emily" name="Topaz" level="loved"/>
+        <gift npc="Emily" name="Wool" level="loved"/>
+        <gift npc="Emily" name="Fried Eel" level="disliked"/>
+        <gift npc="Emily" name="Ice Cream" level="disliked"/>
+        <gift npc="Emily" name="Rice Pudding" level="disliked"/>
+        <gift npc="Emily" name="Spicy Eel" level="disliked"/>
+        <gift npc="Emily" name="Fish Taco" level="hated"/>
+        <gift npc="Emily" name="Maki Roll" level="hated"/>
+        <gift npc="Emily" name="Salmon Dinner" level="hated"/>
+        <gift npc="Emily" name="Sashimi" level="hated"/>
+        <gift npc="Haley" name="Coconut" level="loved"/>
+        <gift npc="Haley" name="Fruit Salad" level="loved"/>
+        <gift npc="Haley" name="Pink Cake" level="loved"/>
+        <gift npc="Haley" name="Sunflower" level="loved"/>
+        <gift npc="Haley" name="Daffodil" level="liked"/>
+        <gift npc="Haley" name="Amaranth" level="disliked"/>
+        <gift npc="Haley" name="Artichoke" level="disliked"/>
+        <gift npc="Haley" name="Beet" level="disliked"/>
+        <gift npc="Haley" name="Bok Choy" level="disliked"/>
+        <gift npc="Haley" name="Broccoli" level="disliked"/>
+        <gift npc="Haley" name="Carrot" level="disliked"/>
+        <gift npc="Haley" name="Cauliflower" level="disliked"/>
+        <gift npc="Haley" name="Corn" level="disliked"/>
+        <gift npc="Haley" name="Eggplant" level="disliked"/>
+        <gift npc="Haley" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc="Haley" name="Garlic" level="disliked"/>
+        <gift npc="Haley" name="Green Bean" level="disliked"/>
+        <gift npc="Haley" name="Kale" level="disliked"/>
+        <gift npc="Haley" name="Parsnip" level="disliked"/>
+        <gift npc="Haley" name="Potato" level="disliked"/>
+        <gift npc="Haley" name="Pumpkin" level="disliked"/>
+        <gift npc="Haley" name="Radish" level="disliked"/>
+        <gift npc="Haley" name="Red Cabbage" level="disliked"/>
+        <gift npc="Haley" name="Summer Squash" level="disliked"/>
+        <gift npc="Haley" name="Taro Root" level="disliked"/>
+        <gift npc="Haley" name="Tomato" level="disliked"/>
+        <gift npc="Haley" name="Yam" level="disliked"/>
+        <gift npc="Haley" name="Prismatic Shard" level="hated"/>
+        <gift npc="Leah" name="Goat Cheese" level="loved"/>
+        <gift npc="Leah" name="Poppyseed Muffin" level="loved"/>
+        <gift npc="Leah" name="Salad" level="loved"/>
+        <gift npc="Leah" name="Stir Fry" level="loved"/>
+        <gift npc="Leah" name="Truffle" level="loved"/>
+        <gift npc="Leah" name="Vegetable Medley" level="loved"/>
+        <gift npc="Leah" name="Wine" level="loved"/>
+        <gift npc="Leah" name="Egg" level="liked"/>
+        <gift npc="Leah" name="Large Egg" level="liked"/>
+        <gift npc="Leah" name="Brown Egg" level="liked"/>
+        <gift npc="Leah" name="Large Brown Egg" level="liked"/>
+        <gift npc="Leah" name="Duck Egg" level="liked"/>
+        <gift npc="Leah" name="Golden Egg" level="liked"/>
+        <gift npc="Leah" name="Ostrich Egg" level="liked"/>
+        <gift npc="Leah" name="Ancient Fruit" level="liked"/>
+        <gift npc="Leah" name="Apple" level="liked"/>
+        <gift npc="Leah" name="Apricot" level="liked"/>
+        <gift npc="Leah" name="Banana" level="liked"/>
+        <gift npc="Leah" name="Blackberry" level="liked"/>
+        <gift npc="Leah" name="Blueberry" level="liked"/>
+        <gift npc="Leah" name="Cactus Fruit" level="liked"/>
+        <gift npc="Leah" name="Cherry" level="liked"/>
+        <gift npc="Leah" name="Coconut" level="liked"/>
+        <gift npc="Leah" name="Cranberries" level="liked"/>
+        <gift npc="Leah" name="Crystal Fruit" level="liked"/>
+        <gift npc="Leah" name="Grape" level="liked"/>
+        <gift npc="Leah" name="Hot Pepper" level="liked"/>
+        <gift npc="Leah" name="Mango" level="liked"/>
+        <gift npc="Leah" name="Melon" level="liked"/>
+        <gift npc="Leah" name="Orange" level="liked"/>
+        <gift npc="Leah" name="Peach" level="liked"/>
+        <gift npc="Leah" name="Pineapple" level="liked"/>
+        <gift npc="Leah" name="Pomegranate" level="liked"/>
+        <gift npc="Leah" name="Powdermelon" level="liked"/>
+        <gift npc="Leah" name="Qi Fruit" level="liked"/>
+        <gift npc="Leah" name="Rhubarb" level="liked"/>
+        <gift npc="Leah" name="Salmonberry" level="liked"/>
+        <gift npc="Leah" name="Spice Berry" level="liked"/>
+        <gift npc="Leah" name="Starfruit" level="liked"/>
+        <gift npc="Leah" name="Strawberry" level="liked"/>
+        <gift npc="Leah" name="Wild Plum" level="liked"/>
+        <gift npc="Leah" name="Milk" level="liked"/>
+        <gift npc="Leah" name="Large Milk" level="liked"/>
+        <gift npc="Leah" name="Goat Milk" level="liked"/>
+        <gift npc="Leah" name="Large Goat Milk" level="liked"/>
+        <gift npc="Leah" name="Chanterelle" level="liked"/>
+        <gift npc="Leah" name="Common Mushroom" level="liked"/>
+        <gift npc="Leah" name="Daffodil" level="liked"/>
+        <gift npc="Leah" name="Dandelion" level="liked"/>
+        <gift npc="Leah" name="Driftwood" level="liked"/>
+        <gift npc="Leah" name="Ginger" level="liked"/>
+        <gift npc="Leah" name="Hazelnut" level="liked"/>
+        <gift npc="Leah" name="Holly" level="liked"/>
+        <gift npc="Leah" name="Leek" level="liked"/>
+        <gift npc="Leah" name="Magma Cap" level="liked"/>
+        <gift npc="Leah" name="Morel" level="liked"/>
+        <gift npc="Leah" name="Purple Mushroom" level="liked"/>
+        <gift npc="Leah" name="Snow Yam" level="liked"/>
+        <gift npc="Leah" name="Spring Onion" level="liked"/>
+        <gift npc="Leah" name="Wild Horseradish" level="liked"/>
+        <gift npc="Leah" name="Winter Root" level="liked"/>
+        <gift npc="Leah" name="Fire Quartz" level="disliked"/>
+        <gift npc="Leah" name="Frozen Tear" level="disliked"/>
+        <gift npc="Leah" name="Amethyst" level="disliked"/>
+        <gift npc="Leah" name="Aquamarine" level="disliked"/>
+        <gift npc="Leah" name="Emerald" level="disliked"/>
+        <gift npc="Leah" name="Jade" level="disliked"/>
+        <gift npc="Leah" name="Ruby" level="disliked"/>
+        <gift npc="Leah" name="Topaz" level="disliked"/>
+        <gift npc="Leah" name="Carp Surprise" level="disliked"/>
+        <gift npc="Leah" name="Cookie" level="disliked"/>
+        <gift npc="Leah" name="Ice Cream" level="disliked"/>
+        <gift npc="Leah" name="Pink Cake" level="disliked"/>
+        <gift npc="Leah" name="Rice Pudding" level="disliked"/>
+        <gift npc="Leah" name="Survival Burger" level="disliked"/>
+        <gift npc="Leah" name="Tortilla" level="disliked"/>
+        <gift npc="Leah" name="Hashbrowns" level="hated"/>
+        <gift npc="Leah" name="Pancakes" level="hated"/>
+        <gift npc="Leah" name="Pizza" level="hated"/>
+        <gift npc="Maru" name="Battery Pack" level="loved"/>
+        <gift npc="Maru" name="Cauliflower" level="loved"/>
+        <gift npc="Maru" name="Cheese Cauliflower" level="loved"/>
+        <gift npc="Maru" name="Diamond" level="loved"/>
+        <gift npc="Maru" name="Dwarf Gadget" level="loved"/>
+        <gift npc="Maru" name="Gold Bar" level="loved"/>
+        <gift npc="Maru" name="Iridium Bar" level="loved"/>
+        <gift npc="Maru" name="Miner's Treat" level="loved"/>
+        <gift npc="Maru" name="Pepper Poppers" level="loved"/>
+        <gift npc="Maru" name="Radioactive Bar" level="loved"/>
+        <gift npc="Maru" name="Rhubarb Pie" level="loved"/>
+        <gift npc="Maru" name="Strawberry" level="loved"/>
+        <gift npc="Maru" name="Chanterelle" level="liked"/>
+        <gift npc="Maru" name="Copper Bar" level="liked"/>
+        <gift npc="Maru" name="Iron Bar" level="liked"/>
+        <gift npc="Maru" name="Magma Cap" level="liked"/>
+        <gift npc="Maru" name="Morel" level="liked"/>
+        <gift npc="Maru" name="Oak Resin" level="liked"/>
+        <gift npc="Maru" name="Pine Tar" level="liked"/>
+        <gift npc="Maru" name="Purple Mushroom" level="liked"/>
+        <gift npc="Maru" name="Quartz" level="liked"/>
+        <gift npc="Maru" name="Radioactive Ore" level="liked"/>
+        <gift npc="Maru" name="Maple Syrup" level="disliked"/>
+        <gift npc="Maru" name="Honey" level="hated"/>
+        <gift npc="Maru" name="Pickles" level="hated"/>
+        <gift npc="Penny" name="All Books" level="loved"/>
+        <gift npc="Penny" name="Diamond" level="loved"/>
+        <gift npc="Penny" name="Emerald" level="loved"/>
+        <gift npc="Penny" name="Melon" level="loved"/>
+        <gift npc="Penny" name="Poppy" level="loved"/>
+        <gift npc="Penny" name="Poppyseed Muffin" level="loved"/>
+        <gift npc="Penny" name="Red Plate" level="loved"/>
+        <gift npc="Penny" name="Roots Platter" level="loved"/>
+        <gift npc="Penny" name="Sandfish" level="loved"/>
+        <gift npc="Penny" name="Tom Kha Soup" level="loved"/>
+        <gift npc="Penny" name="All Artifacts" level="liked"/>
+        <gift npc="Penny" name="All Milk" level="liked"/>
+        <gift npc="Penny" name="Dandelion" level="liked"/>
+        <gift npc="Penny" name="Leek" level="liked"/>
+        <gift npc="Penny" name="Algae Soup" level="disliked"/>
+        <gift npc="Penny" name="Pale Broth" level="disliked"/>
+        <gift npc="Penny" name="Beer" level="hated"/>
+        <gift npc="Penny" name="Mead" level="hated"/>
+        <gift npc="Penny" name="Pale Ale" level="hated"/>
+        <gift npc="Penny" name="Piña Colada" level="hated"/>
+        <gift npc="Penny" name="Wine" level="hated"/>
+        <gift npc="Caroline" name="Fish Taco" level="loved"/>
+        <gift npc="Caroline" name="Green Tea" level="loved"/>
+        <gift npc="Caroline" name="Summer Spangle" level="loved"/>
+        <gift npc="Caroline" name="Tropical Curry" level="loved"/>
+        <gift npc="Caroline" name="Daffodil" level="liked"/>
+        <gift npc="Caroline" name="Tea Leaves" level="liked"/>
+        <gift npc="Caroline" name="Wild Horseradish" level="liked"/>
+        <gift npc="Caroline" name="Amaranth" level="disliked"/>
+        <gift npc="Caroline" name="Duck Mayonnaise" level="disliked"/>
+        <gift npc="Caroline" name="Mayonnaise" level="disliked"/>
+        <gift npc="Clint" name="Amethyst" level="loved"/>
+        <gift npc="Clint" name="Aquamarine" level="loved"/>
+        <gift npc="Clint" name="Artichoke Dip" level="loved"/>
+        <gift npc="Clint" name="Emerald" level="loved"/>
+        <gift npc="Clint" name="Fiddlehead Risotto" level="loved"/>
+        <gift npc="Clint" name="Gold Bar" level="loved"/>
+        <gift npc="Clint" name="Iridium Bar" level="loved"/>
+        <gift npc="Clint" name="Jade" level="loved"/>
+        <gift npc="Clint" name="Omni Geode" level="loved"/>
+        <gift npc="Clint" name="Ruby" level="loved"/>
+        <gift npc="Clint" name="Topaz" level="loved"/>
+        <gift npc="Clint" name="Copper Bar" level="liked"/>
+        <gift npc="Clint" name="Iron Bar" level="liked"/>
+        <gift npc="Clint" name="Mining Monthly" level="liked"/>
+        <gift npc="Clint" name="Sweet Pea" level="disliked"/>
+        <gift npc="Clint" name="Crocus" level="disliked"/>
+        <gift npc="Clint" name="Tulip" level="disliked"/>
+        <gift npc="Clint" name="Blue Jazz" level="disliked"/>
+        <gift npc="Clint" name="Summer Spangle" level="disliked"/>
+        <gift npc="Clint" name="Sunflower" level="disliked"/>
+        <gift npc="Clint" name="Fairy Rose" level="disliked"/>
+        <gift npc="Demetrius" name="Bean Hotpot" level="loved"/>
+        <gift npc="Demetrius" name="Ice Cream" level="loved"/>
+        <gift npc="Demetrius" name="Rice Pudding" level="loved"/>
+        <gift npc="Demetrius" name="Strawberry" level="loved"/>
+        <gift npc="Demetrius" name="Egg" level="liked"/>
+        <gift npc="Demetrius" name="Large Egg" level="liked"/>
+        <gift npc="Demetrius" name="Brown Egg" level="liked"/>
+        <gift npc="Demetrius" name="Large Brown Egg" level="liked"/>
+        <gift npc="Demetrius" name="Duck Egg" level="liked"/>
+        <gift npc="Demetrius" name="Golden Egg" level="liked"/>
+        <gift npc="Demetrius" name="Ostrich Egg" level="liked"/>
+        <gift npc="Demetrius" name="Apple" level="liked"/>
+        <gift npc="Demetrius" name="Apricot" level="liked"/>
+        <gift npc="Demetrius" name="Banana" level="liked"/>
+        <gift npc="Demetrius" name="Blackberry" level="liked"/>
+        <gift npc="Demetrius" name="Blueberry" level="liked"/>
+        <gift npc="Demetrius" name="Cactus Fruit" level="liked"/>
+        <gift npc="Demetrius" name="Cherry" level="liked"/>
+        <gift npc="Demetrius" name="Coconut" level="liked"/>
+        <gift npc="Demetrius" name="Cranberries" level="liked"/>
+        <gift npc="Demetrius" name="Crystal Fruit" level="liked"/>
+        <gift npc="Demetrius" name="Grape" level="liked"/>
+        <gift npc="Demetrius" name="Hot Pepper" level="liked"/>
+        <gift npc="Demetrius" name="Mango" level="liked"/>
+        <gift npc="Demetrius" name="Melon" level="liked"/>
+        <gift npc="Demetrius" name="Orange" level="liked"/>
+        <gift npc="Demetrius" name="Peach" level="liked"/>
+        <gift npc="Demetrius" name="Pineapple" level="liked"/>
+        <gift npc="Demetrius" name="Pomegranate" level="liked"/>
+        <gift npc="Demetrius" name="Powdermelon" level="liked"/>
+        <gift npc="Demetrius" name="Qi Fruit" level="liked"/>
+        <gift npc="Demetrius" name="Rhubarb" level="liked"/>
+        <gift npc="Demetrius" name="Salmonberry" level="liked"/>
+        <gift npc="Demetrius" name="Spice Berry" level="liked"/>
+        <gift npc="Demetrius" name="Starfruit" level="liked"/>
+        <gift npc="Demetrius" name="Wild Plum" level="liked"/>
+        <gift npc="Demetrius" name="Dinosaur Egg" level="liked"/>
+        <gift npc="Demetrius" name="Purple Mushroom" level="liked"/>
+        <gift npc="Dwarf" name="Amethyst" level="loved"/>
+        <gift npc="Dwarf" name="Aquamarine" level="loved"/>
+        <gift npc="Dwarf" name="Emerald" level="loved"/>
+        <gift npc="Dwarf" name="Jade" level="loved"/>
+        <gift npc="Dwarf" name="Lava Eel" level="loved"/>
+        <gift npc="Dwarf" name="Lemon Stone" level="loved"/>
+        <gift npc="Dwarf" name="Omni Geode" level="loved"/>
+        <gift npc="Dwarf" name="Ruby" level="loved"/>
+        <gift npc="Dwarf" name="Topaz" level="loved"/>
+        <gift npc="Dwarf" name="All Artifacts" level="liked"/>
+        <gift npc="Dwarf" name="Cave Carrot" level="liked"/>
+        <gift npc="Dwarf" name="Quartz" level="liked"/>
+        <gift npc="Evelyn" name="Beet" level="loved"/>
+        <gift npc="Evelyn" name="Chocolate Cake" level="loved"/>
+        <gift npc="Evelyn" name="Diamond" level="loved"/>
+        <gift npc="Evelyn" name="Fairy Rose" level="loved"/>
+        <gift npc="Evelyn" name="Raisins" level="loved"/>
+        <gift npc="Evelyn" name="Stuffing" level="loved"/>
+        <gift npc="Evelyn" name="Tulip" level="loved"/>
+        <gift npc="Evelyn" name="All Milk" level="liked"/>
+        <gift npc="Evelyn" name="Broken Glasses" level="liked"/>
+        <gift npc="Evelyn" name="Clam" level="liked"/>
+        <gift npc="Evelyn" name="Cockle" level="liked"/>
+        <gift npc="Evelyn" name="Coral" level="liked"/>
+        <gift npc="Evelyn" name="Daffodil" level="liked"/>
+        <gift npc="Evelyn" name="Mussel" level="liked"/>
+        <gift npc="Evelyn" name="Nautilus Shell" level="liked"/>
+        <gift npc="Evelyn" name="Oyster" level="liked"/>
+        <gift npc="Evelyn" name="Sea Urchin" level="liked"/>
+        <gift npc="Evelyn" name="Fried Eel" level="hated"/>
+        <gift npc="Evelyn" name="Garlic" level="hated"/>
+        <gift npc="Evelyn" name="Maki Roll" level="hated"/>
+        <gift npc="Evelyn" name="Sashimi" level="hated"/>
+        <gift npc="Evelyn" name="Spicy Eel" level="hated"/>
+        <gift npc="Evelyn" name="Trout Soup" level="hated"/>
+        <gift npc="George" name="Fried Mushroom" level="loved"/>
+        <gift npc="George" name="Leek" level="loved"/>
+        <gift npc="George" name="Daffodil" level="loved"/>
+        <gift npc="George" name="Sweet Pea" level="disliked"/>
+        <gift npc="George" name="Crocus" level="disliked"/>
+        <gift npc="George" name="Tulip" level="disliked"/>
+        <gift npc="George" name="Blue Jazz" level="disliked"/>
+        <gift npc="George" name="Summer Spangle" level="disliked"/>
+        <gift npc="George" name="Sunflower" level="disliked"/>
+        <gift npc="George" name="Fairy Rose" level="disliked"/>
+        <gift npc="Gus" name="Diamond" level="loved"/>
+        <gift npc="Gus" name="Escargot" level="loved"/>
+        <gift npc="Gus" name="Fish Taco" level="loved"/>
+        <gift npc="Gus" name="Orange" level="loved"/>
+        <gift npc="Gus" name="Tropical Curry" level="loved"/>
+        <gift npc="Gus" name="Daffodil" level="liked"/>
+        <gift npc="Gus" name="Truffle" level="liked"/>
+        <gift npc="Gus" name="Coleslaw" level="hated"/>
+        <gift npc="Jas" name="Ancient Doll" level="loved"/>
+        <gift npc="Jas" name="Fairy Box" level="loved"/>
+        <gift npc="Jas" name="Fairy Rose" level="loved"/>
+        <gift npc="Jas" name="Pink Cake" level="loved"/>
+        <gift npc="Jas" name="Plum Pudding" level="loved"/>
+        <gift npc="Jas" name="Strange Doll (green)" level="loved"/>
+        <gift npc="Jas" name="Strange Doll (yellow)" level="loved"/>
+        <gift npc="Jas" name="All Milk" level="liked"/>
+        <gift npc="Jas" name="Coconut" level="liked"/>
+        <gift npc="Jas" name="Daffodil" level="liked"/>
+        <gift npc="Jas" name="Amaranth" level="disliked"/>
+        <gift npc="Jas" name="Artichoke" level="disliked"/>
+        <gift npc="Jas" name="Beet" level="disliked"/>
+        <gift npc="Jas" name="Bok Choy" level="disliked"/>
+        <gift npc="Jas" name="Broccoli" level="disliked"/>
+        <gift npc="Jas" name="Carrot" level="disliked"/>
+        <gift npc="Jas" name="Cauliflower" level="disliked"/>
+        <gift npc="Jas" name="Corn" level="disliked"/>
+        <gift npc="Jas" name="Eggplant" level="disliked"/>
+        <gift npc="Jas" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc="Jas" name="Garlic" level="disliked"/>
+        <gift npc="Jas" name="Green Bean" level="disliked"/>
+        <gift npc="Jas" name="Kale" level="disliked"/>
+        <gift npc="Jas" name="Parsnip" level="disliked"/>
+        <gift npc="Jas" name="Potato" level="disliked"/>
+        <gift npc="Jas" name="Pumpkin" level="disliked"/>
+        <gift npc="Jas" name="Radish" level="disliked"/>
+        <gift npc="Jas" name="Red Cabbage" level="disliked"/>
+        <gift npc="Jas" name="Summer Squash" level="disliked"/>
+        <gift npc="Jas" name="Taro Root" level="disliked"/>
+        <gift npc="Jas" name="Tea Leaves" level="disliked"/>
+        <gift npc="Jas" name="Tomato" level="disliked"/>
+        <gift npc="Jas" name="Unmilled Rice" level="disliked"/>
+        <gift npc="Jas" name="Yam" level="disliked"/>
+        <gift npc="Jas" name="Piña Colada" level="hated"/>
+        <gift npc="Jas" name="Cheese" level="hated"/>
+        <gift npc="Jas" name="Goat Cheese" level="hated"/>
+        <gift npc="Jas" name="Beer" level="hated"/>
+        <gift npc="Jas" name="Vinegar" level="hated"/>
+        <gift npc="Jas" name="Coffee" level="hated"/>
+        <gift npc="Jas" name="Green Tea" level="hated"/>
+        <gift npc="Jas" name="Mead" level="hated"/>
+        <gift npc="Jas" name="Pale Ale" level="hated"/>
+        <gift npc="Jas" name="Juice" level="hated"/>
+        <gift npc="Jas" name="Wine" level="hated"/>
+        <gift npc="Jas" name="Cloth" level="hated"/>
+        <gift npc="Jas" name="Mayonnaise" level="hated"/>
+        <gift npc="Jas" name="Duck Mayonnaise" level="hated"/>
+        <gift npc="Jas" name="Void Mayonnaise" level="hated"/>
+        <gift npc="Jas" name="Dinosaur Mayonnaise" level="hated"/>
+        <gift npc="Jas" name="Truffle Oil" level="hated"/>
+        <gift npc="Jas" name="Pickles" level="hated"/>
+        <gift npc="Jas" name="Caviar" level="hated"/>
+        <gift npc="Jas" name="Aged Roe" level="hated"/>
+        <gift npc="Jas" name="Dried Mushrooms" level="hated"/>
+        <gift npc="Jas" name="Dried Fruit" level="hated"/>
+        <gift npc="Jas" name="Raisins" level="hated"/>
+        <gift npc="Jas" name="Smoked Fish" level="hated"/>
+        <gift npc="Jodi" name="Chocolate Cake" level="loved"/>
+        <gift npc="Jodi" name="Crispy Bass" level="loved"/>
+        <gift npc="Jodi" name="Diamond" level="loved"/>
+        <gift npc="Jodi" name="Eggplant Parmesan" level="loved"/>
+        <gift npc="Jodi" name="Fried Eel" level="loved"/>
+        <gift npc="Jodi" name="Pancakes" level="loved"/>
+        <gift npc="Jodi" name="Rhubarb Pie" level="loved"/>
+        <gift npc="Jodi" name="Vegetable Medley" level="loved"/>
+        <gift npc="Jodi" name="Egg" level="liked"/>
+        <gift npc="Jodi" name="Large Egg" level="liked"/>
+        <gift npc="Jodi" name="Brown Egg" level="liked"/>
+        <gift npc="Jodi" name="Large Brown Egg" level="liked"/>
+        <gift npc="Jodi" name="Duck Egg" level="liked"/>
+        <gift npc="Jodi" name="Golden Egg" level="liked"/>
+        <gift npc="Jodi" name="Ostrich Egg" level="liked"/>
+        <gift npc="Jodi" name="Apple" level="liked"/>
+        <gift npc="Jodi" name="Apricot" level="liked"/>
+        <gift npc="Jodi" name="Banana" level="liked"/>
+        <gift npc="Jodi" name="Blackberry" level="liked"/>
+        <gift npc="Jodi" name="Blueberry" level="liked"/>
+        <gift npc="Jodi" name="Cactus Fruit" level="liked"/>
+        <gift npc="Jodi" name="Cherry" level="liked"/>
+        <gift npc="Jodi" name="Coconut" level="liked"/>
+        <gift npc="Jodi" name="Cranberries" level="liked"/>
+        <gift npc="Jodi" name="Crystal Fruit" level="liked"/>
+        <gift npc="Jodi" name="Grape" level="liked"/>
+        <gift npc="Jodi" name="Hot Pepper" level="liked"/>
+        <gift npc="Jodi" name="Mango" level="liked"/>
+        <gift npc="Jodi" name="Melon" level="liked"/>
+        <gift npc="Jodi" name="Orange" level="liked"/>
+        <gift npc="Jodi" name="Peach" level="liked"/>
+        <gift npc="Jodi" name="Pineapple" level="liked"/>
+        <gift npc="Jodi" name="Pomegranate" level="liked"/>
+        <gift npc="Jodi" name="Powdermelon" level="liked"/>
+        <gift npc="Jodi" name="Qi Fruit" level="liked"/>
+        <gift npc="Jodi" name="Rhubarb" level="liked"/>
+        <gift npc="Jodi" name="Salmonberry" level="liked"/>
+        <gift npc="Jodi" name="Starfruit" level="liked"/>
+        <gift npc="Jodi" name="Strawberry" level="liked"/>
+        <gift npc="Jodi" name="Wild Plum" level="liked"/>
+        <gift npc="Jodi" name="All Milk" level="liked"/>
+        <gift npc="Jodi" name="Garlic" level="disliked"/>
+        <gift npc="Jodi" name="Spice Berry" level="hated"/>
+        <gift npc="Kent" name="Fiddlehead Risotto" level="loved"/>
+        <gift npc="Kent" name="Roasted Hazelnuts" level="loved"/>
+        <gift npc="Kent" name="Egg" level="liked"/>
+        <gift npc="Kent" name="Large Egg" level="liked"/>
+        <gift npc="Kent" name="Brown Egg" level="liked"/>
+        <gift npc="Kent" name="Large Brown Egg" level="liked"/>
+        <gift npc="Kent" name="Duck Egg" level="liked"/>
+        <gift npc="Kent" name="Golden Egg" level="liked"/>
+        <gift npc="Kent" name="Ostrich Egg" level="liked"/>
+        <gift npc="Kent" name="All Fruit" level="liked"/>
+        <gift npc="Kent" name="Daffodil" level="liked"/>
+        <gift npc="Kent" name="Dwarvish Safety Manual" level="liked"/>
+        <gift npc="Kent" name="Piña Colada" level="disliked"/>
+        <gift npc="Kent" name="Algae Soup" level="hated"/>
+        <gift npc="Kent" name="Sashimi" level="hated"/>
+        <gift npc="Kent" name="Tortilla" level="hated"/>
+        <gift npc="Krobus" name="Diamond" level="loved"/>
+        <gift npc="Krobus" name="Iridium Bar" level="loved"/>
+        <gift npc="Krobus" name="Monster Compendium" level="loved"/>
+        <gift npc="Krobus" name="Monster Musk" level="loved"/>
+        <gift npc="Krobus" name="Pumpkin" level="loved"/>
+        <gift npc="Krobus" name="Void Egg" level="loved"/>
+        <gift npc="Krobus" name="Void Mayonnaise" level="loved"/>
+        <gift npc="Krobus" name="Wild Horseradish" level="loved"/>
+        <gift npc="Krobus" name="Gold Bar" level="liked"/>
+        <gift npc="Krobus" name="Quartz" level="liked"/>
+        <gift npc="Krobus" name="Seafoam Pudding" level="liked"/>
+        <gift npc="Krobus" name="Strange Bun" level="liked"/>
+        <gift npc="Krobus" name="Life Elixir" level="disliked"/>
+        <gift npc="Krobus" name="Algae Soup" level="hated"/>
+        <gift npc="Krobus" name="Artichoke Dip" level="hated"/>
+        <gift npc="Krobus" name="Autumn's Bounty" level="hated"/>
+        <gift npc="Krobus" name="Baked Fish" level="hated"/>
+        <gift npc="Krobus" name="Banana Pudding" level="hated"/>
+        <gift npc="Krobus" name="Bean Hotpot" level="hated"/>
+        <gift npc="Krobus" name="Blackberry Cobbler" level="hated"/>
+        <gift npc="Krobus" name="Blueberry Tart" level="hated"/>
+        <gift npc="Krobus" name="Bruschetta" level="hated"/>
+        <gift npc="Krobus" name="Carp Surprise" level="hated"/>
+        <gift npc="Krobus" name="Cheese Cauliflower" level="hated"/>
+        <gift npc="Krobus" name="Chocolate Cake" level="hated"/>
+        <gift npc="Krobus" name="Chowder" level="hated"/>
+        <gift npc="Krobus" name="Coleslaw" level="hated"/>
+        <gift npc="Krobus" name="Complete Breakfast" level="hated"/>
+        <gift npc="Krobus" name="Cookie" level="hated"/>
+        <gift npc="Krobus" name="Crab Cakes" level="hated"/>
+        <gift npc="Krobus" name="Cranberry Candy" level="hated"/>
+        <gift npc="Krobus" name="Cranberry Sauce" level="hated"/>
+        <gift npc="Krobus" name="Crispy Bass" level="hated"/>
+        <gift npc="Krobus" name="Dish O' The Sea" level="hated"/>
+        <gift npc="Krobus" name="Eggplant Parmesan" level="hated"/>
+        <gift npc="Krobus" name="Escargot" level="hated"/>
+        <gift npc="Krobus" name="Farmer's Lunch" level="hated"/>
+        <gift npc="Krobus" name="Fiddlehead Risotto" level="hated"/>
+        <gift npc="Krobus" name="Fish Stew" level="hated"/>
+        <gift npc="Krobus" name="Fish Taco" level="hated"/>
+        <gift npc="Krobus" name="Fried Calamari" level="hated"/>
+        <gift npc="Krobus" name="Fried Eel" level="hated"/>
+        <gift npc="Krobus" name="Fried Mushroom" level="hated"/>
+        <gift npc="Krobus" name="Fruit Salad" level="hated"/>
+        <gift npc="Krobus" name="Ginger Ale" level="hated"/>
+        <gift npc="Krobus" name="Glazed Yams" level="hated"/>
+        <gift npc="Krobus" name="Hashbrowns" level="hated"/>
+        <gift npc="Krobus" name="Ice Cream" level="hated"/>
+        <gift npc="Krobus" name="Lobster Bisque" level="hated"/>
+        <gift npc="Krobus" name="Lucky Lunch" level="hated"/>
+        <gift npc="Krobus" name="Maki Roll" level="hated"/>
+        <gift npc="Krobus" name="Mango Sticky Rice" level="hated"/>
+        <gift npc="Krobus" name="Maple Bar" level="hated"/>
+        <gift npc="Krobus" name="Miner's Treat" level="hated"/>
+        <gift npc="Krobus" name="Moss Soup" level="hated"/>
+        <gift npc="Krobus" name="Omelet" level="hated"/>
+        <gift npc="Krobus" name="Pale Broth" level="hated"/>
+        <gift npc="Krobus" name="Pancakes" level="hated"/>
+        <gift npc="Krobus" name="Parsnip Soup" level="hated"/>
+        <gift npc="Krobus" name="Pepper Poppers" level="hated"/>
+        <gift npc="Krobus" name="Pink Cake" level="hated"/>
+        <gift npc="Krobus" name="Pizza" level="hated"/>
+        <gift npc="Krobus" name="Plum Pudding" level="hated"/>
+        <gift npc="Krobus" name="Poi" level="hated"/>
+        <gift npc="Krobus" name="Poppyseed Muffin" level="hated"/>
+        <gift npc="Krobus" name="Pumpkin Pie" level="hated"/>
+        <gift npc="Krobus" name="Pumpkin Soup" level="hated"/>
+        <gift npc="Krobus" name="Radish Salad" level="hated"/>
+        <gift npc="Krobus" name="Red Plate" level="hated"/>
+        <gift npc="Krobus" name="Rhubarb Pie" level="hated"/>
+        <gift npc="Krobus" name="Rice Pudding" level="hated"/>
+        <gift npc="Krobus" name="Roasted Hazelnuts" level="hated"/>
+        <gift npc="Krobus" name="Roots Platter" level="hated"/>
+        <gift npc="Krobus" name="Salad" level="hated"/>
+        <gift npc="Krobus" name="Salmon Dinner" level="hated"/>
+        <gift npc="Krobus" name="Sashimi" level="hated"/>
+        <gift npc="Krobus" name="Shrimp Cocktail" level="hated"/>
+        <gift npc="Krobus" name="Spaghetti" level="hated"/>
+        <gift npc="Krobus" name="Spicy Eel" level="hated"/>
+        <gift npc="Krobus" name="Squid Ink Ravioli" level="hated"/>
+        <gift npc="Krobus" name="Stir Fry" level="hated"/>
+        <gift npc="Krobus" name="Stuffing" level="hated"/>
+        <gift npc="Krobus" name="Super Meal" level="hated"/>
+        <gift npc="Krobus" name="Survival Burger" level="hated"/>
+        <gift npc="Krobus" name="Tom Kha Soup" level="hated"/>
+        <gift npc="Krobus" name="Tortilla" level="hated"/>
+        <gift npc="Krobus" name="Triple Shot Espresso" level="hated"/>
+        <gift npc="Krobus" name="Tropical Curry" level="hated"/>
+        <gift npc="Krobus" name="Trout Soup" level="hated"/>
+        <gift npc="Krobus" name="Vegetable Medley" level="hated"/>
+        <gift npc="Leo" name="Duck Feather" level="loved"/>
+        <gift npc="Leo" name="Mango" level="loved"/>
+        <gift npc="Leo" name="Ostrich Egg" level="loved"/>
+        <gift npc="Leo" name="Parrot Egg" level="loved"/>
+        <gift npc="Leo" name="Poi" level="loved"/>
+        <gift npc="Leo" name="Dragon Tooth" level="liked"/>
+        <gift npc="Leo" name="Mango Sticky Rice" level="liked"/>
+        <gift npc="Leo" name="Nautilus Shell" level="liked"/>
+        <gift npc="Leo" name="Quartz" level="liked"/>
+        <gift npc="Leo" name="Sea Urchin" level="liked"/>
+        <gift npc="Leo" name="Spice Berry" level="liked"/>
+        <gift npc="Leo" name="Coffee" level="neutral"/>
+        <gift npc="Leo" name="Algae Soup" level="disliked"/>
+        <gift npc="Leo" name="Artichoke Dip" level="disliked"/>
+        <gift npc="Leo" name="Autumn's Bounty" level="disliked"/>
+        <gift npc="Leo" name="Baked Fish" level="disliked"/>
+        <gift npc="Leo" name="Banana Pudding" level="disliked"/>
+        <gift npc="Leo" name="Bean Hotpot" level="disliked"/>
+        <gift npc="Leo" name="Blackberry Cobbler" level="disliked"/>
+        <gift npc="Leo" name="Blueberry Tart" level="disliked"/>
+        <gift npc="Leo" name="Bruschetta" level="disliked"/>
+        <gift npc="Leo" name="Carp Surprise" level="disliked"/>
+        <gift npc="Leo" name="Cheese Cauliflower" level="disliked"/>
+        <gift npc="Leo" name="Chocolate Cake" level="disliked"/>
+        <gift npc="Leo" name="Chowder" level="disliked"/>
+        <gift npc="Leo" name="Coleslaw" level="disliked"/>
+        <gift npc="Leo" name="Complete Breakfast" level="disliked"/>
+        <gift npc="Leo" name="Cookie" level="disliked"/>
+        <gift npc="Leo" name="Crab Cakes" level="disliked"/>
+        <gift npc="Leo" name="Cranberry Candy" level="disliked"/>
+        <gift npc="Leo" name="Cranberry Sauce" level="disliked"/>
+        <gift npc="Leo" name="Crispy Bass" level="disliked"/>
+        <gift npc="Leo" name="Dish O' The Sea" level="disliked"/>
+        <gift npc="Leo" name="Eggplant Parmesan" level="disliked"/>
+        <gift npc="Leo" name="Escargot" level="disliked"/>
+        <gift npc="Leo" name="Farmer's Lunch" level="disliked"/>
+        <gift npc="Leo" name="Fiddlehead Risotto" level="disliked"/>
+        <gift npc="Leo" name="Fish Stew" level="disliked"/>
+        <gift npc="Leo" name="Fish Taco" level="disliked"/>
+        <gift npc="Leo" name="Fried Calamari" level="disliked"/>
+        <gift npc="Leo" name="Fried Eel" level="disliked"/>
+        <gift npc="Leo" name="Fried Mushroom" level="disliked"/>
+        <gift npc="Leo" name="Fruit Salad" level="disliked"/>
+        <gift npc="Leo" name="Ginger Ale" level="disliked"/>
+        <gift npc="Leo" name="Glazed Yams" level="disliked"/>
+        <gift npc="Leo" name="Hashbrowns" level="disliked"/>
+        <gift npc="Leo" name="Ice Cream" level="disliked"/>
+        <gift npc="Leo" name="Lobster Bisque" level="disliked"/>
+        <gift npc="Leo" name="Lucky Lunch" level="disliked"/>
+        <gift npc="Leo" name="Maki Roll" level="disliked"/>
+        <gift npc="Leo" name="Maple Bar" level="disliked"/>
+        <gift npc="Leo" name="Miner's Treat" level="disliked"/>
+        <gift npc="Leo" name="Moss Soup" level="disliked"/>
+        <gift npc="Leo" name="Omelet" level="disliked"/>
+        <gift npc="Leo" name="Pale Broth" level="disliked"/>
+        <gift npc="Leo" name="Pancakes" level="disliked"/>
+        <gift npc="Leo" name="Parsnip Soup" level="disliked"/>
+        <gift npc="Leo" name="Pepper Poppers" level="disliked"/>
+        <gift npc="Leo" name="Pink Cake" level="disliked"/>
+        <gift npc="Leo" name="Pizza" level="disliked"/>
+        <gift npc="Leo" name="Plum Pudding" level="disliked"/>
+        <gift npc="Leo" name="Poppyseed Muffin" level="disliked"/>
+        <gift npc="Leo" name="Pumpkin Pie" level="disliked"/>
+        <gift npc="Leo" name="Pumpkin Soup" level="disliked"/>
+        <gift npc="Leo" name="Radish Salad" level="disliked"/>
+        <gift npc="Leo" name="Red Plate" level="disliked"/>
+        <gift npc="Leo" name="Rhubarb Pie" level="disliked"/>
+        <gift npc="Leo" name="Rice Pudding" level="disliked"/>
+        <gift npc="Leo" name="Roasted Hazelnuts" level="disliked"/>
+        <gift npc="Leo" name="Roots Platter" level="disliked"/>
+        <gift npc="Leo" name="Salad" level="disliked"/>
+        <gift npc="Leo" name="Salmon Dinner" level="disliked"/>
+        <gift npc="Leo" name="Sashimi" level="disliked"/>
+        <gift npc="Leo" name="Shrimp Cocktail" level="disliked"/>
+        <gift npc="Leo" name="Spaghetti" level="disliked"/>
+        <gift npc="Leo" name="Spicy Eel" level="disliked"/>
+        <gift npc="Leo" name="Squid Ink Ravioli" level="disliked"/>
+        <gift npc="Leo" name="Stir Fry" level="disliked"/>
+        <gift npc="Leo" name="Stuffing" level="disliked"/>
+        <gift npc="Leo" name="Super Meal" level="disliked"/>
+        <gift npc="Leo" name="Survival Burger" level="disliked"/>
+        <gift npc="Leo" name="Tom Kha Soup" level="disliked"/>
+        <gift npc="Leo" name="Tortilla" level="disliked"/>
+        <gift npc="Leo" name="Tropical Curry" level="disliked"/>
+        <gift npc="Leo" name="Trout Soup" level="disliked"/>
+        <gift npc="Leo" name="Vegetable Medley" level="disliked"/>
+        <gift npc="Leo" name="Life Elixir" level="disliked"/>
+        <gift npc="Leo" name="Pickles" level="disliked"/>
+        <gift npc="Leo" name="Beer" level="hated"/>
+        <gift npc="Leo" name="Mead" level="hated"/>
+        <gift npc="Leo" name="Pale Ale" level="hated"/>
+        <gift npc="Leo" name="Piña Colada" level="hated"/>
+        <gift npc="Leo" name="Wine" level="hated"/>
+        <gift npc="Lewis" name="Autumn's Bounty" level="loved"/>
+        <gift npc="Lewis" name="Glazed Yams" level="loved"/>
+        <gift npc="Lewis" name="Green Tea" level="loved"/>
+        <gift npc="Lewis" name="Hot Pepper" level="loved"/>
+        <gift npc="Lewis" name="Vegetable Medley" level="loved"/>
+        <gift npc="Lewis" name="Blueberry" level="liked"/>
+        <gift npc="Lewis" name="Cactus Fruit" level="liked"/>
+        <gift npc="Lewis" name="Coconut" level="liked"/>
+        <gift npc="Linus" name="Blueberry Tart" level="loved"/>
+        <gift npc="Linus" name="Cactus Fruit" level="loved"/>
+        <gift npc="Linus" name="Coconut" level="loved"/>
+        <gift npc="Linus" name="Dish O' The Sea" level="loved"/>
+        <gift npc="Linus" name="The Alleyway Buffet" level="loved"/>
+        <gift npc="Linus" name="Yam" level="loved"/>
+        <gift npc="Linus" name="Egg" level="liked"/>
+        <gift npc="Linus" name="Large Egg" level="liked"/>
+        <gift npc="Linus" name="Brown Egg" level="liked"/>
+        <gift npc="Linus" name="Large Brown Egg" level="liked"/>
+        <gift npc="Linus" name="Duck Egg" level="liked"/>
+        <gift npc="Linus" name="Golden Egg" level="liked"/>
+        <gift npc="Linus" name="Ostrich Egg" level="liked"/>
+        <gift npc="Linus" name="All Milk" level="liked"/>
+        <gift npc="Linus" name="Ancient Fruit" level="liked"/>
+        <gift npc="Linus" name="Apple" level="liked"/>
+        <gift npc="Linus" name="Apricot" level="liked"/>
+        <gift npc="Linus" name="Banana" level="liked"/>
+        <gift npc="Linus" name="Blackberry" level="liked"/>
+        <gift npc="Linus" name="Blueberry" level="liked"/>
+        <gift npc="Linus" name="Cherry" level="liked"/>
+        <gift npc="Linus" name="Cranberries" level="liked"/>
+        <gift npc="Linus" name="Crystal Fruit" level="liked"/>
+        <gift npc="Linus" name="Grape" level="liked"/>
+        <gift npc="Linus" name="Hot Pepper" level="liked"/>
+        <gift npc="Linus" name="Mango" level="liked"/>
+        <gift npc="Linus" name="Melon" level="liked"/>
+        <gift npc="Linus" name="Orange" level="liked"/>
+        <gift npc="Linus" name="Peach" level="liked"/>
+        <gift npc="Linus" name="Pineapple" level="liked"/>
+        <gift npc="Linus" name="Pomegranate" level="liked"/>
+        <gift npc="Linus" name="Powdermelon" level="liked"/>
+        <gift npc="Linus" name="Qi Fruit" level="liked"/>
+        <gift npc="Linus" name="Rhubarb" level="liked"/>
+        <gift npc="Linus" name="Salmonberry" level="liked"/>
+        <gift npc="Linus" name="Spice Berry" level="liked"/>
+        <gift npc="Linus" name="Starfruit" level="liked"/>
+        <gift npc="Linus" name="Strawberry" level="liked"/>
+        <gift npc="Linus" name="Wild Plum" level="liked"/>
+        <gift npc="Linus" name="Chanterelle" level="liked"/>
+        <gift npc="Linus" name="Common Mushroom" level="liked"/>
+        <gift npc="Linus" name="Daffodil" level="liked"/>
+        <gift npc="Linus" name="Dandelion" level="liked"/>
+        <gift npc="Linus" name="Ginger" level="liked"/>
+        <gift npc="Linus" name="Hazelnut" level="liked"/>
+        <gift npc="Linus" name="Holly" level="liked"/>
+        <gift npc="Linus" name="Leek" level="liked"/>
+        <gift npc="Linus" name="Magma Cap" level="liked"/>
+        <gift npc="Linus" name="Morel" level="liked"/>
+        <gift npc="Linus" name="Purple Mushroom" level="liked"/>
+        <gift npc="Linus" name="Snow Yam" level="liked"/>
+        <gift npc="Linus" name="Spring Onion" level="liked"/>
+        <gift npc="Linus" name="Wild Horseradish" level="liked"/>
+        <gift npc="Linus" name="Winter Root" level="liked"/>
+        <gift npc="Linus" name="Amethyst" level="disliked"/>
+        <gift npc="Linus" name="Aquamarine" level="disliked"/>
+        <gift npc="Linus" name="Emerald" level="disliked"/>
+        <gift npc="Linus" name="Jade" level="disliked"/>
+        <gift npc="Linus" name="Ruby" level="disliked"/>
+        <gift npc="Linus" name="Topaz" level="disliked"/>
+        <gift npc="Linus" name="Earth Crystal" level="disliked"/>
+        <gift npc="Linus" name="Fire Quartz" level="disliked"/>
+        <gift npc="Linus" name="Frozen Tear" level="disliked"/>
+        <gift npc="Linus" name="Treasure Chest" level="disliked"/>
+        <gift npc="Marnie" name="Diamond" level="loved"/>
+        <gift npc="Marnie" name="Farmer's Lunch" level="loved"/>
+        <gift npc="Marnie" name="Pink Cake" level="loved"/>
+        <gift npc="Marnie" name="Pumpkin Pie" level="loved"/>
+        <gift npc="Marnie" name="Egg" level="liked"/>
+        <gift npc="Marnie" name="Large Egg" level="liked"/>
+        <gift npc="Marnie" name="Brown Egg" level="liked"/>
+        <gift npc="Marnie" name="Large Brown Egg" level="liked"/>
+        <gift npc="Marnie" name="Duck Egg" level="liked"/>
+        <gift npc="Marnie" name="Golden Egg" level="liked"/>
+        <gift npc="Marnie" name="Ostrich Egg" level="liked"/>
+        <gift npc="Marnie" name="All Milk" level="liked"/>
+        <gift npc="Marnie" name="Stardew Valley Almanac" level="liked"/>
+        <gift npc="Marnie" name="Quartz" level="liked"/>
+        <gift npc="Pam" name="Beer" level="loved"/>
+        <gift npc="Pam" name="Cactus Fruit" level="loved"/>
+        <gift npc="Pam" name="Glazed Yams" level="loved"/>
+        <gift npc="Pam" name="Mead" level="loved"/>
+        <gift npc="Pam" name="Pale Ale" level="loved"/>
+        <gift npc="Pam" name="Parsnip" level="loved"/>
+        <gift npc="Pam" name="Parsnip Soup" level="loved"/>
+        <gift npc="Pam" name="Piña Colada" level="loved"/>
+        <gift npc="Pam" name="Daffodil" level="liked"/>
+        <gift npc="Pam" name="All Milk" level="liked"/>
+        <gift npc="Pam" name="Ancient Fruit" level="liked"/>
+        <gift npc="Pam" name="Apple" level="liked"/>
+        <gift npc="Pam" name="Apricot" level="liked"/>
+        <gift npc="Pam" name="Banana" level="liked"/>
+        <gift npc="Pam" name="Blackberry" level="liked"/>
+        <gift npc="Pam" name="Blueberry" level="liked"/>
+        <gift npc="Pam" name="Cherry" level="liked"/>
+        <gift npc="Pam" name="Coconut" level="liked"/>
+        <gift npc="Pam" name="Cranberries" level="liked"/>
+        <gift npc="Pam" name="Crystal Fruit" level="liked"/>
+        <gift npc="Pam" name="Grape" level="liked"/>
+        <gift npc="Pam" name="Hot Pepper" level="liked"/>
+        <gift npc="Pam" name="Mango" level="liked"/>
+        <gift npc="Pam" name="Melon" level="liked"/>
+        <gift npc="Pam" name="Orange" level="liked"/>
+        <gift npc="Pam" name="Peach" level="liked"/>
+        <gift npc="Pam" name="Pineapple" level="liked"/>
+        <gift npc="Pam" name="Pomegranate" level="liked"/>
+        <gift npc="Pam" name="Powdermelon" level="liked"/>
+        <gift npc="Pam" name="Qi Fruit" level="liked"/>
+        <gift npc="Pam" name="Rhubarb" level="liked"/>
+        <gift npc="Pam" name="Salmonberry" level="liked"/>
+        <gift npc="Pam" name="Spice Berry" level="liked"/>
+        <gift npc="Pam" name="Starfruit" level="liked"/>
+        <gift npc="Pam" name="Strawberry" level="liked"/>
+        <gift npc="Pam" name="Wild Plum" level="liked"/>
+        <gift npc="Pierre" name="Fried Calamari" level="loved"/>
+        <gift npc="Pierre" name="Price Catalogue" level="loved"/>
+        <gift npc="Pierre" name="Daffodil" level="liked"/>
+        <gift npc="Pierre" name="Dandelion" level="liked"/>
+        <gift npc="Pierre" name="Egg" level="liked"/>
+        <gift npc="Pierre" name="Large Egg" level="liked"/>
+        <gift npc="Pierre" name="Brown Egg" level="liked"/>
+        <gift npc="Pierre" name="Large Brown Egg" level="liked"/>
+        <gift npc="Pierre" name="Duck Egg" level="liked"/>
+        <gift npc="Pierre" name="Golden Egg" level="liked"/>
+        <gift npc="Pierre" name="Ostrich Egg" level="liked"/>
+        <gift npc="Pierre" name="All Milk" level="liked"/>
+        <gift npc="Pierre" name="Amethyst" level="disliked"/>
+        <gift npc="Pierre" name="Aquamarine" level="disliked"/>
+        <gift npc="Pierre" name="Emerald" level="disliked"/>
+        <gift npc="Pierre" name="Jade" level="disliked"/>
+        <gift npc="Pierre" name="Ruby" level="disliked"/>
+        <gift npc="Pierre" name="Topaz" level="disliked"/>
+        <gift npc="Pierre" name="Earth Crystal" level="disliked"/>
+        <gift npc="Pierre" name="Fire Quartz" level="disliked"/>
+        <gift npc="Pierre" name="Frozen Tear" level="disliked"/>
+        <gift npc="Pierre" name="Corn" level="hated"/>
+        <gift npc="Pierre" name="Garlic" level="hated"/>
+        <gift npc="Pierre" name="Parsnip Soup" level="hated"/>
+        <gift npc="Pierre" name="Tortilla" level="hated"/>
+        <gift npc="Robin" name="Goat Cheese" level="loved"/>
+        <gift npc="Robin" name="Peach" level="loved"/>
+        <gift npc="Robin" name="Spaghetti" level="loved"/>
+        <gift npc="Robin" name="Woody's Secret" level="loved"/>
+        <gift npc="Robin" name="Hardwood" level="liked"/>
+        <gift npc="Robin" name="Quartz" level="liked"/>
+        <gift npc="Robin" name="Woodcutter's Weekly" level="liked"/>
+        <gift npc="Robin" name="All Milk" level="liked"/>
+        <gift npc="Robin" name="Ancient Fruit" level="liked"/>
+        <gift npc="Robin" name="Apple" level="liked"/>
+        <gift npc="Robin" name="Apricot" level="liked"/>
+        <gift npc="Robin" name="Banana" level="liked"/>
+        <gift npc="Robin" name="Blackberry" level="liked"/>
+        <gift npc="Robin" name="Blueberry" level="liked"/>
+        <gift npc="Robin" name="Cactus Fruit" level="liked"/>
+        <gift npc="Robin" name="Cherry" level="liked"/>
+        <gift npc="Robin" name="Coconut" level="liked"/>
+        <gift npc="Robin" name="Cranberries" level="liked"/>
+        <gift npc="Robin" name="Crystal Fruit" level="liked"/>
+        <gift npc="Robin" name="Grape" level="liked"/>
+        <gift npc="Robin" name="Hot Pepper" level="liked"/>
+        <gift npc="Robin" name="Mango" level="liked"/>
+        <gift npc="Robin" name="Melon" level="liked"/>
+        <gift npc="Robin" name="Orange" level="liked"/>
+        <gift npc="Robin" name="Pineapple" level="liked"/>
+        <gift npc="Robin" name="Pomegranate" level="liked"/>
+        <gift npc="Robin" name="Powdermelon" level="liked"/>
+        <gift npc="Robin" name="Qi Fruit" level="liked"/>
+        <gift npc="Robin" name="Rhubarb" level="liked"/>
+        <gift npc="Robin" name="Salmonberry" level="liked"/>
+        <gift npc="Robin" name="Spice Berry" level="liked"/>
+        <gift npc="Robin" name="Starfruit" level="liked"/>
+        <gift npc="Robin" name="Strawberry" level="liked"/>
+        <gift npc="Robin" name="Wild Plum" level="liked"/>
+        <gift npc="Sandy" name="Crocus" level="loved"/>
+        <gift npc="Sandy" name="Daffodil" level="loved"/>
+        <gift npc="Sandy" name="Mango Sticky Rice" level="loved"/>
+        <gift npc="Sandy" name="Sweet Pea" level="loved"/>
+        <gift npc="Sandy" name="All Fruit" level="liked"/>
+        <gift npc="Sandy" name="Goat Milk" level="liked"/>
+        <gift npc="Sandy" name="Large Goat Milk" level="liked"/>
+        <gift npc="Sandy" name="Quartz" level="liked"/>
+        <gift npc="Sandy" name="Wool" level="liked"/>
+        <gift npc="Vincent" name="Cranberry Candy" level="loved"/>
+        <gift npc="Vincent" name="Frog Egg" level="loved"/>
+        <gift npc="Vincent" name="Ginger Ale" level="loved"/>
+        <gift npc="Vincent" name="Grape" level="loved"/>
+        <gift npc="Vincent" name="Pink Cake" level="loved"/>
+        <gift npc="Vincent" name="Snail" level="loved"/>
+        <gift npc="Vincent" name="Coconut" level="liked"/>
+        <gift npc="Vincent" name="Daffodil" level="liked"/>
+        <gift npc="Vincent" name="All Milk" level="liked"/>
+        <gift npc="Vincent" name="Amaranth" level="disliked"/>
+        <gift npc="Vincent" name="Artichoke" level="disliked"/>
+        <gift npc="Vincent" name="Beet" level="disliked"/>
+        <gift npc="Vincent" name="Bok Choy" level="disliked"/>
+        <gift npc="Vincent" name="Broccoli" level="disliked"/>
+        <gift npc="Vincent" name="Carrot" level="disliked"/>
+        <gift npc="Vincent" name="Cauliflower" level="disliked"/>
+        <gift npc="Vincent" name="Corn" level="disliked"/>
+        <gift npc="Vincent" name="Eggplant" level="disliked"/>
+        <gift npc="Vincent" name="Fiddlehead Fern" level="disliked"/>
+        <gift npc="Vincent" name="Garlic" level="disliked"/>
+        <gift npc="Vincent" name="Green Bean" level="disliked"/>
+        <gift npc="Vincent" name="Kale" level="disliked"/>
+        <gift npc="Vincent" name="Parsnip" level="disliked"/>
+        <gift npc="Vincent" name="Potato" level="disliked"/>
+        <gift npc="Vincent" name="Pumpkin" level="disliked"/>
+        <gift npc="Vincent" name="Radish" level="disliked"/>
+        <gift npc="Vincent" name="Red Cabbage" level="disliked"/>
+        <gift npc="Vincent" name="Summer Squash" level="disliked"/>
+        <gift npc="Vincent" name="Taro Root" level="disliked"/>
+        <gift npc="Vincent" name="Tomato" level="disliked"/>
+        <gift npc="Vincent" name="Yam" level="disliked"/>
+        <gift npc="Vincent" name="Beer" level="hated"/>
+        <gift npc="Vincent" name="Mead" level="hated"/>
+        <gift npc="Vincent" name="Pale Ale" level="hated"/>
+        <gift npc="Vincent" name="Wine" level="hated"/>
+        <gift npc="Vincent" name="Piña Colada" level="hated"/>
+        <gift npc="Vincent" name="Triple Shot Espresso" level="hated"/>
+        <gift npc="Willy" name="Catfish" level="loved"/>
+        <gift npc="Willy" name="Diamond" level="loved"/>
+        <gift npc="Willy" name="Gold Bar" level="loved"/>
+        <gift npc="Willy" name="Iridium Bar" level="loved"/>
+        <gift npc="Willy" name="Jewels Of The Sea" level="loved"/>
+        <gift npc="Willy" name="Mead" level="loved"/>
+        <gift npc="Willy" name="Octopus" level="loved"/>
+        <gift npc="Willy" name="Pumpkin" level="loved"/>
+        <gift npc="Willy" name="Sea Cucumber" level="loved"/>
+        <gift npc="Willy" name="Sturgeon" level="loved"/>
+        <gift npc="Willy" name="The Art O' Crabbing" level="loved"/>
+        <gift npc="Willy" name="Bait And Bobber" level="liked"/>
+        <gift npc="Willy" name="Baked Fish" level="liked"/>
+        <gift npc="Willy" name="Carp Surprise" level="liked"/>
+        <gift npc="Willy" name="Chowder" level="liked"/>
+        <gift npc="Willy" name="Crab Cakes" level="liked"/>
+        <gift npc="Willy" name="Crispy Bass" level="liked"/>
+        <gift npc="Willy" name="Escargot" level="liked"/>
+        <gift npc="Willy" name="Fish Stew" level="liked"/>
+        <gift npc="Willy" name="Fish Taco" level="liked"/>
+        <gift npc="Willy" name="Fried Calamari" level="liked"/>
+        <gift npc="Willy" name="Fried Eel" level="liked"/>
+        <gift npc="Willy" name="Lingcod" level="liked"/>
+        <gift npc="Willy" name="Lobster Bisque" level="liked"/>
+        <gift npc="Willy" name="Quartz" level="liked"/>
+        <gift npc="Willy" name="Salmon Dinner" level="liked"/>
+        <gift npc="Willy" name="Seafoam Pudding" level="liked"/>
+        <gift npc="Willy" name="Tiger Trout" level="liked"/>
+        <gift npc="Willy" name="Trout Soup" level="liked"/>
+        <gift npc="Willy" name="Dish O' The Sea" level="neutral"/>
+        <gift npc="Willy" name="Maki Roll" level="neutral"/>
+        <gift npc="Willy" name="Sashimi" level="neutral"/>
+        <gift npc="Willy" name="Life Elixir" level="disliked"/>
+        <gift npc="Willy" name="Algae Soup" level="disliked"/>
+        <gift npc="Willy" name="Artichoke Dip" level="disliked"/>
+        <gift npc="Willy" name="Autumn's Bounty" level="disliked"/>
+        <gift npc="Willy" name="Banana Pudding" level="disliked"/>
+        <gift npc="Willy" name="Bean Hotpot" level="disliked"/>
+        <gift npc="Willy" name="Blackberry Cobbler" level="disliked"/>
+        <gift npc="Willy" name="Blueberry Tart" level="disliked"/>
+        <gift npc="Willy" name="Bruschetta" level="disliked"/>
+        <gift npc="Willy" name="Cheese Cauliflower" level="disliked"/>
+        <gift npc="Willy" name="Chocolate Cake" level="disliked"/>
+        <gift npc="Willy" name="Coleslaw" level="disliked"/>
+        <gift npc="Willy" name="Complete Breakfast" level="disliked"/>
+        <gift npc="Willy" name="Cookie" level="disliked"/>
+        <gift npc="Willy" name="Cranberry Candy" level="disliked"/>
+        <gift npc="Willy" name="Cranberry Sauce" level="disliked"/>
+        <gift npc="Willy" name="Eggplant Parmesan" level="disliked"/>
+        <gift npc="Willy" name="Farmer's Lunch" level="disliked"/>
+        <gift npc="Willy" name="Fiddlehead Risotto" level="disliked"/>
+        <gift npc="Willy" name="Fried Mushroom" level="disliked"/>
+        <gift npc="Willy" name="Fruit Salad" level="disliked"/>
+        <gift npc="Willy" name="Ginger Ale" level="disliked"/>
+        <gift npc="Willy" name="Glazed Yams" level="disliked"/>
+        <gift npc="Willy" name="Hashbrowns" level="disliked"/>
+        <gift npc="Willy" name="Ice Cream" level="disliked"/>
+        <gift npc="Willy" name="Lucky Lunch" level="disliked"/>
+        <gift npc="Willy" name="Mango Sticky Rice" level="disliked"/>
+        <gift npc="Willy" name="Maple Bar" level="disliked"/>
+        <gift npc="Willy" name="Miner's Treat" level="disliked"/>
+        <gift npc="Willy" name="Moss Soup" level="disliked"/>
+        <gift npc="Willy" name="Omelet" level="disliked"/>
+        <gift npc="Willy" name="Pale Broth" level="disliked"/>
+        <gift npc="Willy" name="Pancakes" level="disliked"/>
+        <gift npc="Willy" name="Parsnip Soup" level="disliked"/>
+        <gift npc="Willy" name="Pepper Poppers" level="disliked"/>
+        <gift npc="Willy" name="Pink Cake" level="disliked"/>
+        <gift npc="Willy" name="Pizza" level="disliked"/>
+        <gift npc="Willy" name="Plum Pudding" level="disliked"/>
+        <gift npc="Willy" name="Poi" level="disliked"/>
+        <gift npc="Willy" name="Poppyseed Muffin" level="disliked"/>
+        <gift npc="Willy" name="Pumpkin Pie" level="disliked"/>
+        <gift npc="Willy" name="Pumpkin Soup" level="disliked"/>
+        <gift npc="Willy" name="Radish Salad" level="disliked"/>
+        <gift npc="Willy" name="Red Plate" level="disliked"/>
+        <gift npc="Willy" name="Rhubarb Pie" level="disliked"/>
+        <gift npc="Willy" name="Rice Pudding" level="disliked"/>
+        <gift npc="Willy" name="Roasted Hazelnuts" level="disliked"/>
+        <gift npc="Willy" name="Roots Platter" level="disliked"/>
+        <gift npc="Willy" name="Salad" level="disliked"/>
+        <gift npc="Willy" name="Shrimp Cocktail" level="disliked"/>
+        <gift npc="Willy" name="Spaghetti" level="disliked"/>
+        <gift npc="Willy" name="Spicy Eel" level="disliked"/>
+        <gift npc="Willy" name="Squid Ink Ravioli" level="disliked"/>
+        <gift npc="Willy" name="Stir Fry" level="disliked"/>
+        <gift npc="Willy" name="Stuffing" level="disliked"/>
+        <gift npc="Willy" name="Super Meal" level="disliked"/>
+        <gift npc="Willy" name="Survival Burger" level="disliked"/>
+        <gift npc="Willy" name="Tom Kha Soup" level="disliked"/>
+        <gift npc="Willy" name="Tortilla" level="disliked"/>
+        <gift npc="Willy" name="Triple Shot Espresso" level="disliked"/>
+        <gift npc="Willy" name="Tropical Curry" level="disliked"/>
+        <gift npc="Willy" name="Vegetable Medley" level="disliked"/>
+        <gift npc="Wizard" name="Book of Mysteries" level="loved"/>
+        <gift npc="Wizard" name="Purple Mushroom" level="loved"/>
+        <gift npc="Wizard" name="Solar Essence" level="loved"/>
+        <gift npc="Wizard" name="Super Cucumber" level="loved"/>
+        <gift npc="Wizard" name="Void Essence" level="loved"/>
+        <gift npc="Wizard" name="Iridium Bar" level="liked"/>
+        <gift npc="Wizard" name="Quartz" level="liked"/>
+        </gifts_list>
 
     <universals>
         <universal name="Golden Pumpkin" level="loved"/>
