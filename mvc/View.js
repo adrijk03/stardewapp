@@ -18,7 +18,7 @@ class View {
 
     const createColgroup = () => {
       const colgroup = document.createElement("colgroup");
-      ["col-npc", "col-loved", "col-liked"].forEach((cls) => {
+      ["col-id", "col-loved", "col-liked"].forEach((cls) => {
         const col = document.createElement("col");
         col.classList.add(cls);
         colgroup.appendChild(col);
@@ -117,7 +117,7 @@ class View {
 
     const createColgroup = () => {
       const colgroup = document.createElement("colgroup");
-      ["col-npc", "col-loved", "col-liked"].forEach((cls) => {
+      ["col-id", "col-loved", "col-liked"].forEach((cls) => {
         const col = document.createElement("col");
         col.classList.add(cls);
         colgroup.appendChild(col);
@@ -166,39 +166,58 @@ class View {
       tdItem.appendChild(divItemId);
       tr.appendChild(tdItem);
 
-      //   const tdLoved = document.createElement("td");
-      //   const tdLiked = document.createElement("td");
-      //   const giftDivLoved = document.createElement("div");
-      //   const giftDivLiked = document.createElement("div");
-      //   tdLoved.classList.add("td-loved");
-      //   tdLiked.classList.add("td-liked");
-      //   giftDivLoved.classList.add("gift-td");
-      //   giftDivLiked.classList.add("gift-td");
-      //   tdLoved.appendChild(giftDivLoved);
-      //   tdLiked.appendChild(giftDivLiked);
-      //   tr.appendChild(tdLoved);
-      //   tr.appendChild(tdLiked);
+      const tdLoved = document.createElement("td");
+      const tdLiked = document.createElement("td");
+      const giftDivLoved = document.createElement("div");
+      const giftDivLiked = document.createElement("div");
+      tdLoved.classList.add("td-loved");
+      tdLiked.classList.add("td-liked");
+      giftDivLoved.classList.add("gift-td");
+      giftDivLiked.classList.add("gift-td");
+      tdLoved.appendChild(giftDivLoved);
+      tdLiked.appendChild(giftDivLiked);
+      tr.appendChild(tdLoved);
+      tr.appendChild(tdLiked);
 
-      //   npc.gifts.forEach((gift) => {
-      //     const divItem = document.createElement("div");
-      //     divItem.classList.add("npc-item");
+      if (item.liked.length != 0) {
+        item.liked.forEach((npc) => {
+          const divNpc = document.createElement("div");
+          divNpc.classList.add("npc-item-liked");
+          const imgNpc = document.createElement("img");
+          imgNpc.src = `img/npcs/${npc}.png`;
+          const spanNpc = document.createElement("span");
+          spanNpc.textContent = npc;
+          spanNpc.title = npc;
+          divNpc.appendChild(imgNpc);
+          divNpc.appendChild(spanNpc);
+          giftDivLiked.appendChild(divNpc);
+        });
+      } else {
+        table.classList.add("empty-liked");
+      }
+      if (item.loved.length != 0) {
+        item.loved.forEach((npc) => {
+          const divNpc = document.createElement("div");
+          divNpc.classList.add("npc-item-loved");
+          const imgNpc = document.createElement("img");
+          imgNpc.src = `img/npcs/${npc}.png`;
+          const spanNpc = document.createElement("span");
+          spanNpc.textContent = npc;
+          spanNpc.title = npc;
+          divNpc.appendChild(imgNpc);
+          divNpc.appendChild(spanNpc);
+          giftDivLoved.appendChild(divNpc);
+        });
+      } else {
+        table.classList.add("empty-loved");
+      }
+    });
+  }
 
-      //     const imgItem = document.createElement("img");
-      //     imgItem.src = `img/items/${gift.img}`;
-
-      //     const spanItem = document.createElement("span");
-      //     spanItem.textContent = gift.name;
-      //     spanItem.title = gift.name;
-
-      //     divItem.appendChild(imgItem);
-      //     divItem.appendChild(spanItem);
-
-      //     if (gift.level == "loved") {
-      //       giftDivLoved.appendChild(divItem);
-      //     } else if (gift.level == "liked") {
-      //       giftDivLiked.appendChild(divItem);
-      //     }
-      //   });
+  displayItemTables(display) {
+    let itemtables = document.querySelectorAll(".item-table");
+    [...itemtables].forEach((table) => {
+      table.style.display = display ? "" : "none";
     });
   }
 
@@ -226,6 +245,14 @@ class View {
     let colLoved = document.querySelectorAll(".col-loved");
     [...colLoved].forEach((col) => {
       col.style.width = allChecked ? "50%" : "100%";
+    });
+  }
+
+  displayEmptyTable(type) {
+    const className = `.empty-${type}`;
+    const tables = document.querySelectorAll(className);
+    tables.forEach((table) => {
+      table.style.display = "none";
     });
   }
 }

@@ -137,4 +137,17 @@ class Model {
       .filter((n) => n.gifts.find((g) => g.name == item && g.level == "loved"))
       .map((n) => n.name);
   }
+
+  filterItems() {
+    const text = document
+      .getElementById("search-input")
+      .value.trim()
+      .toLowerCase();
+    this.filteredItems = text
+      ? this.definedItems.filter((i) =>
+          String(i.name).toLowerCase().startsWith(text),
+        )
+      : [...this.definedItems];
+    return this.filteredItems;
+  }
 }

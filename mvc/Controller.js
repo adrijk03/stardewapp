@@ -34,6 +34,7 @@ class Controller {
       document.querySelectorAll(".item-table").forEach((table) => {
         document.querySelector("#item-info").removeChild(table);
       });
+      searchInput.value = "";
       this.view.printNpcs(this.model.definedNpcs);
       this.view.displayColumn(lovedCheckbox.checked, "loved");
       this.view.displayColumn(likedCheckbox.checked, "liked");
@@ -48,12 +49,17 @@ class Controller {
       document.querySelectorAll(".npc-table").forEach((table) => {
         document.querySelector("#npc-info").removeChild(table);
       });
-      this.view.printItems(this.model.definedItems); // Incomplete function
+      searchInput.value = "";
+      this.view.printItems(this.model.definedItems);
       this.view.displayColumn(lovedCheckbox.checked, "loved");
       this.view.displayColumn(likedCheckbox.checked, "liked");
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
       if (!lovedCheckbox.checked && !likedCheckbox.checked) {
-        this.view.displayItemTables(false); // Inexistent function
+        this.view.displayItemTables(false);
+      } else if (!lovedCheckbox.checked) {
+        this.view.displayEmptyTable("liked");
+      } else if (!likedCheckbox.checked) {
+        this.view.displayEmptyTable("loved");
       }
       this.view.changeSearchBox(1);
     });
@@ -72,34 +78,57 @@ class Controller {
           this.view.displayColumn(false, "loved");
         }
         this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
+      } else if ((searchInput.name = "items")) {
+        let filteredItems = this.model.filterItems();
+        this.view.printItems(filteredItems);
+        if (!likedCheckbox.checked && !lovedCheckbox.checked) {
+          this.view.displayItemTables(false);
+        }
+        if (!likedCheckbox.checked) {
+          this.view.displayColumn(false, "liked");
+          this.view.displayEmptyTable("loved");
+        }
+        if (!lovedCheckbox.checked) {
+          this.view.displayColumn(false, "loved");
+          this.view.displayEmptyTable("liked");
+        }
+        this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
       }
     });
 
     lovedCheckbox.addEventListener("change", () => {
       if (!likedCheckbox.checked) {
+        this.view.displayItemTables(false);
         this.view.displayNpcTables(false);
       } else if (likedCheckbox.checked) {
         this.view.displayNpcTables(true);
+        this.view.displayItemTables(true);
       }
       if (!lovedCheckbox.checked) {
         this.view.displayColumn(false, "loved");
+        this.view.displayEmptyTable("liked");
       } else if (lovedCheckbox.checked) {
         this.view.displayColumn(true, "loved");
         this.view.displayNpcTables(true);
+        this.view.displayItemTables(true);
       }
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
     });
 
     likedCheckbox.addEventListener("change", () => {
       if (!lovedCheckbox.checked) {
+        this.view.displayItemTables(false);
         this.view.displayNpcTables(false);
       } else if (lovedCheckbox.checked) {
+        this.view.displayItemTables(true);
         this.view.displayNpcTables(true);
       }
       if (!likedCheckbox.checked) {
         this.view.displayColumn(false, "liked");
+        this.view.displayEmptyTable("loved");
       } else if (likedCheckbox.checked) {
         this.view.displayColumn(true, "liked");
+        this.view.displayItemTables(true);
         this.view.displayNpcTables(true);
       }
       this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
