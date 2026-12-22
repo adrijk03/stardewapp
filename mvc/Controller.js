@@ -37,7 +37,7 @@ class Controller {
       if (searchInput.name == "villagers") {
         let filteredNpcs = this.model.filterNpcs();
         this.view.printNpcs(filteredNpcs);
-        if (!likedCheckbox.checked || !lovedCheckbox.checked) {
+        if (!likedCheckbox.checked && !lovedCheckbox.checked) {
           this.view.displayNpcTables(false);
         }
         if (!likedCheckbox.checked) {
@@ -46,8 +46,8 @@ class Controller {
         if (!lovedCheckbox.checked) {
           this.view.displayColumn(false, "loved");
         }
+        this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
       }
-      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
     });
 
     lovedCheckbox.addEventListener("change", () => {
