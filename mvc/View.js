@@ -57,11 +57,11 @@ class View {
       const divNpcId = document.createElement("div");
       divNpcId.classList.add("npc-id");
       const img = document.createElement("img");
-      img.src = `img/npcs/${npc.npcName}.png`;
+      img.src = `img/npcs/${npc.name}.png`;
       img.classList.add("npc-img");
       const spanName = document.createElement("span");
       spanName.classList.add("npc-name");
-      spanName.textContent = npc.npcName;
+      spanName.textContent = npc.name;
       divNpcId.appendChild(img);
       divNpcId.appendChild(spanName);
       tdNpc.appendChild(divNpcId);

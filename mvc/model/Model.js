@@ -118,7 +118,7 @@ class Model {
       .toLowerCase();
     this.filteredNpcs = text
       ? this.definedNpcs.filter((n) =>
-          String(n.npcName).toLowerCase().startsWith(text),
+          String(n.name).toLowerCase().startsWith(text),
         )
       : [...this.definedNpcs];
     return this.filteredNpcs;

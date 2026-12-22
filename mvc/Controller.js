@@ -16,11 +16,13 @@ class Controller {
     const lovedCheckbox = document.getElementById("loved-checkbox");
     const likedCheckbox = document.getElementById("liked-checkbox");
 
-    // esta es la lista que se va a filtrar
+    // NPC array definition
     this.model.definedNpcs = this.model.npcs.map((npc) => ({
-      npcName: npc.name,
+      name: npc.name,
       gifts: this.model.npcGifts(npc.name),
     }));
+
+    // ITEM array definition
 
     document.querySelector(".btt-villagers").addEventListener("click", () => {
       this.view.printNpcs(this.model.definedNpcs);
