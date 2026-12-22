@@ -13,8 +13,6 @@ class Controller {
     ]);
 
     const searchInput = document.getElementById("search-input");
-    const lovedCheckbox = document.getElementById("loved-checkbox");
-    const likedCheckbox = document.getElementById("liked-checkbox");
 
     // NPC array definition
     this.model.definedNpcs = this.model.npcs.map((npc) => ({
@@ -35,6 +33,7 @@ class Controller {
         document.querySelector("#item-info").removeChild(table);
       });
       searchInput.value = "";
+      this.view.changeSearchBox(0);
       this.view.printNpcs(this.model.definedNpcs);
       this.view.displayColumn(lovedCheckbox.checked, "loved");
       this.view.displayColumn(likedCheckbox.checked, "liked");
@@ -42,7 +41,6 @@ class Controller {
       if (!lovedCheckbox.checked && !likedCheckbox.checked) {
         this.view.displayTables(false, "npc");
       }
-      this.view.changeSearchBox(0);
     });
 
     document.querySelector(".btt-items").addEventListener("click", () => {
@@ -50,6 +48,7 @@ class Controller {
         document.querySelector("#npc-info").removeChild(table);
       });
       searchInput.value = "";
+      this.view.changeSearchBox(1);
       this.view.printItems(this.model.definedItems);
       this.view.displayColumn(lovedCheckbox.checked, "loved");
       this.view.displayColumn(likedCheckbox.checked, "liked");
@@ -61,7 +60,6 @@ class Controller {
       } else if (!likedCheckbox.checked) {
         this.view.displayEmptyTable("loved");
       }
-      this.view.changeSearchBox(1);
     });
 
     searchInput.addEventListener("input", () => {
@@ -96,43 +94,43 @@ class Controller {
       }
     });
 
-    lovedCheckbox.addEventListener("change", () => {
-      if (!likedCheckbox.checked) {
-        this.view.displayTables(false, "item");
-        this.view.displayTables(false, "npc");
-      } else if (likedCheckbox.checked) {
-        this.view.displayTables(true, "npc");
-        this.view.displayTables(true, "item");
-      }
-      if (!lovedCheckbox.checked) {
-        this.view.displayColumn(false, "loved");
-        this.view.displayEmptyTable("liked");
-      } else if (lovedCheckbox.checked) {
-        this.view.displayColumn(true, "loved");
-        this.view.displayTables(true, "npc");
-        this.view.displayTables(true, "item");
-      }
-      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-    });
+    // lovedCheckbox.addEventListener("change", () => {
+    //   if (!likedCheckbox.checked) {
+    //     this.view.displayTables(false, "item");
+    //     this.view.displayTables(false, "npc");
+    //   } else if (likedCheckbox.checked) {
+    //     this.view.displayTables(true, "npc");
+    //     this.view.displayTables(true, "item");
+    //   }
+    //   if (!lovedCheckbox.checked) {
+    //     this.view.displayColumn(false, "loved");
+    //     this.view.displayEmptyTable("liked");
+    //   } else if (lovedCheckbox.checked) {
+    //     this.view.displayColumn(true, "loved");
+    //     this.view.displayTables(true, "npc");
+    //     this.view.displayTables(true, "item");
+    //   }
+    //   this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
+    // });
 
-    likedCheckbox.addEventListener("change", () => {
-      if (!lovedCheckbox.checked) {
-        this.view.displayTables(false, "item");
-        this.view.displayTables(false, "npc");
-      } else if (lovedCheckbox.checked) {
-        this.view.displayTables(true, "item");
-        this.view.displayTables(true, "npc");
-      }
-      if (!likedCheckbox.checked) {
-        this.view.displayColumn(false, "liked");
-        this.view.displayEmptyTable("loved");
-      } else if (likedCheckbox.checked) {
-        this.view.displayColumn(true, "liked");
-        this.view.displayTables(true, "item");
-        this.view.displayTables(true, "npc");
-      }
-      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-    });
+    // likedCheckbox.addEventListener("change", () => {
+    //   if (!lovedCheckbox.checked) {
+    //     this.view.displayTables(false, "item");
+    //     this.view.displayTables(false, "npc");
+    //   } else if (lovedCheckbox.checked) {
+    //     this.view.displayTables(true, "item");
+    //     this.view.displayTables(true, "npc");
+    //   }
+    //   if (!likedCheckbox.checked) {
+    //     this.view.displayColumn(false, "liked");
+    //     this.view.displayEmptyTable("loved");
+    //   } else if (likedCheckbox.checked) {
+    //     this.view.displayColumn(true, "liked");
+    //     this.view.displayTables(true, "item");
+    //     this.view.displayTables(true, "npc");
+    //   }
+    //   this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
+    // });
   }
 }
 const model = new Model();
