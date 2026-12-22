@@ -58,7 +58,7 @@ header {
   font-size: clamp(0.6rem, 1.5vw, 1.05rem);
   align-items: center;
   justify-content: center;
-  gap: 60px;
+  gap: 30px;
   padding-top: 6px;
   padding-bottom: 12px;
   margin-bottom: 1.5vh;
@@ -71,9 +71,9 @@ header img {
 
 .app-title {
   display: flex;
+  align-self: flex-end;
   align-items: center;
   gap: 9px;
-  margin-top: 9px;
   background-color: var(--light-brown);
   padding: 3px 6px;
   border-radius: 2.4px;
@@ -90,6 +90,10 @@ header img {
   margin: 0;
   color: var(--medium-brown);
   text-shadow: 0.6px 0.6px 0.6px var(--dark-brown);
+}
+
+.junimo {
+  align-self: flex-end;
 }
 
 /* Search menu */

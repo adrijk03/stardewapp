@@ -34,10 +34,12 @@ class Model {
     }
 
     const npcsXML = Array.from(xmlDoc.getElementsByTagName("npc"));
-    const npc = npcsXML.map((u) => ({
-      name: u.getAttribute("name"),
-      img: u.getAttribute("img"),
-    }));
+    const npc = npcsXML
+      .map((u) => ({
+        name: u.getAttribute("name"),
+        img: u.getAttribute("img"),
+      }))
+      .sort((a, b) => a.name.localeCompare(b.name));
 
     this.npcs = npc;
     return this.npcs;
@@ -99,8 +101,14 @@ class Model {
     const gifts = this.gifts.filter((g) => g.npc === npc);
     const names = new Set(gifts.map((g) => g.name));
     const universals = this.universals.filter((u) => !names.has(u.name));
-
-    return [...gifts, ...universals];
+    return [...gifts, ...universals]
+      .map((gift) => ({
+        npc,
+        name: gift.name,
+        level: gift.level,
+        img: this.items.find((i) => i.name === gift.name).img,
+      }))
+      .sort((a, b) => a.name.localeCompare(b.name));
   }
 
   filterNpcs() {

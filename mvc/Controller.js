@@ -24,13 +24,29 @@ class Controller {
 
     document.querySelector(".btt-villagers").addEventListener("click", () => {
       this.view.printNpcs(this.model.definedNpcs);
-      lovedCheckbox.checked = true;
-      likedCheckbox.checked = true;
+      this.view.displayColumn(lovedCheckbox.checked, "loved");
+      this.view.displayColumn(likedCheckbox.checked, "liked");
+      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
+      if (!lovedCheckbox.checked && !likedCheckbox.checked) {
+        this.view.displayNpcTables(false);
+      }
       this.view.changeSearchBox(0);
     });
 
     document.querySelector(".btt-items").addEventListener("click", () => {
+      document.querySelectorAll(".npc-table").forEach((table) => {
+        document.querySelector("#npc-info").removeChild(table);
+      });
       this.view.changeSearchBox(1);
+      // Pruebas
+      const article = document.querySelector("#item-info");
+      const ul = document.createElement("ul");
+      article.appendChild(ul);
+      this.model.items.forEach((item) => {
+        const li = document.createElement("li");
+        ul.appendChild(li);
+        li.textContent = `Name: ${item.name} | Img: ${item.img}`;
+      });
     });
 
     searchInput.addEventListener("input", () => {

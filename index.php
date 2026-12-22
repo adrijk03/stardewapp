@@ -33,9 +33,9 @@
         </div>
     </menu>
     <section class="main-info">
+        <article id="item-info">
+        </article>
         <article id="npc-info" class="hidden">
-            <table class="npc-table">
-            </table>
         </article>
     </section>
 </body>

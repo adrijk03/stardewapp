@@ -85,7 +85,7 @@ class View {
         divItem.classList.add("npc-item");
 
         const imgItem = document.createElement("img");
-        imgItem.src = "img/items/Wine.png";
+        imgItem.src = `img/items/${gift.img}`;
 
         const spanItem = document.createElement("span");
         spanItem.textContent = gift.name;
