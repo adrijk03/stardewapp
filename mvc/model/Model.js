@@ -1,5 +1,6 @@
 class Model {
   constructor() {
+    this.columnDisplay = "both";
     this.npcs = [];
     this.items = [];
     this.gifts = [];
@@ -53,10 +54,12 @@ class Model {
     }
 
     const itemsXML = Array.from(xmlDoc.getElementsByTagName("item"));
-    const item = itemsXML.map((u) => ({
-      name: u.getAttribute("name"),
-      img: u.getAttribute("img"),
-    }));
+    const item = itemsXML
+      .map((u) => ({
+        name: u.getAttribute("name"),
+        img: u.getAttribute("img"),
+      }))
+      .sort((a, b) => a.name.localeCompare(b.name));
 
     this.items = item;
     return this.items;
@@ -111,16 +114,32 @@ class Model {
       .sort((a, b) => a.name.localeCompare(b.name));
   }
 
-  filterNpcs() {
+  itemReactions(item, level) {
+    return this.definedNpcs
+      .filter((n) =>
+        n.gifts.find(
+          (g) =>
+            g.name == item && g.level == (level == "loved" ? "loved" : "liked"),
+        ),
+      )
+      .map((n) => n.name);
+  }
+
+  filterSearchBox(type) {
     const text = document
       .getElementById("search-input")
       .value.trim()
       .toLowerCase();
-    this.filteredNpcs = text
-      ? this.definedNpcs.filter((n) =>
-          String(n.name).toLowerCase().startsWith(text),
-        )
-      : [...this.definedNpcs];
-    return this.filteredNpcs;
+    const defined = type == "npc" ? this.definedNpcs : this.definedItems;
+    const filtered = text
+      ? defined.filter((n) => String(n.name).toLowerCase().startsWith(text))
+      : [...defined];
+    if (type == "npc") {
+      this.filteredNpcs = filtered;
+      return this.filteredNpcs;
+    } else if (type == "item") {
+      this.filteredItems = filtered;
+      return this.filteredItems;
+    }
   }
 }

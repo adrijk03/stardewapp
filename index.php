@@ -16,14 +16,13 @@
     include "includes/header.html";
     ?>
     <menu>
-        <button type="button" class="btt-items"><img src="img/Wine.png"></button>
-        <button type="button" class="btt-villagers"><img src="img/Abigail_Icon.png"></button>
-        <div class="check-box">
-            <span>Toggle items:</span>
-            <input class="check" type="checkbox" name="loved" id="loved-checkbox" checked>
-            <label for="loved">Loved</label>
-            <input class="check" type="checkbox" name="liked" id="liked-checkbox" checked>
-            <label for="liked">Liked</label>
+        <button type="button" class="btt-info" value="item"><img src="img/Wine.png"></button>
+        <button type="button" class="btt-info" value="npc"><img src="img/Abigail_Icon.png"></button>
+        <div class="view-box">
+            <span>View:</span>
+            <button type="button" class="btt-view" value="liked">Liked</button>
+            <button type="button" class="btt-view" value="loved">Loved</button>
+            <button type="button" class="btt-view selected-btt" value="both">Both</button>
         </div>
         <div class="search-box">
             <img src="img/Magnifying_Glass.png">
@@ -33,11 +32,14 @@
         </div>
     </menu>
     <section class="main-info">
-        <article id="item-info">
+        <article id="item-info" class="hidden">
         </article>
         <article id="npc-info" class="hidden">
         </article>
     </section>
+    <?php
+    include "includes/footer.html";
+    ?>
 </body>
 
 </html>
