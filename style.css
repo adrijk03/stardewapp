@@ -1,10 +1,11 @@
 :root {
   --light-brown: #ffcd7e;
+  --lighter-brown: #ffe5ba;
   --medium-brown: #bd6637;
   --dark-brown: #41210d;
   --turqoise: #13b39b;
   --light-blue: #1adfc1;
-  --lighter-blue: #7bffeb;
+  --lighter-blue: #81ffec;
   --green: #09695b;
   --medium-green: #06493f;
   --green-65: rgb(9, 105, 91, 65%);
@@ -27,7 +28,7 @@ footer {
   display: flex;
   flex-direction: row;
   align-items: center;
-  background-color: --var(--green-65);
+  background-color: var(--green-65);
   color: white;
   position: fixed;
   bottom: 0;
@@ -117,10 +118,10 @@ menu {
   overflow: hidden;
 }
 
-.btt-items,
-.btt-villagers {
-  background-color: var(--green);
-  border: 1.2px solid var(--medium-green);
+.btt-info,
+.btt-view {
+  background-color: var(--light-blue);
+  border: 1.2px solid var(--turqoise);
 }
 
 .btt-items:hover,
@@ -128,6 +129,25 @@ menu {
   cursor: pointer;
   border: 1.2px solid var(--light-blue);
   background-color: var(--turqoise);
+}
+
+.btt-view {
+  font-size: clamp(0.9rem, 2.25vh, 1.2rem);
+  height: 1.75em;
+  width: 5em;
+}
+
+.btt-view:hover,
+.btt-info:hover {
+  background-color: var(--lighter-blue);
+}
+
+.selected-btt {
+  background-color: white;
+}
+
+.selected-btt:hover {
+  background-color: white;
 }
 
 menu img {
@@ -160,18 +180,6 @@ menu img {
   font-size: clamp(0.9rem, 2.25vh, 1.2rem);
 }
 
-.btt-view {
-  font-size: clamp(0.9rem, 2.25vh, 1.2rem);
-  height: 1.75em;
-  width: 5em;
-  background-color: var(--light-blue);
-  border: 1.2px solid var(--turqoise);
-}
-
-.btt-view:hover {
-  background-color: var(--lighter-blue);
-}
-
 /* Main section */
 .main-info {
   display: flex;
@@ -194,7 +202,6 @@ menu img {
   border-radius: 3px;
   table-layout: fixed;
   width: 100%;
-  border-spacing: 11px 7.5px;
 }
 
 .npc-header,
@@ -207,11 +214,12 @@ menu img {
 }
 
 .col-loved {
-  width: 50%;
+  width: 30%;
+  background-color: var(--lighter-brown);
 }
 
 .col-liked {
-  width: 50%;
+  width: 70%;
 }
 
 .npc-table th,
@@ -223,6 +231,7 @@ menu img {
 .npc-table td,
 .item-table td {
   vertical-align: top;
+  padding: 7.5px 11px;
 }
 
 .npc-table th,
@@ -267,12 +276,18 @@ menu img {
   text-align: center;
 }
 
-.gift-td {
+.gift-td,
+.gift-td-loved,
+.gift-td-liked {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
   gap: 3.75px;
   width: 100%;
   box-sizing: border-box;
+}
+
+.gift-td-loved {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 }
 
 .npc-item,
@@ -310,6 +325,10 @@ menu img {
   width: 24px;
 }
 
+.bigger-loved img {
+  height: 48px;
+  width: 48px;
+}
 .npc-item-liked img,
 .npc-item-loved img {
   flex: 0 0 auto;

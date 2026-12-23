@@ -13,7 +13,8 @@ class Controller {
     ]);
 
     const searchInput = document.getElementById("search-input");
-
+    const viewButtons = document.querySelectorAll(".btt-view");
+    const infoButtons = document.querySelectorAll(".btt-info");
     // NPC array definition
     this.model.definedNpcs = this.model.npcs.map((npc) => ({
       name: npc.name,
@@ -28,109 +29,58 @@ class Controller {
       liked: this.model.itemReactions(item.name, "liked"),
     }));
 
-    document.querySelector(".btt-villagers").addEventListener("click", () => {
-      document.querySelectorAll(".item-table").forEach((table) => {
-        document.querySelector("#item-info").removeChild(table);
+    viewButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        this.model.columnDisplay = button.value;
+        this.viewMode(this.model.columnDisplay);
+        this.view.styleSelectedButton(viewButtons, this.model.columnDisplay);
       });
-      searchInput.value = "";
-      this.view.changeSearchBox(0);
-      this.view.printNpcs(this.model.definedNpcs);
-      this.view.displayColumn(lovedCheckbox.checked, "loved");
-      this.view.displayColumn(likedCheckbox.checked, "liked");
-      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-      if (!lovedCheckbox.checked && !likedCheckbox.checked) {
-        this.view.displayTables(false, "npc");
-      }
     });
 
-    document.querySelector(".btt-items").addEventListener("click", () => {
-      document.querySelectorAll(".npc-table").forEach((table) => {
-        document.querySelector("#npc-info").removeChild(table);
+    infoButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        this.infoDisplay(button.value);
+        this.view.styleSelectedButton(infoButtons, button.value);
       });
-      searchInput.value = "";
-      this.view.changeSearchBox(1);
-      this.view.printItems(this.model.definedItems);
-      this.view.displayColumn(lovedCheckbox.checked, "loved");
-      this.view.displayColumn(likedCheckbox.checked, "liked");
-      this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-      if (!lovedCheckbox.checked && !likedCheckbox.checked) {
-        this.view.displayTables(false, "item");
-      } else if (!lovedCheckbox.checked) {
-        this.view.displayEmptyTable("liked");
-      } else if (!likedCheckbox.checked) {
-        this.view.displayEmptyTable("loved");
-      }
     });
 
     searchInput.addEventListener("input", () => {
       if (searchInput.name == "villagers") {
         let filteredNpcs = this.model.filterSearchBox("npc");
         this.view.printNpcs(filteredNpcs);
-        if (!likedCheckbox.checked && !lovedCheckbox.checked) {
-          this.view.displayTables(false, "npc");
-        }
-        if (!likedCheckbox.checked) {
-          this.view.displayColumn(false, "liked");
-        }
-        if (!lovedCheckbox.checked) {
-          this.view.displayColumn(false, "loved");
-        }
-        this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-      } else if ((searchInput.name = "items")) {
+        this.viewMode(this.model.columnDisplay);
+      } else if (searchInput.name == "items") {
         let filteredItems = this.model.filterSearchBox("item");
         this.view.printItems(filteredItems);
-        if (!likedCheckbox.checked && !lovedCheckbox.checked) {
-          this.view.displayTables(false, "item");
-        }
-        if (!likedCheckbox.checked) {
-          this.view.displayColumn(false, "liked");
-          this.view.displayEmptyTable("loved");
-        }
-        if (!lovedCheckbox.checked) {
-          this.view.displayColumn(false, "loved");
-          this.view.displayEmptyTable("liked");
-        }
-        this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
+        this.viewMode(this.model.columnDisplay);
       }
     });
+  }
 
-    // lovedCheckbox.addEventListener("change", () => {
-    //   if (!likedCheckbox.checked) {
-    //     this.view.displayTables(false, "item");
-    //     this.view.displayTables(false, "npc");
-    //   } else if (likedCheckbox.checked) {
-    //     this.view.displayTables(true, "npc");
-    //     this.view.displayTables(true, "item");
-    //   }
-    //   if (!lovedCheckbox.checked) {
-    //     this.view.displayColumn(false, "loved");
-    //     this.view.displayEmptyTable("liked");
-    //   } else if (lovedCheckbox.checked) {
-    //     this.view.displayColumn(true, "loved");
-    //     this.view.displayTables(true, "npc");
-    //     this.view.displayTables(true, "item");
-    //   }
-    //   this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-    // });
+  viewMode(mode) {
+    this.view.displayColumn(true, "liked");
+    this.view.displayColumn(true, "loved");
+    this.view.hideColumn(false);
+    if (mode != "both") {
+      this.view.displayColumn(false, mode == "liked" ? "loved" : "liked");
+      this.view.displayEmptyTable(mode == "liked" ? "liked" : "loved");
+      this.view.hideColumn(true);
+    }
+  }
 
-    // likedCheckbox.addEventListener("change", () => {
-    //   if (!lovedCheckbox.checked) {
-    //     this.view.displayTables(false, "item");
-    //     this.view.displayTables(false, "npc");
-    //   } else if (lovedCheckbox.checked) {
-    //     this.view.displayTables(true, "item");
-    //     this.view.displayTables(true, "npc");
-    //   }
-    //   if (!likedCheckbox.checked) {
-    //     this.view.displayColumn(false, "liked");
-    //     this.view.displayEmptyTable("loved");
-    //   } else if (likedCheckbox.checked) {
-    //     this.view.displayColumn(true, "liked");
-    //     this.view.displayTables(true, "item");
-    //     this.view.displayTables(true, "npc");
-    //   }
-    //   this.view.changeColWidth(lovedCheckbox.checked, likedCheckbox.checked);
-    // });
+  infoDisplay(type) {
+    const otherType = type == "npc" ? "item" : "npc";
+    const otherArticle = `${otherType}-info`;
+    document.getElementById(otherArticle).innerHTML = "";
+    document.getElementById(otherArticle).classList.add("hidden");
+    document.getElementById("search-input").value = "";
+    this.view.changeSearchBox(type);
+    if (type == "npc") {
+      this.view.printNpcs(this.model.definedNpcs);
+    } else if (type == "item") {
+      this.view.printItems(this.model.definedItems);
+    }
+    this.viewMode(this.model.columnDisplay);
   }
 }
 const model = new Model();

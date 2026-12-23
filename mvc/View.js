@@ -1,11 +1,11 @@
 class View {
-  changeSearchBox(option) {
+  changeSearchBox(type) {
     // Crear funcion
     const input = document.querySelector("#search-input");
-    if (option == 0) {
+    if (type == "npc") {
       input.name = "villagers";
       input.placeholder = "Insert villager name";
-    } else if (option == 1) {
+    } else if (type == "item") {
       input.name = "items";
       input.placeholder = "Insert item name";
     }
@@ -73,8 +73,8 @@ class View {
       const giftDivLiked = document.createElement("div");
       tdLoved.classList.add("td-loved");
       tdLiked.classList.add("td-liked");
-      giftDivLoved.classList.add("gift-td");
-      giftDivLiked.classList.add("gift-td");
+      giftDivLoved.classList.add("gift-td-loved");
+      giftDivLiked.classList.add("gift-td-liked");
       tdLoved.appendChild(giftDivLoved);
       tdLiked.appendChild(giftDivLiked);
       tr.appendChild(tdLoved);
@@ -96,6 +96,7 @@ class View {
 
         if (gift.level == "loved") {
           giftDivLoved.appendChild(divItem);
+          divItem.classList.add("bigger-loved");
         } else if (gift.level == "liked") {
           giftDivLiked.appendChild(divItem);
         }
@@ -207,14 +208,6 @@ class View {
     });
   }
 
-  displayTables(display, type) {
-    const className = `.${type}-table`;
-    const tables = document.querySelectorAll(className);
-    [...tables].forEach((table) => {
-      table.style.display = display ? "" : "none";
-    });
-  }
-
   displayColumn(display, type) {
     let tdLoved = document.querySelectorAll(".td-loved");
     let thLoved = document.querySelectorAll(".th-loved");
@@ -230,15 +223,14 @@ class View {
     });
   }
 
-  changeColWidth(checkLoved, checkLiked) {
-    const allChecked = checkLoved && checkLiked;
+  hideColumn(hide) {
     let colLiked = document.querySelectorAll(".col-liked");
     [...colLiked].forEach((col) => {
-      col.style.width = allChecked ? "50%" : "0%";
+      col.style.width = !hide ? "70%" : "0%";
     });
     let colLoved = document.querySelectorAll(".col-loved");
     [...colLoved].forEach((col) => {
-      col.style.width = allChecked ? "50%" : "100%";
+      col.style.width = !hide ? "30%" : "100%";
     });
   }
 
@@ -247,6 +239,15 @@ class View {
     const tables = document.querySelectorAll(className);
     tables.forEach((table) => {
       table.style.display = "none";
+    });
+  }
+
+  styleSelectedButton(buttons, affected) {
+    buttons.forEach((button) => {
+      button.classList.remove("selected-btt");
+      if (button.value == affected) {
+        button.classList.add("selected-btt");
+      }
     });
   }
 }

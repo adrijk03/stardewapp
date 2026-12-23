@@ -1,5 +1,6 @@
 class Model {
   constructor() {
+    this.columnDisplay = "both";
     this.npcs = [];
     this.items = [];
     this.gifts = [];
