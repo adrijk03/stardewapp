@@ -16,7 +16,7 @@
     include "includes/header.html";
     ?>
     <menu>
-        <button type="button" class="btt-info" value="item"><img src="img/Wine.png"></button>
+        <button type="button" class="btt-info" value="item"><img src="img\items\Ancient_Fruit.png"></button>
         <button type="button" class="btt-info" value="npc"><img src="img/Abigail_Icon.png"></button>
         <div class="view-box">
             <span>View:</span>
