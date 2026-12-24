@@ -875,7 +875,7 @@
         <gift npc="Evelyn" name="Trout Soup" level="hated"/>
         <gift npc="George" name="Fried Mushroom" level="loved"/>
         <gift npc="George" name="Leek" level="loved"/>
-        <gift npc="George" name="Daffodil" level="loved"/>
+        <gift npc="George" name="Daffodil" level="liked"/>
         <gift npc="George" name="Sweet Pea" level="disliked"/>
         <gift npc="George" name="Crocus" level="disliked"/>
         <gift npc="George" name="Tulip" level="disliked"/>
