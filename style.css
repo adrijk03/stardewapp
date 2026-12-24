@@ -21,6 +21,7 @@ body {
   margin: 0;
   font-family: "Open Sans", sans-serif;
   font-size: 75%;
+  overflow-y: scroll;
 }
 
 /* Footer */
@@ -32,14 +33,13 @@ footer {
   color: white;
   position: fixed;
   bottom: 0;
-  padding: 0px 6px;
+  padding: 0px 8px;
   width: calc(100% - 12px);
-  gap: 6px;
+  gap: 8px;
 }
 
-footer img {
-  height: 18px;
-  width: auto;
+.footer-info a img {
+  height: 100%;
   margin: 4.5px;
 }
 
@@ -48,15 +48,24 @@ footer img {
   align-items: center;
   margin-left: auto;
   gap: 3px;
+  padding: 8px 8px;
 }
 
 .footer-info a {
   text-decoration: none;
   color: white;
+  display: flex;
+  align-items: center;
+  height: 18px;
 }
 
-.footer-info :hover {
-  height: 60px;
+.footer-info a {
+  transition: transform 0.1s;
+  transform-origin: right center;
+}
+
+.footer-info a:hover {
+  transform: scale(1.3);
 }
 
 /* Header */
@@ -84,9 +93,10 @@ header img {
   gap: 9px;
   background-color: var(--light-brown);
   padding: 3px 6px;
-  border-radius: 2.4px;
+  border-radius: 8px;
   border: var(--medium-brown) 3px solid;
   box-shadow: 1.2px 1.2px 1.2px var(--dark-brown);
+  margin-bottom: 5px;
 }
 
 .app-title img {
@@ -122,13 +132,13 @@ menu {
 .btt-view {
   background-color: var(--light-blue);
   border: 1.2px solid var(--turqoise);
+  border-radius: 10px;
+  transition: transform 0.2s;
+  transform-origin: center;
 }
 
-.btt-items:hover,
-.btt-villagers:hover {
-  cursor: pointer;
-  border: 1.2px solid var(--light-blue);
-  background-color: var(--turqoise);
+.btt-info {
+  margin: 4px 0px;
 }
 
 .btt-view {
@@ -140,10 +150,12 @@ menu {
 .btt-view:hover,
 .btt-info:hover {
   background-color: var(--lighter-blue);
+  transform: scale(1.15);
 }
 
 .selected-btt {
   background-color: white;
+  border-color: var(--lighter-blue);
 }
 
 .selected-btt:hover {
@@ -165,19 +177,25 @@ menu img {
 }
 
 .search-box input {
-  width: 22.5vw;
+  width: 25vw;
   font: inherit;
   height: auto;
-  font-size: clamp(0.9rem, 2.25vh, 1.2rem);
+  font-size: clamp(0.9rem, 2.5vh, 1.2rem);
+  border-radius: 5px;
+  background-color: var(--lighter-blue);
+}
+
+.search-box input::placeholder {
+  color: var(--turqoise);
 }
 
 .view-box {
-  color: white;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   margin-right: 40px;
   font-size: clamp(0.9rem, 2.25vh, 1.2rem);
+  color: var(--lighter-blue);
 }
 
 /* Main section */
@@ -199,7 +217,7 @@ menu img {
 .item-table {
   background-color: var(--light-brown);
   border: var(--medium-brown) 3px solid;
-  border-radius: 3px;
+  border-radius: 6px;
   table-layout: fixed;
   width: 100%;
 }
