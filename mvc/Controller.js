@@ -5,12 +5,7 @@ class Controller {
   }
 
   async start() {
-    await Promise.all([
-      this.model.loadNpcs(),
-      this.model.loadItems(),
-      this.model.loadGifts(),
-      this.model.loadUniversals(),
-    ]);
+    await this.model.loadData();
 
     const searchInput = document.getElementById("search-input");
     const viewButtons = document.querySelectorAll(".btt-view");
@@ -18,7 +13,7 @@ class Controller {
     // NPC array definition
     this.model.definedNpcs = this.model.npcs.map((npc) => ({
       name: npc.name,
-      gifts: this.model.npcGifts(npc.name),
+      gifts: this.model.npcGifts(npc.id),
     }));
 
     // ITEM array definition
