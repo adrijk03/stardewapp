@@ -140,7 +140,8 @@ class View {
     definedItems.forEach((item) => {
       const table = document.createElement("table");
       table.classList.add("item-table");
-      table.appendChild(createColgroup());
+      const colgroup = createColgroup();
+      table.appendChild(colgroup);
       article.appendChild(table);
 
       const tr = document.createElement("tr");
@@ -188,6 +189,9 @@ class View {
         });
       } else {
         table.classList.add("empty-liked");
+        // const emptyText = document.createElement("span");
+        // giftDivLiked.appendChild(emptyText);
+        // emptyText.textContent = "None";
       }
       if (item.loved.length != 0) {
         item.loved.forEach((npc) => {
@@ -204,6 +208,9 @@ class View {
         });
       } else {
         table.classList.add("empty-loved");
+        // const emptyText = document.createElement("span");
+        // giftDivLoved.appendChild(emptyText);
+        // emptyText.textContent = "None";
       }
     });
   }
@@ -232,13 +239,25 @@ class View {
     [...colLoved].forEach((col) => {
       col.style.width = !hide ? "30%" : "100%";
     });
+
+    if (!hide) {
+      document.querySelectorAll(".empty-loved").forEach((table) => {
+        table.querySelector(".col-liked").style.width = "97%";
+        table.querySelector(".col-loved").style.width = "3%";
+      });
+
+      document.querySelectorAll(".empty-liked").forEach((table) => {
+        table.querySelector(".col-liked").style.width = "3%";
+        table.querySelector(".col-loved").style.width = "97%";
+      });
+    }
   }
 
-  displayEmptyTable(type) {
-    const className = `.empty-${type}`;
-    const tables = document.querySelectorAll(className);
-    tables.forEach((table) => {
-      table.style.display = "none";
+  displayEmptyTable(mode) {
+    document.querySelectorAll(".item-table").forEach((table) => {
+      table.style.display = table.classList.contains(`empty-${mode}`)
+        ? "none"
+        : "";
     });
   }
 

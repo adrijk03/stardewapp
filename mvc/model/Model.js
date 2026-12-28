@@ -6,107 +6,65 @@ class Model {
     this.gifts = [];
     this.universals = [];
     this.definedNpcs = [];
+    this.definedItems = [];
     this.filteredNpcs = [];
+    this.filteredItems = [];
   }
-  async loadGiftData() {
-    try {
-      const response = await fetch("mvc/model/giftData.xml");
-
-      if (!response.ok) {
-        throw new Error("Couldn't load XML file");
-      }
-
-      const xmlText = await response.text();
-      const parser = new DOMParser();
-      const xmlDoc = parser.parseFromString(xmlText, "application/xml");
-
-      return xmlDoc;
-    } catch (error) {
-      // ¿Qué devuelve modelo en caso de error?
-      return false;
+  async loadJSON(file) {
+    const response = await fetch(`mvc/model/data/${file}.json`);
+    if (!response.ok) {
+      throw new Error(`No se pudo cargar ${file}.json`);
     }
+    return response.json();
   }
 
-  async loadNpcs() {
-    const xmlDoc = await this.loadGiftData();
-    if (!xmlDoc) {
-      // ¿Qué devuelve en caso de error?
-      return false;
-    }
+  async loadData() {
+    const [npcs, items, gifts, universals] = await Promise.all(
+      ["npcs", "items", "gifts", "universals"].map((f) => this.loadJSON(f)),
+    );
 
-    const npcsXML = Array.from(xmlDoc.getElementsByTagName("npc"));
-    const npc = npcsXML
-      .map((u) => ({
-        name: u.getAttribute("name"),
-        img: u.getAttribute("img"),
-      }))
-      .sort((a, b) => a.name.localeCompare(b.name));
+    this.npcs = npcs.sort((a, b) => a.name.localeCompare(b.name));
+    this.items = items.sort((a, b) => a.name.localeCompare(b.name));
+    const npcNames = new Map(npcs.map((n) => [n.id, n.name]));
+    const itemNames = new Map(items.map((i) => [i.id, i.name]));
 
-    this.npcs = npc;
-    return this.npcs;
-  }
+    const levels = ["loved", "liked", "disliked", "hated", "neutral"];
+    this.gifts = gifts.flatMap((entry) =>
+      levels.flatMap((level) =>
+        (entry[level] ?? []).map((id) => ({
+          npcId: entry.npc,
+          npc: npcNames.get(entry.npc),
+          name: itemNames.get(id),
+          level,
+        })),
+      ),
+    );
 
-  async loadItems() {
-    const xmlDoc = await this.loadGiftData();
-    if (!xmlDoc) {
-      // ¿Qué devuelve en caso de error?
-      return false;
-    }
-
-    const itemsXML = Array.from(xmlDoc.getElementsByTagName("item"));
-    const item = itemsXML
-      .map((u) => ({
-        name: u.getAttribute("name"),
-        img: u.getAttribute("img"),
-      }))
-      .sort((a, b) => a.name.localeCompare(b.name));
-
-    this.items = item;
-    return this.items;
-  }
-
-  async loadGifts() {
-    const xmlDoc = await this.loadGiftData();
-    if (!xmlDoc) {
-      // ¿Qué devuelve en caso de error?
-      return false;
-    }
-
-    const giftsXML = Array.from(xmlDoc.getElementsByTagName("gift"));
-    const gift = giftsXML.map((u) => ({
-      npc: u.getAttribute("npc"),
-      name: u.getAttribute("name"),
-      level: u.getAttribute("level"),
+    this.universals = universals.map((u) => ({
+      name: itemNames.get(u.item),
+      level: u.level,
     }));
 
-    this.gifts = gift;
-    return this.gifts;
-  }
-
-  async loadUniversals() {
-    const xmlDoc = await this.loadGiftData();
-    if (!xmlDoc) {
-      // ¿Qué devuelve en caso de error?
-      return false;
-    }
-
-    const universalsXML = Array.from(xmlDoc.getElementsByTagName("universal"));
-    const universal = universalsXML.map((u) => ({
-      name: u.getAttribute("name"),
-      level: u.getAttribute("level"),
+    this.definedNpcs = this.npcs.map((npc) => ({
+      name: npc.name,
+      gifts: this.npcGifts(npc.id),
     }));
 
-    this.universals = universal;
-    return this.universals;
+    this.definedItems = this.items.map((item) => ({
+      name: item.name,
+      img: item.img,
+      loved: this.itemReactions(item.name, "loved"),
+      liked: this.itemReactions(item.name, "liked"),
+    }));
   }
 
-  npcGifts(npc) {
-    const gifts = this.gifts.filter((g) => g.npc === npc);
+  npcGifts(npcId) {
+    const gifts = this.gifts.filter((g) => g.npcId === npcId);
     const names = new Set(gifts.map((g) => g.name));
     const universals = this.universals.filter((u) => !names.has(u.name));
     return [...gifts, ...universals]
       .map((gift) => ({
-        npc,
+        npcId,
         name: gift.name,
         level: gift.level,
         img: this.items.find((i) => i.name === gift.name).img,

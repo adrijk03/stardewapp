@@ -5,29 +5,11 @@ class Controller {
   }
 
   async start() {
-    await Promise.all([
-      this.model.loadNpcs(),
-      this.model.loadItems(),
-      this.model.loadGifts(),
-      this.model.loadUniversals(),
-    ]);
+    await this.model.loadData();
 
     const searchInput = document.getElementById("search-input");
     const viewButtons = document.querySelectorAll(".btt-view");
     const infoButtons = document.querySelectorAll(".btt-info");
-    // NPC array definition
-    this.model.definedNpcs = this.model.npcs.map((npc) => ({
-      name: npc.name,
-      gifts: this.model.npcGifts(npc.name),
-    }));
-
-    // ITEM array definition
-    this.model.definedItems = this.model.items.map((item) => ({
-      name: item.name,
-      img: item.img,
-      loved: this.model.itemReactions(item.name, "loved"),
-      liked: this.model.itemReactions(item.name, "liked"),
-    }));
 
     viewButtons.forEach((button) => {
       button.addEventListener("click", () => {
@@ -41,6 +23,7 @@ class Controller {
       button.addEventListener("click", () => {
         this.infoDisplay(button.value);
         this.view.styleSelectedButton(infoButtons, button.value);
+        window.scrollTo(0, 0);
       });
     });
 
@@ -61,9 +44,9 @@ class Controller {
     this.view.displayColumn(true, "liked");
     this.view.displayColumn(true, "loved");
     this.view.hideColumn(false);
+    this.view.displayEmptyTable(mode);
     if (mode != "both") {
       this.view.displayColumn(false, mode == "liked" ? "loved" : "liked");
-      this.view.displayEmptyTable(mode == "liked" ? "liked" : "loved");
       this.view.hideColumn(true);
     }
   }
