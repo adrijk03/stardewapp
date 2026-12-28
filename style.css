@@ -38,7 +38,9 @@ footer {
   width: calc(100% - 12px);
   gap: 8px;
 }
-
+footer a {
+  color: white;
+}
 .footer-info a img {
   height: 100%;
   margin: 4.5px;
