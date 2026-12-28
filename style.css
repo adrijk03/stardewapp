@@ -1,7 +1,7 @@
 :root {
   --light-brown: #ffcd7e;
   --lighter-brown: #ffe5ba;
-  --medium-brown: #bd6637;
+  --medium-brown: #a3613d;
   --dark-brown: #41210d;
   --turqoise: #13b39b;
   --light-blue: #1adfc1;
@@ -10,6 +10,7 @@
   --medium-green: #06493f;
   --green-65: rgb(9, 105, 91, 65%);
   --green-80: rgb(9, 105, 91, 80%);
+  --menu-height: 65px;
 }
 
 body {
@@ -117,7 +118,7 @@ header img {
 /* Search menu */
 menu {
   display: flex;
-  height: auto;
+  height: var(--menu-height);
   flex-direction: row-reverse;
   align-items: center;
   background-color: var(--green-80);
@@ -126,6 +127,10 @@ menu {
   position: sticky;
   top: 0;
   overflow: hidden;
+  z-index: 2;
+  background:
+    linear-gradient(var(--green-80), var(--green-80)),
+    url("img/background.jpg") center / cover no-repeat fixed;
 }
 
 .btt-info,
@@ -224,7 +229,11 @@ menu img {
 
 .npc-header,
 .item-header {
+  border-radius: 0px;
   margin-bottom: 0;
+  position: sticky;
+  top: calc(var(--menu-height) + 6px);
+  z-index: 1;
 }
 
 .col-id {
@@ -306,6 +315,10 @@ menu img {
 
 .gift-td-loved {
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+.item-table .td-loved .gift-td {
+  grid-template-columns: repeat(auto-fill, 128px);
 }
 
 .npc-item,

@@ -44,6 +44,18 @@ class Model {
       name: itemNames.get(u.item),
       level: u.level,
     }));
+
+    this.definedNpcs = this.npcs.map((npc) => ({
+      name: npc.name,
+      gifts: this.npcGifts(npc.id),
+    }));
+
+    this.definedItems = this.items.map((item) => ({
+      name: item.name,
+      img: item.img,
+      loved: this.itemReactions(item.name, "loved"),
+      liked: this.itemReactions(item.name, "liked"),
+    }));
   }
 
   npcGifts(npcId) {
